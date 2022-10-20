@@ -1,0 +1,3 @@
+Ask user for the height
+Use for loop for making the rows of pyramid
+Use another for loop which will determine the number of hash present inside a row
