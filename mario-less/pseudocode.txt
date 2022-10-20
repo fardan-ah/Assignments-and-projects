@@ -1,3 +1,4 @@
 Ask user for the height
+in case of height being less then 1 or more then 8 go back one step
 Use for loop for making the rows of pyramid
 Use another for loop which will determine the number of hash present inside a row
