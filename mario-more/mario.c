@@ -7,7 +7,7 @@ int main(void)
     do{
         n = get_int("Enter the height of the pyramid:\n");
 
-     }while(n<0);
+     }while(n<0 || n>8);
 
 
      for(int i=0;i<n;i++){
