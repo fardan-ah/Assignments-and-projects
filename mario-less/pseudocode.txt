@@ -1,5 +1,5 @@
 Ask user for the height
 in case of height being less then 1 or more then 8 go back one step
 On iterating from 1 till the height:
-    1.print hashes corresponding to the number of 
+    1.print hashes corresponding to the number of i and a new line
 
