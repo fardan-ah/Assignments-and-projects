@@ -1,4 +1,5 @@
 Ask user for the height
 in case of height being less then 1 or more then 8 go back one step
-Use for loop for making the rows of pyramid by iterating 
-Use another for loop which will determine the number of hash present inside a row
+On iterating from 1 till the height:
+    1.print hashes corresponding to the number of 
+
