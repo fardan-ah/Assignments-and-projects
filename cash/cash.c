@@ -59,6 +59,10 @@ int calculate_quarters(int cents)
         return 2;
         break;
     }
+    if(cents>=75 && cents<=100){
+        return 2;
+        break;
+    }
     return 0;
 }
 
