@@ -16,7 +16,7 @@ int main(void)
 
     for(int k=1; k<n-i; k++)
      {
-            printf(".");
+            printf(" ");
 
      }
     for(int j=0; j<=i; j++)
