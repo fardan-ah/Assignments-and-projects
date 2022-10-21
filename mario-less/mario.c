@@ -11,13 +11,14 @@ int main(void)
 
    }while(n<0 || n>8);
 
-   for(int i=0; i<n;i++){
+   for(int i=0; i<n;i++)
+   {
 
-    for(int j=0; j<=i; j++){
+    for(int j=0; j<=i; j++)
+    {
 
-        for(int k=0; k<=n-k; k++)
-
-        while(j<=n-j){
+        for(int k=0; k<n-k; k++)
+        {
             printf(".");
         }
         printf("#");
