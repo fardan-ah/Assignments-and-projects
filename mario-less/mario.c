@@ -7,7 +7,7 @@ int main(void)
 
    do{
 
-    n= get_int("Enter the hieght of the pyramid: ");
+    n= get_int("Enter the height of the pyramid: ");
 
    }while(n<0 || n>8);
 
