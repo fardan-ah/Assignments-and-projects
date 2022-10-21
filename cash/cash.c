@@ -126,8 +126,16 @@ int calculate_nickels(int cents)//5
     return 1;
     break;
    }
-   if(cents>=6 && cents<=9){
-    return 1;
+   if(cents>=10 && cents<=14){
+    return 2;
+    break;
+   }
+   if(cents>=10 && cents<=14){
+    return 2;
+    break;
+   }
+   if(cents>=10 && cents<=14){
+    return 2;
     break;
    }
 
