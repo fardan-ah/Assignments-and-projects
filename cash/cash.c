@@ -37,7 +37,10 @@ int main(void)
 
 int get_cents(int n)
 {
+    do(
     n= get_int("Enter the number of cents:");
+    ) while(n<=0);
+    
     return n;
 }
 
