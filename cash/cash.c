@@ -66,53 +66,35 @@ int calculate_quarters(int cents)
     return 0;
 }
 
-int calculate_dimes(int cents)
+int calculate_dimes(int cents)//10
 {
-    if(cents=25){
-        return 1;
-        break;
-    }
-    if(cents>=26 && cents<=49){
-        return 1;
-        break;
-    }
-    if(cents>=50 && cents<=74){
-        return 2;
-        break;
-    }
+   if(cents=10){
+    return 1;
+    break;
+   }
+   if(cents>=11 && cents<=19){
+    return 1;
+    break;
+   }
+   if(cents>=20 && cents<=29){
+    return 2;
+    break;
+   }
+   if(cents>=20 && cents<=29){
+    return 2;
+    break;
+   }
     return 0;
 }
 
-int calculate_nickels(int cents)
+int calculate_nickels(int cents)//5
 {
-     if(cents=25){
-        return 1;
-        break;
-    }
-    if(cents>=26 && cents<=49){
-        return 1;
-        break;
-    }
-    if(cents>=50 && cents<=74){
-        return 2;
-        break;
-    }
+    //todo
     return 0;
 }
 
-int calculate_pennies(int cents)
+int calculate_pennies(int cents)//1
 {
-     if(cents=25){
-        return 1;
-        break;
-    }
-    if(cents>=26 && cents<=49){
-        return 1;
-        break;
-    }
-    if(cents>=50 && cents<=74){
-        return 2;
-        break;
-    }
+    //todo
     return 0;
 }
