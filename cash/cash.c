@@ -40,13 +40,25 @@ int get_cents(int n)
     do(
     n= get_int("Enter the number of cents:");
     ) while(n<=0);
-    
+
     return n;
 }
 
 int calculate_quarters(int cents)
 {
-    // TODO
+
+    if(cents=25){
+        return 1;
+        break;
+    }
+    if(cents>=26 && cents<=49){
+        return 1;
+        break;
+    }
+    if(cents>=50 && cents<=74){
+        return 2;
+        break;
+    }
     return 0;
 }
 
