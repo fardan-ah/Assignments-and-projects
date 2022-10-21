@@ -64,18 +64,51 @@ int calculate_quarters(int cents)
 
 int calculate_dimes(int cents)
 {
-    // TODO
+    if(cents=25){
+        return 1;
+        break;
+    }
+    if(cents>=26 && cents<=49){
+        return 1;
+        break;
+    }
+    if(cents>=50 && cents<=74){
+        return 2;
+        break;
+    }
     return 0;
 }
 
 int calculate_nickels(int cents)
 {
-    // TODO
+     if(cents=25){
+        return 1;
+        break;
+    }
+    if(cents>=26 && cents<=49){
+        return 1;
+        break;
+    }
+    if(cents>=50 && cents<=74){
+        return 2;
+        break;
+    }
     return 0;
 }
 
 int calculate_pennies(int cents)
 {
-    // TODO
+     if(cents=25){
+        return 1;
+        break;
+    }
+    if(cents>=26 && cents<=49){
+        return 1;
+        break;
+    }
+    if(cents>=50 && cents<=74){
+        return 2;
+        break;
+    }
     return 0;
 }
