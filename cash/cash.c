@@ -84,12 +84,53 @@ int calculate_dimes(int cents)//10
     return 2;
     break;
    }
+   if(cents>=30 && cents<=39){
+    return 3;
+    break;
+   }
+   if(cents>=40 && cents<=49){
+    return 4;
+    break;
+   }
+   if(cents>=50 && cents<=59){
+    return 5;
+    break;
+   }
+   if(cents>=60 && cents<=69){
+    return 6;
+    break;
+   }
+   if(cents>=70 && cents<=79){
+    return 7;
+    break;
+   }
+   if(cents>=80 && cents<=89){
+    return 8;
+    break;
+   }
+   if(cents>=90 && cents<=99){
+    return 9;
+    break;
+   }
+
     return 0;
 }
 
 int calculate_nickels(int cents)//5
 {
-    //todo
+    if(cents=5){
+    return 1;
+    break;
+   }
+   if(cents>=6 && cents<=9){
+    return 1;
+    break;
+   }
+   if(cents>=6 && cents<=9){
+    return 1;
+    break;
+   }
+
     return 0;
 }
 
