@@ -35,10 +35,10 @@ int main(void)
     printf("%i\n", coins);
 }
 
-int get_cents(void)
+int get_cents(int n)
 {
-    // TODO
-    return 0;
+    n= get_int("Enter the number of cents:");
+    return n;
 }
 
 int calculate_quarters(int cents)
