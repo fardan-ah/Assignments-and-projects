@@ -150,32 +150,52 @@ int calculate_nickels(int cents)//5
     return 7;
     break;
    }
-   if(cents>=40 && cents<=49){
+   if(cents>=40 && cents<=44){
     return 8;
     break;
    }
-   if(cents>=50 && cents<=54){
+   if(cents>=45 && cents<=49){
     return 9;
     break;
    }
-   if(cents>=55 && cents<=59){
+   if(cents>=50 && cents<=54){
     return 10;
     break;
    }
-   if(cents>=60 && cents<=64){
+   if(cents>=55 && cents<=59){
     return 11;
     break;
    }
-   if(cents>=65 && cents<=69){
+   if(cents>=60 && cents<=64){
     return 12;
     break;
    }
-   if(cents>=70 && cents<=74){
+   if(cents>=65 && cents<=69){
     return 13;
     break;
    }
-   if(cents>=65 && cents<=69){
-    return 12;
+   if(cents>=70 && cents<=74){
+    return 14;
+    break;
+   }
+   if(cents>=75 && cents<=79){
+    return 15;
+    break;
+   }
+   if(cents>=80 && cents<=84){
+    return 16;
+    break;
+   }
+   if(cents>=85 && cents<=89){
+    return 17;
+    break;
+   }
+   if(cents>=90 && cents<=94){
+    return 18;
+    break;
+   }
+   if(cents>=95 && cents<=99){
+    return 19;
     break;
    }
 
