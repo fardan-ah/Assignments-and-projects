@@ -17,12 +17,12 @@ int main(void)
     for(int j=0; j<=i; j++)
     {
 
-        for(int k=0; k<n-k; k++)
+        for(int k=1; k<n; k++)
         {
             printf(".");
-            printf("#");
-        }
 
+        }
+        printf("#");
 
     }
     printf("\n");
