@@ -48,7 +48,7 @@ int get_cents(void)
 
 int calculate_quarters(int cents)
 {
-    int n=25, a=26, b=49;
+    int q=25, a=26, b=49;
 
     if(cents==25 || (cents>=a && cents<=b))
     {
@@ -56,60 +56,29 @@ int calculate_quarters(int cents)
     }
     for(int i=2;i<=cents/25;i++)
     {
-        if(cents>=a-1+n && cents<=b+n)
+        if(cents>=a-1+q && cents<=b+q)
         {
             return i++;
         }
-        n=25+n;
+        q=25+q;
     }
     return 0;
 }
 
 int calculate_dimes(int cents)//10
 {
-   if(cents==10)
+    int d=10, a=11, b=19;
+   if(cents==10 || (cents>=11 && cents<=19))
    {
     return 1;
    }
-   if(cents>=11 && cents<=19)
+   for(i=2;i<cents/10;i++)
    {
-    return 1;
-   }
-   if(cents>=20 && cents<=29)
-   {
-    return 2;
-   }
-   if(cents>=20 && cents<=29)
-   {
-    return 2;
-   }
-   if(cents>=30 && cents<=39)
-   {
-    return 3;
-   }
-   if(cents>=40 && cents<=49)
-   {
-    return 4;
-   }
-   if(cents>=50 && cents<=59)
-   {
-    return 5;
-   }
-   if(cents>=60 && cents<=69)
-   {
-    return 6;
-   }
-   if(cents>=70 && cents<=79)
-   {
-    return 7;
-   }
-   if(cents>=80 && cents<=89)
-   {
-    return 8;
-   }
-   if(cents>=90 && cents<=99)
-   {
-    return 9;
+    if(cents>=a-1+d && cents<=b+d)
+    {
+        return i++;
+    }
+    n=10+d;
    }
 
     return 0;
