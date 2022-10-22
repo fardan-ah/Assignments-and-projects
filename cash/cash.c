@@ -204,14 +204,11 @@ int calculate_nickels(int cents)//5
 
 int calculate_pennies(int cents)//1
 {
-    int i=1;
-    if(cents=i){
-        return 1;
-        break;
-    }
-    else{
-        i++;
-        cents= i
+    for(int i=0; i<=cents; i++)
+    {
+        if(i=cents){
+            return i
+        }
     }
     return 0;
 }
