@@ -40,7 +40,7 @@ int get_cents(void)
     int n;
     do(
     n= get_int("Change owed:");
-    ) while(n<=0);
+    )while(n<=0);
 
     return n;
 }
