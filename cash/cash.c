@@ -60,9 +60,9 @@ int calculate_quarters(int cents)
     {
         return 2;
     }
-    if(cents>=75 && cents<=100)
+    if(cents>=75 && cents<=99)
     {
-        return 2;
+        return 3;
     }
     for(i=1;i<cents;i++)
     {
