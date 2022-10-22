@@ -64,6 +64,10 @@ int calculate_quarters(int cents)
     {
         return 2;
     }
+    for(i=1;i<cents;i++)
+    {
+        if(cents>=25+i)
+    }
     return 0;
 }
 
