@@ -13,19 +13,19 @@ int main(void)
     int cents = get_cents();
 
     // Calculate the number of quarters to give the customer
-    int quarters = calculate_quarters(cents); //25
+    int quarters = calculate_quarters(cents);
     cents = cents - quarters * 25;
 
     // Calculate the number of dimes to give the customer
-    int dimes = calculate_dimes(cents); //10
+    int dimes = calculate_dimes(cents);
     cents = cents - dimes * 10;
 
     // Calculate the number of nickels to give the customer
-    int nickels = calculate_nickels(cents); //5
+    int nickels = calculate_nickels(cents);
     cents = cents - nickels * 5;
 
     // Calculate the number of pennies to give the customer
-    int pennies = calculate_pennies(cents); //1
+    int pennies = calculate_pennies(cents);
     cents = cents - pennies * 1;
 
     // Sum coins
@@ -35,7 +35,7 @@ int main(void)
     printf("%i\n", coins);
 }
 
-int get_cents(int n)
+int get_cents(void)
 {
     do(
     n= get_int("Changed owed:");
