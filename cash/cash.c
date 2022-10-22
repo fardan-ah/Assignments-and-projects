@@ -39,9 +39,7 @@ int get_cents(void)
 {
     int n;
     do{
-
         n= get_int("Change owed:");
-
     }while(n<=0);
 
     return n;
@@ -121,64 +119,84 @@ int calculate_dimes(int cents)//10
 
 int calculate_nickels(int cents)//5
 {
-    if(cents==5){
+    if(cents==5)
+    {
     return 1;
    }
-   if(cents>=6 && cents<=9){
+   if(cents>=6 && cents<=9)
+   {
     return 1;
    }
-   if(cents>=10 && cents<=14){
+   if(cents>=10 && cents<=14)
+   {
     return 2;
    }
-   if(cents>=15 && cents<=19){
+   if(cents>=15 && cents<=19)
+   {
     return 3;
    }
-   if(cents>=20 && cents<=24){
+   if(cents>=20 && cents<=24)
+   {
     return 4;
    }
-   if(cents>=25 && cents<=29){
+   if(cents>=25 && cents<=29)
+   {
     return 5;
    }
-   if(cents>=30 && cents<=34){
+   if(cents>=30 && cents<=34)
+   {
     return 6;
    }
-   if(cents>=35 && cents<=39){
+   if(cents>=35 && cents<=39)
+   {
     return 7;
    }
-   if(cents>=40 && cents<=44){
+   if(cents>=40 && cents<=44)
+   {
     return 8;
    }
-   if(cents>=45 && cents<=49){
+   if(cents>=45 && cents<=49)
+   {
     return 9;
    }
-   if(cents>=50 && cents<=54){
+   if(cents>=50 && cents<=54)
+   {
     return 10;
    }
-   if(cents>=55 && cents<=59){
+   if(cents>=55 && cents<=59)
+   {
     return 11;
    }
-   if(cents>=60 && cents<=64){
+   if(cents>=60 && cents<=64)
+   {
     return 12;
    }
-   if(cents>=65 && cents<=69){
+   if(cents>=65 && cents<=69)
+   {
     return 13;
    }
-   if(cents>=70 && cents<=74){
+   if(cents>=70 && cents<=74)
+   {
     return 14;
    }
-   if(cents>=75 && cents<=79){
+   if(cents>=75 && cents<=79)
+   {
     return 15;
    }
-   if(cents>=80 && cents<=84){
+   if(cents>=80 && cents<=84)
+   {
     return 16;
    }
-   if(cents>=85 && cents<=89){
+   if(cents>=85 && cents<=89)
+   {
     return 17;
    }
-   if(cents>=90 && cents<=94){
+   if(cents>=90 && cents<=94)
+   {
     return 18;
    }
-   if(cents>=95 && cents<=99){
+   if(cents>=95 && cents<=99)
+   {
     return 19;
    }
 
@@ -189,9 +207,11 @@ int calculate_pennies(int cents)//1
 {
     for(int i=0; i<=cents; i++)
     {
-        if(i==cents){
+        if(i==cents)
+        {
             return i;
         }
     }
+
     return 0;
 }
