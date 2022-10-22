@@ -74,7 +74,7 @@ int calculate_dimes(int cents)//10
    {
     return 1;
    }
-   for(int i=2;i<cents/10;i++)
+   for(int i=2;i<cents;i++)
    {
     if(cents>=a-1+d && cents<=b+d)
     {
@@ -93,7 +93,7 @@ int calculate_nickels(int cents)//5
     {
     return 1;
    }
-   for(int i=2;i<cents/5;i++)
+   for(int i=2;i<cents;i++)
    {
     if(cents>=a-1+n && cents<=b+n)
     {
