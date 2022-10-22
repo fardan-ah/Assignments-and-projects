@@ -39,8 +39,10 @@ int get_cents(void)
 {
     int n;
     do{
+
         n= get_int("Change owed:");
-    } while(n<=0);
+
+    }while(n<=0);
 
     return n;
 }
@@ -48,58 +50,69 @@ int get_cents(void)
 int calculate_quarters(int cents)
 {
 
-    if(cents==25){
+    if(cents==25)
+    {
         return 1;
-
     }
-    if(cents>=26 && cents<=49){
+    if(cents>=26 && cents<=49)
+    {
         return 1;
-
     }
-    if(cents>=50 && cents<=74){
+    if(cents>=50 && cents<=74)
+    {
         return 2;
-
     }
-    if(cents>=75 && cents<=100){
+    if(cents>=75 && cents<=100)
+    {
         return 2;
-
     }
     return 0;
 }
 
 int calculate_dimes(int cents)//10
 {
-   if(cents==10){
+   if(cents==10)
+   {
     return 1;
    }
-   if(cents>=11 && cents<=19){
+   if(cents>=11 && cents<=19)
+   {
     return 1;
    }
-   if(cents>=20 && cents<=29){
+   if(cents>=20 && cents<=29)
+   {
     return 2;
    }
-   if(cents>=20 && cents<=29){
+   if(cents>=20 && cents<=29)
+   {
     return 2;
    }
-   if(cents>=30 && cents<=39){
+   if(cents>=30 && cents<=39)
+   {
     return 3;
    }
-   if(cents>=40 && cents<=49){
+   if(cents>=40 && cents<=49)
+   {
     return 4;
    }
-   if(cents>=50 && cents<=59){
+   if(cents>=50 && cents<=59)
+   {
     return 5;
    }
-   if(cents>=60 && cents<=69){
+   if(cents>=60 && cents<=69)
+   {
     return 6;
    }
-   if(cents>=70 && cents<=79){
+   if(cents>=70 && cents<=79)
+   {
     return 7;
    }
-   if(cents>=80 && cents<=89){
+   if(cents>=80 && cents<=89)
+   {
     return 8;
    }
-   if(cents>=90 && cents<=99){
+   if(cents>=90 && cents<=99)
+   {
     return 9;
    }
 
