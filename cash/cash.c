@@ -72,13 +72,13 @@ int calculate_dimes(int cents)//10
    {
     return 1;
    }
-   for(i=2;i<cents/10;i++)
+   for(int i=2;i<cents/10;i++)
    {
     if(cents>=a-1+d && cents<=b+d)
     {
         return i++;
     }
-    n=10+d;
+    d=10+d;
    }
 
     return 0;
@@ -86,86 +86,20 @@ int calculate_dimes(int cents)//10
 
 int calculate_nickels(int cents)//5
 {
-    if(cents==5)
+    int n=5, a=6, b=9;
+    if(cents==5 || (cents>=6 && cents<=9))
     {
     return 1;
    }
-   if(cents>=6 && cents<=9)
+   for(int i=2;i<cents/5;i++)
    {
-    return 1;
+    if(cents>=a-1+n && cents<=b+n)
+    {
+        return i++;
+    }
+    n=10+n;
    }
-   if(cents>=10 && cents<=14)
-   {
-    return 2;
-   }
-   if(cents>=15 && cents<=19)
-   {
-    return 3;
-   }
-   if(cents>=20 && cents<=24)
-   {
-    return 4;
-   }
-   if(cents>=25 && cents<=29)
-   {
-    return 5;
-   }
-   if(cents>=30 && cents<=34)
-   {
-    return 6;
-   }
-   if(cents>=35 && cents<=39)
-   {
-    return 7;
-   }
-   if(cents>=40 && cents<=44)
-   {
-    return 8;
-   }
-   if(cents>=45 && cents<=49)
-   {
-    return 9;
-   }
-   if(cents>=50 && cents<=54)
-   {
-    return 10;
-   }
-   if(cents>=55 && cents<=59)
-   {
-    return 11;
-   }
-   if(cents>=60 && cents<=64)
-   {
-    return 12;
-   }
-   if(cents>=65 && cents<=69)
-   {
-    return 13;
-   }
-   if(cents>=70 && cents<=74)
-   {
-    return 14;
-   }
-   if(cents>=75 && cents<=79)
-   {
-    return 15;
-   }
-   if(cents>=80 && cents<=84)
-   {
-    return 16;
-   }
-   if(cents>=85 && cents<=89)
-   {
-    return 17;
-   }
-   if(cents>=90 && cents<=94)
-   {
-    return 18;
-   }
-   if(cents>=95 && cents<=99)
-   {
-    return 19;
-   }
+
 
     return 0;
 }
