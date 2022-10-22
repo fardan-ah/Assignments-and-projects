@@ -56,7 +56,7 @@ int calculate_quarters(int cents)
     {
         return 1;
     }
-    for(int i=2;i<=cents/25;i++)
+    for(int i=2;i<=cents;i++)
     {
         if(cents>=a-1+q && cents<=b+q)
         {
