@@ -47,26 +47,19 @@ int get_cents(void)
 
 int calculate_quarters(int cents)
 {
+    int n=25, a=26b=49;
 
-    if(cents==25)
+    if(cents==25 || cents>=a && cents<=b)
     {
         return 1;
     }
-    if(cents>=26 && cents<=49)
+    for(int i=1;i<=cents/25;i++)
     {
-        return 1;
-    }
-    if(cents>=50 && cents<=74)
-    {
-        return 2;
-    }
-    if(cents>=75 && cents<=99)
-    {
-        return 3;
-    }
-    for(i=1;i<cents;i++)
-    {
-        if(cents>=25+i)
+        if(c>=a-1+n && c<=b+n)
+        {
+            return i++
+        }
+        n=25+n;
     }
     return 0;
 }
