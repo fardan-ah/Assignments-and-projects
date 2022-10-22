@@ -33,9 +33,6 @@ int main(void)
 
     // Print total number of coins to give the customer
     printf("%i\n", coins);
-    printf("q:%i\n", quarters);
-    printf("d:%i\n", dimes);
-    printf("n:%i\n", nickels);
 }
 
 int get_cents(void)
