@@ -207,7 +207,7 @@ int calculate_pennies(int cents)//1
     for(int i=0; i<=cents; i++)
     {
         if(i=cents){
-            return i
+            return i;
         }
     }
     return 0;
