@@ -99,7 +99,7 @@ int calculate_nickels(int cents)//5
     {
         return i++;
     }
-    n=10+n;
+    n=5+n;
    }
 
 
