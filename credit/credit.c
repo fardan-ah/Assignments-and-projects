@@ -4,7 +4,8 @@
 int main(void)
 {
    long int number= get_long("Number: ");
-    
+    int last_digit= number % 10;
+    printf("last digit: %i", last_digit);
 
 
 
