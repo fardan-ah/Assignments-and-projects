@@ -5,7 +5,10 @@ int main(void)
 {
    long int number= get_long("Number: ");
     int last_digit= number % 10;
-    printf("last digit: %i", last_digit);
+    printf("last digit: %i\n", last_digit);
+
+    long int slast=last_digit-number;
+    printf("slast digit: %li\n", slast);
 
 
 
