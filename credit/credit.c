@@ -9,6 +9,7 @@ int main(void)
 
     long int slast=last_digit-number;
     printf("slast digit: %li\n", slast);
+    
 
 
 
