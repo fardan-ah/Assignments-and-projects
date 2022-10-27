@@ -27,5 +27,11 @@ int compute_score(string word)
    /* 65 || 97 =POINTS[i]
     something + 32 gives capital letter
     and something - 32 gives a small letter*/
+    
+    string word = happy //word[4]
     word[0];
+    n = strlen(word);
+    for(int i=0; i<n; i++){
+        word[i]=POINTS[i];
+    }
 }
