@@ -28,7 +28,7 @@ int compute_score(string word)
     something + 32 gives capital letter
     and something - 32 gives a small letter*/
 
-    string word = happy //word[4]
+    string word = happY //word[4]
     word[0];
     n = strlen(word);
     if(islower(word) || isupper(word))
@@ -38,5 +38,5 @@ int compute_score(string word)
             word[i]=POINTS[i];
         }
     }
-    
+
 }
