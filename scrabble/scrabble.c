@@ -24,6 +24,8 @@ int main(void)
 int compute_score(string word)
 {
     // TODO: Compute and return score for string
-    65 || 97 =POINTS[i]
-
+   /* 65 || 97 =POINTS[i]
+    something + 32 gives capital letter
+    and something - 32 gives a small letter*/
+    word[0];
 }
