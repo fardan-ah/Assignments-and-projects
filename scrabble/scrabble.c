@@ -31,7 +31,7 @@ int compute_score(string word)
     string word = happy //word[4]
     word[0];
     n = strlen(word);
-    if(word[i]>= 'a' && word[i]<='z')
+    if(islower(word) || isupper(word))
     {
         for(int i=0; i<n; i++)
         {
