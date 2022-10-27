@@ -38,4 +38,5 @@ int compute_score(string word)
             word[i]=POINTS[i];
         }
     }
+    
 }
