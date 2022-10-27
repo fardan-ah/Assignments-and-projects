@@ -31,12 +31,20 @@ int compute_score(string word)
     string word = happY //word[4]
     word[0];
     n = strlen(word);
-    if(islower(word) || isupper(word))
-    {
-        for(int i=0; i<n; i++)
-        {
+
+for(int i=0; i<n; i++)
+ {
+            if(islower(word[i]) || isupper(word[i]))
             word[i]=POINTS[i];
-        }
-    }
+
+            else
+            {
+                word[i]==0;
+             }
+ }
+ for(int i; i<n;i++)
+ {
+    word
+ }
 
 }
