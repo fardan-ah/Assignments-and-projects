@@ -24,6 +24,6 @@ int main(void)
 int compute_score(string word)
 {
     // TODO: Compute and return score for string
-    =POINTS[i]
+    65 || 97 =POINTS[i]
 
 }
