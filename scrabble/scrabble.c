@@ -28,13 +28,14 @@ int main(void)
     }
     else if(score1==score2)
     {
-        printf("Tie!"\n);
+        printf("Tie!\n");
     }
 }
 
 int compute_score(string word)
 {
     int n = strlen(word);
+    int score;
 
     for(int i=0; i<n; i++)
     {
@@ -44,13 +45,13 @@ int compute_score(string word)
         }
         else
         {
-            word[i]==0;
+            word[i]=0;
         }
     }
 
     for(int i=0; i<n; i++)
     {
-        int score = word[i] + word[i+1];
+        score = word[i] + word[i+1];
     }
 
     return score;
