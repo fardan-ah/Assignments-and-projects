@@ -23,29 +23,21 @@ int main(void)
 
 int compute_score(string word)
 {
-    // TODO: Compute and return score for string
-   /* 65 || 97 =POINTS[i]
-    something + 32 gives capital letter
-    and something - 32 gives a small letter*/
-
-    string word = happY //word[4]
-    word[0];
     n = strlen(word);
-
-for(int i=0; i<n; i++)
- {
-            if(islower(word[i]) || isupper(word[i]))
-            {
+    for(int i=0; i<n; i++)
+    {
+        if(islower(word[i]) || isupper(word[i]))
+        {
             word[i]=POINTS[i];
-            }
-            else
-            {
-                word[i]==0;
-            }
- }
- for(int i; i<n;i++)
- {
-    int score= word[i]+word[i+1];
- }
-
+        }
+        else
+        {
+            word[i]==0;
+        }
+    }
+    for(int i=0; i<n; i++)
+    {
+        int score = word[i] + word[i+1];
+    }
+    return score;
 }
