@@ -35,16 +35,17 @@ int compute_score(string word)
 for(int i=0; i<n; i++)
  {
             if(islower(word[i]) || isupper(word[i]))
+            {
             word[i]=POINTS[i];
-
+            }
             else
             {
                 word[i]==0;
-             }
+            }
  }
  for(int i; i<n;i++)
  {
-    word
+    int score= word[i]+word[i+1];
  }
 
 }
