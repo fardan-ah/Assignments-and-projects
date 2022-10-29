@@ -7,6 +7,7 @@ int main(void)
 {
     string text = get_string("Text: ");
     int letter = 0;
+    int word = 0;
 
     for(int i=0, len = strlen(text); i<len; i++)
     {
@@ -17,5 +18,9 @@ int main(void)
     }
     printf("%i\n", letter);
 
-    
+    do
+    {
+        word++;
+    }
+    while(text[i] !=  );
 }
