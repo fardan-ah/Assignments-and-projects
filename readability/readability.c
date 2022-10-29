@@ -10,10 +10,14 @@ int count_sentences(string text);
 int main(void)
 {
     string text = get_string("Text: ");
+    int word = count_words(text);
 
-    printf("%i letters\n", count_letter(text));
-    printf("%i words\n", count_words(text));
-    printf("%i sentences\n", count_sentences(text));
+    int letter = (count_letter(text)/word)*100;
+    int sentence (count_sentences(text)/word)*100;
+
+    int CLI = 0.0588* letter - 0.296 * sentence - 15.8;
+
+    if(CLI ==  )
 
 }
 
