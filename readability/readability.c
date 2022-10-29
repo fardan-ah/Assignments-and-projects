@@ -11,6 +11,7 @@ int main(void)
     string text = get_string("Text: ");
 
     printf("%i letters\n", count_letter(text));
+    printf("%i words\n", count_words(text));
 
     // do
     // {
@@ -18,6 +19,7 @@ int main(void)
     // }
     // while(text[i] !=  );
 }
+
 int count_letter(string text)
 {
     int letter = 0;
@@ -29,4 +31,9 @@ int count_letter(string text)
         }
     }
     return letter;
+}
+
+int count_word(string text)
+{
+    int word = 0;
 }
