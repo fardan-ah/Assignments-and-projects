@@ -12,10 +12,10 @@ int main(void)
     string text = get_string("Text: ");
     int word = count_words(text);
 
-    int letter = (count_letter(text)/word)*100;
-    int sentence (count_sentences(text)/word)*100;
+    float letter = (count_letter(text)/word)*100;
+    float sentence = (count_sentences(text)/word)*100;
 
-    int CLI = 0.0588* letter - 0.296 * sentence - 15.8;
+    float CLI = 0.0588* letter - 0.296 * sentence - 15.8;
 
     if(CLI < 1)
     {
@@ -32,7 +32,7 @@ int main(void)
         printf("Grade 16+\n");
     }
 
-    for(int i=1, a = 0.5, b = 1.4; i<16; i++)
+    for(int i=1, (float a = 0.5, float b = 1.4; i<16; i++)
     {
         if(CLI > a + i && CLI < b + i)
         {
