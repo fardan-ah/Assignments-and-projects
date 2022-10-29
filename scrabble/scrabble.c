@@ -45,7 +45,7 @@ int compute_score(string word)
 
         else if(islower(word[i]))
         {
-            score += POINTS[word[i] - 97];
+            score += POINTS[word[i] - 'a'];
         }
 
     }
