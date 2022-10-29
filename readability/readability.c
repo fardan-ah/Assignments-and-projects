@@ -5,6 +5,7 @@
 
 int count_letter(string text);
 int count_words(string text);
+int count_sentences(string text);
 
 int main(void)
 {
@@ -12,17 +13,14 @@ int main(void)
 
     printf("%i letters\n", count_letter(text));
     printf("%i words\n", count_words(text));
+    printf("%i sentences\n", count_sentences(text));
 
-    // do
-    // {
-    //     word++;
-    // }
-    // while(text[i] !=  );
 }
 
 int count_letter(string text)
 {
     int letter = 0;
+
     for(int i=0, len = strlen(text); i<len; i++)
     {
         if(isupper(text[i]) || islower(text[i]))
@@ -37,6 +35,7 @@ int count_letter(string text)
 int count_words(string text)
 {
     int word = 1;
+
     for(int i=0, len = strlen(text); i<len; i++)
     {
         if(isspace(text[i]))
@@ -46,4 +45,9 @@ int count_words(string text)
     }
 
     return word;
+}
+
+int count_sentences(string text)
+{
+    
 }
