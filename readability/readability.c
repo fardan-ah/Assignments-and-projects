@@ -17,20 +17,20 @@ int main(void)
 
     int CLI = 0.0588* letter - 0.296 * sentence - 15.8;
     int a = 1;
-    int b = 2;
+    int b = 1.4;
     if(CLI < a)
     {
         printf("Before Grade 1\n");
     }
 
-    else if(CLI < a + 0.5 && CLI > 1.0)
+    else if(CLI < b && CLI > a)
     {
-        printf("Before Grade 1\n");
+        printf("Grade 1\n");
     }
 
-    else if(CLI < 1.4 && CLI > 1.0)
+    for(int i=0; i<16; i++)
     {
-        printf("Before Grade 1\n");
+        if(CLI > a + 0.1)
     }
 
 }
