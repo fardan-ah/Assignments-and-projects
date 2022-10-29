@@ -16,6 +16,7 @@ int main(void)
     float sentence = (count_sentences(text)/word)*100;
 
     float CLI = 0.0588* letter - 0.296 * sentence - 15.8;
+    printf("%f\n", CLI);
 
     if(CLI < 1)
     {
