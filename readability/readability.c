@@ -49,5 +49,15 @@ int count_words(string text)
 
 int count_sentences(string text)
 {
-    
+    int sentences = 0;
+
+    for(int i=0, len= strlen(text); i<len; i++)
+    {
+        if(text[i] == '.' || text[i] == '!' || text[i] == '?' )
+        {
+            sentences++;
+        }
+    }
+
+    return sentences;
 }
