@@ -8,6 +8,6 @@ int main(void)
     int letters = 0;
     for(int i=0, len = strlen(text); i<len; i++)
     {
-        
+        if(text[i]=isupper(text) || text[i]=islower(text))
     }
 }
