@@ -27,9 +27,17 @@ int main(void)
         printf("Grade 1\n");
     }
 
-    for(int i=0, a = 0.5, b = 1.4; i<16; i++)
+    else if(CLI >=16)
     {
-        if(CLI > a + 0.1)
+        printf("Grade 16+\n");
+    }
+
+    for(int i=1, a = 0.5, b = 1.4; i<16; i++)
+    {
+        if(CLI > a + i && CLI < b + i)
+        {
+            printf("Grade %i\n", i+1);
+        }
     }
 
 }
