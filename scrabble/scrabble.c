@@ -34,25 +34,20 @@ int main(void)
 
 int compute_score(string word)
 {
-    int n = strlen(word);
-    int score;
+    int score = 0;
 
-    for(int i=0; i<n; i++)
+    for(int i=0 , n = strlen(word); i<n; i++)
     {
-        if(islower(word[i]) || isupper(word[i]))
+        if(isupper(word[i]))
         {
-            word[i]=POINTS[i];
+            score += POINTS[word[i] - 65];
         }
-        else
+
+        else if(islower(word[i]))
         {
-            word[i]=0;
+            score += POINTS[word[i] - 107];
         }
-    }
 
-    for(int i=0; i<n; i++)
-    {
-        score = word[i] + word[i+1];
     }
-
     return score;
 }
