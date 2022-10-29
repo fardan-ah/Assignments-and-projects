@@ -30,10 +30,20 @@ int count_letter(string text)
             letter++;
         }
     }
+
     return letter;
 }
 
-int count_word(string text)
+int count_words(string text)
 {
-    int word = 0;
+    int word = 1;
+    for(int i=0, len = strlen(text); i<len; i++)
+    {
+        if(isspace(text[i]))
+        {
+            word++;
+        }
+    }
+
+    return word;
 }
