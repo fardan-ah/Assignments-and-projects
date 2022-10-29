@@ -17,22 +17,22 @@ int main(void)
 
     float CLI = 0.0588* letter - 0.296 * sentence - 15.8;
 
-    if(CLI < 1)
+    if(CLI < 1.0)
     {
         printf("Before Grade 1\n");
     }
 
-    else if(CLI < 1.4 && CLI > 1)
+    else if(CLI < 1.4 && CLI > 1.0)
     {
         printf("Grade 1\n");
     }
 
-    else if(CLI >=16)
+    else if(CLI >=16.0)
     {
         printf("Grade 16+\n");
     }
     float a = 0.5, b = 1.4;
-    for(int i=1; i<16; i++)
+    for(int i=1; i<16.0; i++)
     {
         if(CLI > a + i && CLI < b + i)
         {
