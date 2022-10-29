@@ -26,7 +26,7 @@ int main(void)
     {
         printf("Player 2 wins!\n");
     }
-    else if(score1==score2)
+    else
     {
         printf("Tie!\n");
     }
@@ -45,7 +45,7 @@ int compute_score(string word)
 
         else if(islower(word[i]))
         {
-            score += POINTS[word[i] - 'a'];
+            score += POINTS[word[i] - 97];
         }
 
     }
