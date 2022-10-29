@@ -22,7 +22,12 @@ int main(void)
         printf("Before Grade 1\n");
     }
 
-    else if(CLI < 1)
+    else if(CLI < 1.4 && CLI > 1.0)
+    {
+        printf("Before Grade 1\n");
+    }
+
+    else if(CLI < 1.4 && CLI > 1.0)
     {
         printf("Before Grade 1\n");
     }
