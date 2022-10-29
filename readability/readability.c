@@ -3,12 +3,23 @@
 #include <string.h>
 #include <ctype.h>
 
+int count_letter(string text);
+
 int main(void)
 {
     string text = get_string("Text: ");
-    int letter = 0;
-    int word = 0;
 
+    printf("%i letters\n", count_letter(text));
+
+    // do
+    // {
+    //     word++;
+    // }
+    // while(text[i] !=  );
+}
+int count_letter(string text)
+{
+    int letter = 0;
     for(int i=0, len = strlen(text); i<len; i++)
     {
         if(isupper(text[i]) || islower(text[i]))
@@ -16,12 +27,5 @@ int main(void)
             letter++;
         }
     }
-    printf("%i\n", letter);
-    printf("%c\n", text[6]);
-
-    // do
-    // {
-    //     word++;
-    // }
-    // while(text[i] !=  );
+    return letter;
 }
