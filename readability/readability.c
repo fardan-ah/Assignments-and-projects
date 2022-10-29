@@ -16,19 +16,18 @@ int main(void)
     int sentence (count_sentences(text)/word)*100;
 
     int CLI = 0.0588* letter - 0.296 * sentence - 15.8;
-    int a = 1;
-    int b = 1.4;
-    if(CLI < a)
+
+    if(CLI < 1)
     {
         printf("Before Grade 1\n");
     }
 
-    else if(CLI < b && CLI > a)
+    else if(CLI < 1.4 && CLI > 1)
     {
         printf("Grade 1\n");
     }
 
-    for(int i=0; i<16; i++)
+    for(int i=0, a = 0.5, b = 1.4; i<16; i++)
     {
         if(CLI > a + 0.1)
     }
