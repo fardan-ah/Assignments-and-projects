@@ -40,12 +40,12 @@ int compute_score(string word)
     {
         if(isupper(word[i]))
         {
-            score += POINTS[word[i] - 65];
+            score += POINTS[word[i] - 'A'];
         }
 
         else if(islower(word[i]))
         {
-            score += POINTS[word[i] - 107];
+            score += POINTS[word[i] - 'a'];
         }
 
     }
