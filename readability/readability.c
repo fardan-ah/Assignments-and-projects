@@ -5,6 +5,6 @@
 int main(void)
 {
     string text = get_string("Text: ");
-    int letters = strlen(isupper(text) && islower(text));
+   
     printf("%i", letters);
 }
