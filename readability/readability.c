@@ -17,7 +17,15 @@ int main(void)
 
     int CLI = 0.0588* letter - 0.296 * sentence - 15.8;
 
-    if(CLI ==  )
+    if(CLI < 1)
+    {
+        printf("Before Grade 1\n");
+    }
+
+    else if(CLI < 1)
+    {
+        printf("Before Grade 1\n");
+    }
 
 }
 
