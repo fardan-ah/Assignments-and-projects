@@ -17,10 +17,11 @@ int main(void)
         }
     }
     printf("%i\n", letter);
+    printf("%c\n", text[6]);
 
-    do
-    {
-        word++;
-    }
-    while(text[i] !=  );
+    // do
+    // {
+    //     word++;
+    // }
+    // while(text[i] !=  );
 }
