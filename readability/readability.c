@@ -5,12 +5,13 @@
 int main(void)
 {
     string text = get_string("Text: ");
-    int letters = 0;
+    int letter = 0;
     for(int i=0, len = strlen(text); i<len; i++)
     {
         if(isupper(text[i]) || islower(text[i]))
         {
-            
+            letter++;
         }
     }
+    printf("%i\n", letter);
 }
