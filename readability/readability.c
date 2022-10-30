@@ -33,14 +33,14 @@ int main(void)
 
     float a = 1.5 , b = 2.4;
 
-    for(float i = 0; i < 16.0; i++)
+    for(int i = 0; i < 16.0; i++)
     {
         if(CLI >= a && CLI <= b)
         {
-            printf("Grade %f\n", i+2);
+            printf("Grade %i\n", i+2);
         }
         a = a + i, b = b + i;
-
+printf()
 
     }
 
