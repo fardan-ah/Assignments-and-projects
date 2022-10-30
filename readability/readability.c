@@ -14,7 +14,7 @@ int main(void)
 
     float letter = count_letter(text)/word*100;
     float sentence = (count_sentences(text)/word)*100;
-    int CLI = 0.0588* letter - 0.296 * sentence - 15.8;
+    float CLI = 0.0588* letter - 0.296 * sentence - 15.8;
 
     if(CLI < 1.0)
     {
@@ -31,7 +31,7 @@ int main(void)
         printf("Grade 16+\n");
     }
 
-    float a = 1.5 , b = 2.4;
+    float a = 1.50 , b = 2.40;
 
     for(int i = 0; i < 16.0; i++)
     {
