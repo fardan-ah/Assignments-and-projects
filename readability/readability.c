@@ -33,11 +33,11 @@ int main(void)
 
     for(float i=1.0; i<16.0; i++)
     {
-        float a = 1.0 , b = 1.4 ;
+        float a = 1.4 + 0.1 , b = 1.0 + 1.4;
         printf("%.2f %.2f\n", a,b);
         printf("%.2f \n", CLI);
 
-        if(CLI >= a + 0.1 && CLI <= b + 1.4)
+        if(CLI >= a && CLI <= b)
         {
             printf("Grade %f\n", i+1);
         }
