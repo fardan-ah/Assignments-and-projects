@@ -40,8 +40,7 @@ int main(void)
             printf("Grade %f\n", i+2);
         }
         a = a + i, b = b + i;
-        printf("%.2f %.2f\n", a,b);
-        printf("%.2f \n", CLI);
+
 
     }
 
