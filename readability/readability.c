@@ -35,13 +35,14 @@ int main(void)
 
     for(int i = 0; i < 16.0; i++)
     {
+        float dec = 1.0;
         if(CLI >= a && CLI <= b)
         {
             printf("Grade %i\n", i+2);
         }
-        a = a + i, b = b + i;
-printf("%.3f %.3f\n", a,b);
-printf("%.3f \n",CLI);
+        a = a + dec, b = b + dec;
+// printf("%.3f %.3f\n", a,b);
+// printf("%.3f \n",CLI);
 
     }
 
