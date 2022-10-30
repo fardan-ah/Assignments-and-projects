@@ -31,7 +31,7 @@ int main(void)
         printf("Grade 16+\n");
     }
 
-    float a = 1.50 , b = 2.40;
+    float a = 1.50 , b = 2.49;
 
     for(int i = 0; i < 16.0; i++)
     {
