@@ -31,17 +31,17 @@ int main(void)
         printf("Grade 16+\n");
     }
 
-    float a = 1.5 , b = 1.4;
+    float a = 1.5 , b = 2.4;
 
-    for(float i = 1.0; i < 16.0; i++)
+    for(float i = 0; i < 16.0; i++)
     {
 
         printf("%.2f %.2f\n", a,b);
         printf("%.2f \n", CLI);
 
-        if(CLI >= a +  && CLI <= b)
+        if(CLI >= a + i && CLI <= b + i)
         {
-            printf("Grade %f\n", i+1);
+            printf("Grade %f\n", i+2);
         }
 
     }
