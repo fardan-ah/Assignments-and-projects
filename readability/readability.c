@@ -37,7 +37,7 @@ int main(void)
 
         if(CLI >= a + i && CLI <= b + i)
         {
-            printf("Grade %.0f\n", i+1);
+            printf("Grade %f\n", i+1);
         }
     }
 
