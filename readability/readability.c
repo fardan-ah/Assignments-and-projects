@@ -12,11 +12,11 @@ int main(void)
     string text = get_string("Text: ");
     float word = count_words(text);
 
-    float letter = count_letter(text)/word*100;
-    float sentence = (count_sentences(text)/word)*100;
+    float letter = count_letter(text) / word * 100;
+    float sentence = (count_sentences(text) / word) * 100;
     float CLI = 0.0588* letter - 0.296 * sentence - 15.8;
 
-    if(CLI < 1.0)
+    if (CLI < 1.0)
     {
         printf("Before Grade 1\n");
     }
@@ -33,7 +33,7 @@ int main(void)
 
     float a = 1.50 , b = 2.49;
 
-    for(int i = 0; i < 16.0; i++)
+    for (int i = 0; i < 16.0; i++)
     {
         float dec = 1.0;
 
@@ -50,7 +50,7 @@ int count_letter(string text)
 {
     float letter = 0;
 
-    for(int i=0, len = strlen(text); i<len; i++)
+    for (int i = 0, len = strlen(text); i<len; i++)
     {
         if(isupper(text[i]) || islower(text[i]))
         {
@@ -65,7 +65,7 @@ int count_words(string text)
 {
     float word = 1;
 
-    for(int i=0, len = strlen(text); i<len; i++)
+    for (int i = 0, len = strlen(text); i<len; i++)
     {
         if(isspace(text[i]))
         {
@@ -80,7 +80,7 @@ int count_sentences(string text)
 {
     float sentences = 0;
 
-    for(int i=0, len= strlen(text); i<len; i++)
+    for (int i = 0, len= strlen(text); i<len; i++)
     {
         if(text[i] == '.' || text[i] == '!' || text[i] == '?' )
         {
