@@ -33,7 +33,7 @@ int main(void)
 
     for(float i=1.0; i<16.0; i++)
     {
-        float a = 1.4 , b = 1.5 ;
+        float a = 1.0 , b = 1.4 ;
         printf("%.2f %.2f\n", a,b);
         printf("%.2f \n", CLI);
 
