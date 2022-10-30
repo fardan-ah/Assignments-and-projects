@@ -21,7 +21,7 @@ int main(void)
         printf("Before Grade 1\n");
     }
 
-    else if(CLI < 1.4 && CLI > 1.0)
+    else if(CLI > 1.0 && CLI < 1.4)
     {
         printf("Grade 1\n");
     }
