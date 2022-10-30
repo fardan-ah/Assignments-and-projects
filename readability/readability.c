@@ -30,11 +30,11 @@ int main(void)
     {
         printf("Grade 16+\n");
     }
-
-    float a = 0.5, b = 1.4;
-
+    
     for(int i=1; i<16.0; i++)
     {
+        float a = 0.5, b = 1.4;
+
         if(CLI > a + i && CLI < b + i)
         {
             printf("Grade %i\n", i+1);
