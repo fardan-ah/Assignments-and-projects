@@ -10,13 +10,10 @@ int count_sentences(string text);
 int main(void)
 {
     string text = get_string("Text: ");
-    int word = count_words(text);
+    float word = count_words(text);
 
-    float letter = (count_letter(text)/word)*100;
-
-    printf("%d\n", count_letter(text));
+    float letter = count_letter(text)/word*100;
     float sentence = (count_sentences(text)/word)*100;
-
     float CLI = 0.0588* letter - 0.296 * sentence - 15.8;
 
     if(CLI < 1.0)
@@ -33,7 +30,9 @@ int main(void)
     {
         printf("Grade 16+\n");
     }
+
     float a = 0.5, b = 1.4;
+
     for(int i=1; i<16.0; i++)
     {
         if(CLI > a + i && CLI < b + i)
@@ -46,7 +45,7 @@ int main(void)
 
 int count_letter(string text)
 {
-    int letter = 0;
+    float letter = 0;
 
     for(int i=0, len = strlen(text); i<len; i++)
     {
@@ -61,7 +60,7 @@ int count_letter(string text)
 
 int count_words(string text)
 {
-    int word = 1;
+    float word = 1;
 
     for(int i=0, len = strlen(text); i<len; i++)
     {
@@ -76,7 +75,7 @@ int count_words(string text)
 
 int count_sentences(string text)
 {
-    int sentences = 0;
+    float sentences = 0;
 
     for(int i=0, len= strlen(text); i<len; i++)
     {
