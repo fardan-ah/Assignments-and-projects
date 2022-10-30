@@ -35,10 +35,6 @@ int main(void)
 
     for(float i = 0; i < 16.0; i++)
     {
-
-        printf("%.2f %.2f\n", a,b);
-        printf("%.2f \n", CLI);
-
         if(CLI >= a + i && CLI <= b + i)
         {
             printf("Grade %f\n", i+2);
