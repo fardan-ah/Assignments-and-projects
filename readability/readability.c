@@ -33,9 +33,9 @@ int main(void)
 
     for(float i=1.0; i<16.0; i++)
     {
-        float a = 0.50, b = 1.40;
+        float a = 0.5, b = 1.4;
 
-        if(CLI > a + i && CLI < b + i)
+        if(CLI >= a + i && CLI <= b + i)
         {
             printf("Grade %.0f\n", i+1);
         }
