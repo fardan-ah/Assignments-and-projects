@@ -33,7 +33,7 @@ int main(void)
 
     for(float i=1.0; i<16.0; i++)
     {
-        float a = 0.5, b = 1.4;
+        float a = 0.5, b = 1.44;
 
         if(CLI >= a + i && CLI <= b + i)
         {
