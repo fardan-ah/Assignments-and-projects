@@ -36,15 +36,14 @@ int main(void)
     for(int i = 0; i < 16.0; i++)
     {
         float dec = 1.0;
-        if(CLI >= a + dec && CLI <= b + dec)
+
+        if(CLI >= a && CLI <= b)
         {
             printf("Grade %i\n", i+2);
         }
-        // a = a + dec, b = b + dec;
 
-
+        a = a + dec, b = b + dec;
     }
-
 }
 
 int count_letter(string text)
