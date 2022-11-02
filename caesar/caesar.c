@@ -3,7 +3,8 @@
 
 int main(int argc, string argv[])
 {
-    //print error in case of wrong command line
+    //Check whether the command line prvided is correct or not
+    argc
 
     //prompt user for plaintext
 
