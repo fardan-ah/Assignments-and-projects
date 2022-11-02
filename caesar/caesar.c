@@ -6,7 +6,7 @@ int main(int argc, string argv[])
     //Check whether the command line prvided is correct or not
     if(argc
 
-    //prompt user for plaintext
+    //Check for the charcters present inside argv[] if they are digits or not
 
     //prompt user for key
 
