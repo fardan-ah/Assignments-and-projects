@@ -4,7 +4,12 @@
 int main(int argc, string argv[])
 {
     //Check whether the command line prvided is correct or not
-    if(argc
+    if(argc==0)
+    {
+        printf("Usage: ./caesar key\n");
+
+        return 1;
+    }
 
     //Check for the charcters present inside argv[] if they are digits or not
 
