@@ -1,10 +1,11 @@
 #include <cs50.h>
 #include <stdio.h>
+#include <ctype.h>
 
 int main(int argc, string argv[])
 {
     //Check whether the command line prvided is correct or not
-    if(argc==isspace)
+    if(argc==isspace(argc))
     {
         printf("Usage: ./caesar key\n");
 
