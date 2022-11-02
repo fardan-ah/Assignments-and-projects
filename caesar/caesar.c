@@ -8,7 +8,9 @@ int main(int argc, string argv[])
 
     //Check for the charcters present inside argv[] if they are digits or not
 
-    //prompt user for key
+    //convert arg[1] from string to an int
 
-    //Using the equation provided to reverse the plaintext to cipher text
+    //Prompt user for a plaintext
+
+    //if the character is a letter rotate it with the key
 }
