@@ -4,7 +4,7 @@
 int main(int argc, string argv[])
 {
     //Check whether the command line prvided is correct or not
-    if(argc==0)
+    if(argc==isspace)
     {
         printf("Usage: ./caesar key\n");
 
