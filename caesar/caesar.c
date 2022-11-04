@@ -1,16 +1,30 @@
 #include <cs50.h>
 #include <stdio.h>
 #include <ctype.h>
+#include <string.h>
 
 int main(int argc, string argv[])
 {
     //Check whether the command line prvided is correct or not
-    if(argc==isspace(argc))
-    {
-        printf("Usage: ./caesar key\n");
 
-        return 1;
-    }
+    for( int i = 0; i < i+1; i++)
+    {
+
+
+        if( argc == 2 && isdigit(argv));
+        {
+            return 1;
+        }
+
+        else
+        {
+            printf("Usage: ./caesar key\n");
+
+            return 0;
+        }
+
+        }
+
 
     //Check for the charcters present inside argv[] if they are digits or not
 
