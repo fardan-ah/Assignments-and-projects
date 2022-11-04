@@ -3,7 +3,7 @@
 #include <ctype.h>
 #include <string.h>
 
-int only_digits(string);
+bool only_digits(string s);
 
 int main(int argc, string argv[])
 {
@@ -47,7 +47,7 @@ int main(int argc, string argv[])
     //if the character is a letter rotate it with the key
 }
 
-int only_digits(string argv)
+bool only_digits(string s)
 {
     if(isdigit(argv))
     {
