@@ -10,8 +10,9 @@ int main(int argc, string argv[])
     for( int i = 0; i < i+1; i++)
     {
 
+        
 
-        if( argc == 2 && isdigit(argv[i]));
+        if( argc == 2 && isdigit(int atoi(string argv)));
         {
             return 1;
         }
