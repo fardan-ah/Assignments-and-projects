@@ -29,7 +29,7 @@ int main(int argc, string argv[])
 
     //Check for the charcters present inside argv[] if they are digits or not
 
-    if(only_digits(argv) == false)
+    if(only_digits(argv))
     {
         printf("Usage: ./caesar key\n");
         return 1;
