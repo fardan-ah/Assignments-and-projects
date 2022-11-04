@@ -11,7 +11,7 @@ int main(int argc, string argv[])
     {
 
 
-        if( argc == 2 && isdigit(argv));
+        if( argc == 2 && isdigit(argv[i]));
         {
             return 1;
         }
