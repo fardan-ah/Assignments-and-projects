@@ -29,6 +29,11 @@ int main(int argc, string argv[])
 
     //Check for the charcters present inside argv[] if they are digits or not
 
+    if(only_digits==true)
+    {
+        
+    }
+
     //convert arg[1] from string to an int
 
     //Prompt user for a plaintext
@@ -36,7 +41,7 @@ int main(int argc, string argv[])
     //if the character is a letter rotate it with the key
 }
 
-int only_digit(string argv)
+int only_digits(string argv)
 {
-    
+
 }
