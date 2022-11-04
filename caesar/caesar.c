@@ -27,19 +27,18 @@ int main(int argc, string argv[])
         }
 
 
-    //Check for the charcters present inside argv[] if they are digits or not
-    for(int i = 0; i<i+1 ; i++)
-    {
-        if(only_digits(argv[i]))
-        {
-            printf("Usage: ./caesar key\n");
-            return 1;
-        }
+    //Check for the charcters present inside argv[1] if they are digits or not
 
-        else
-        {
-            return 0;
-        }
+    if(only_digits(argv[1]) == false)
+    {
+        printf("Usage: ./caesar key\n");
+        return 1;
+    }
+
+    else
+    {
+        return 0;
+
     }
 
     //convert arg[1] from string to an int
