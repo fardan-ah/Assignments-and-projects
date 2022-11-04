@@ -36,4 +36,7 @@ int main(int argc, string argv[])
     //if the character is a letter rotate it with the key
 }
 
-int only_s
+int only_digit(string argv)
+{
+    
+}
