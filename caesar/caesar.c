@@ -12,7 +12,7 @@ int main(int argc, string argv[])
     for( int i = 0; i < i+1; i++)
     {
 
-        if( argc == 2);
+        if( argc == 2)
         {
             return 1;
         }
@@ -31,7 +31,13 @@ int main(int argc, string argv[])
 
     if(only_digits(argv)==false)
     {
-        
+        printf("Usage: ./caesar key\n");
+        return 1;
+    }
+
+    else
+    {
+        return 0;
     }
 
     //convert arg[1] from string to an int
@@ -43,5 +49,13 @@ int main(int argc, string argv[])
 
 int only_digits(string argv)
 {
+    if(isdigit(argv))
+    {
+        return true;
+    }
 
+    else
+    {
+        return false;
+    }
 }
