@@ -43,6 +43,7 @@ int main(int argc, string argv[])
     //Prompt user for a plaintext
     string t = get_string("plaintext: \n");
     //if the character is a letter rotate it with the key
+    printf("%s\n", rotate())
 }
 
 bool only_digits(string s)
@@ -68,4 +69,5 @@ int rotate(string c, int k)
         c[i] = i + k;
 
     }
+    return c;
 }
