@@ -46,7 +46,7 @@ int main(int argc, string argv[])
 bool only_digits(string s)
 {
 
-    if(isdigit(s[1]))
+    if(isdigit(s))
     {
             return true;
     }
