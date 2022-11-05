@@ -9,9 +9,6 @@ int main(int argc, string argv[])
 {
     //Check whether the command line prvided is correct or not
 
-    for( int i = 0; i < i+1; i++)
-    {
-
         if( argc == 2)
         {
             return 1;
@@ -21,9 +18,7 @@ int main(int argc, string argv[])
         {
             printf("Usage: ./caesar key\n");
 
-            return 0;
-        }
-
+            return 0;         //  ./caesar 1 2 3
         }
 
 
