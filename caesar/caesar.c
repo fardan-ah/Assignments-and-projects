@@ -49,10 +49,9 @@ bool only_digits(string s)
     {
         if(isalpha(s[i]))
         {
-            printf("yes\n");
-            return 0;
+            return false;
         }
     }
-    printf("nos\n");
-    return 1;
+
+    return true;
 }
