@@ -47,7 +47,7 @@ bool only_digits(string s)
 {
     for( int i = 0, len = strlen(s); i<len; i++)
     {
-        if(isalpha(s[i]))
+        if(isdigit(s[i]))
         {
             return false;
         }
