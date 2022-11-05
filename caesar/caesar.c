@@ -4,6 +4,7 @@
 #include <string.h>
 
 bool only_digits(string s);
+int rotate(char c, int k);
 
 int main(int argc, string argv[])
 {
@@ -58,4 +59,9 @@ bool only_digits(string s)
         }
     }
     return 0;
+}
+
+int rotate(char c, int k)
+{
+    
 }
