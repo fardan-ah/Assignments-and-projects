@@ -37,9 +37,10 @@ int main(int argc, string argv[])
     }
 
     //convert arg[1] from string to an int
+    int atoi(argv);
 
     //Prompt user for a plaintext
-
+    string t = get_string("plaintext: \n");
     //if the character is a letter rotate it with the key
 }
 
