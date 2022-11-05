@@ -45,13 +45,15 @@ int main(int argc, string argv[])
 
 bool only_digits(string s)
 {
-
-    if(isdigit(s))
+    for(int i=0, len= strlen(s); i<len; i++)
     {
+        if(isdigit(s[i]))
+        {
             return true;
-    }
-    else
-    {
-        return false;
+        }
+        else
+        {
+            return false;
+        }
     }
 }
