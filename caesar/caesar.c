@@ -4,7 +4,7 @@
 #include <string.h>
 
 bool only_digits(string s);
-int rotate(string c, int k);
+int rotate(char c, int k);
 
 int main(int argc, string argv[])
 {
@@ -38,12 +38,15 @@ int main(int argc, string argv[])
     }
 
     //convert arg[1] from string to an int
-    int atoi(argv);
+    int atoi(argv[1]);
 
     //Prompt user for a plaintext
     string t = get_string("plaintext: \n");
     //if the character is a letter rotate it with the key
-    printf("%s\n", rotate())
+    for(int i=0; i<5;i++)
+    {
+        string ciph= rotate(t[i],atoi)
+    }
 }
 
 bool only_digits(string s)
@@ -62,12 +65,10 @@ bool only_digits(string s)
     return 0;
 }
 
-int rotate(string c, int k)
+int rotate(char c, int k)
 {
-    for(int i=0, len=strlen(c) ; i<len; i++)
-    {
-        c[i] = i + k;
 
-    }
+        c = c + k;
+
     return c;
 }
