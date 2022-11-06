@@ -52,12 +52,14 @@ int count_command(int c)
 
 bool only_digits(string s)
 {
-
-        if(isdigit(s[0]))
+    for(int i=0, len = strlen(s); i<len; i++)
+    {
+        if(s[i] != isdigit(s[i]))
         {
-            return true;
+            return false;
         }
-    return false;
+    }
+    return true;
 }
 
 int rotate(char c, int k)
