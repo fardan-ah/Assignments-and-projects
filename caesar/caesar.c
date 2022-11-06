@@ -34,6 +34,7 @@ int main(int argc, string argv[])
     {
         string ciph= rotate(txt[i],atoi);
     }
+    printf("%s\n", ciph);
 }
 
 int count_command(int c)
