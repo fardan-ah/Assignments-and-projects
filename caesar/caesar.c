@@ -30,10 +30,10 @@ int main(int argc, string argv[])
     string txt = get_string("plaintext: \n");
 
     //if the character is a letter rotate it with the key
-    // for(int i=0; i<5;i++)
-    // {
-    //     string ciph= rotate(t[i],atoi)
-    // }
+    for(int i=0; i<5;i++)
+    {
+        string ciph= rotate(txt[i],atoi);
+    }
 }
 
 int count_command(int c)
@@ -69,6 +69,6 @@ int rotate(char c, int k)
     {
         c = (p + k) % 26;
     }
-    
+
     return c;
 }
