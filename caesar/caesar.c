@@ -65,8 +65,10 @@ bool only_digits(string s)
 
 int rotate(char c, int k)
 {
-
-        c = c + k;
-
+    if(isupper(c) || islower(c))
+    {
+        c = (p + k) % 26;
+    }
+    
     return c;
 }
