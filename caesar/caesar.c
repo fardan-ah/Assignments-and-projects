@@ -30,11 +30,12 @@ int main(int argc, string argv[])
     string txt = get_string("plaintext: \n");
 
     //if the character is a letter rotate it with the key
+    int ciph;
     for(int i=0; i<i+1;i++)
     {
-        rotate(txt[i], argv);
+       ciph = rotate(txt[i], atoi(&argv[1]));
     }
-    printf("%s\n", ciph);
+    printf("%i\n", ciph);
 }
 
 int count_command(int c)
