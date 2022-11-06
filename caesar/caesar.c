@@ -28,7 +28,7 @@ int main(int argc, string argv[])
     int ciph;
     for(int i=0; i<i+1;i++)
     {
-       ciph = rotate(txt[i], atoi(&argv[1]));
+       ciph = rotate(txt[i], atoi(& argv[1]));
     }
     printf("%i\n", ciph);
     return 0;
