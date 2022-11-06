@@ -30,7 +30,7 @@ int main(int argc, string argv[])
     string txt = get_string("plaintext: \n");
 
     //if the character is a letter rotate it with the key
-    for(int i=0; i<5;i++)
+    for(int i=0; i<i+1;i++)
     {
         rotate((char) txt[i], atoi);
     }
