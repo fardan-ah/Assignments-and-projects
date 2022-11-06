@@ -59,12 +59,8 @@ bool only_digits(string s)
         {
             return true;
         }
-        else
-        {
-            return false;
-        }
     }
-    return 0;
+    return false;
 }
 
 int rotate(char c, int k)
