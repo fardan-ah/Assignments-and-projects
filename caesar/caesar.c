@@ -25,10 +25,9 @@ int main(int argc, string argv[])
     string txt = get_string("plaintext: \n");
 
     //if the character is a letter rotate it with the key
-    int ciph;
     for(int i=0; i<i+1;i++)
     {
-       ciph = rotate(txt[i], atoi(& argv[1]));
+        rotate(txt[i], atoi(& argv[1]));
     }
     return 0;
 }
@@ -64,7 +63,7 @@ int rotate(char c, int k)
 {
     if(isupper(c) || islower(c))
     {
-        c = (c + k) % 26;
+        (int) c = ((int)c + k) % 26;
     }
 
     return c;
