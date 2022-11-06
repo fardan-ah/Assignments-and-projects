@@ -24,6 +24,8 @@ int main(int argc, string argv[])
     }
 
     //convert arg[1] from string to an int
+    int atoi = argv[1];
+
     // int atoi(argv[1]);
 
     //Prompt user for a plaintext
