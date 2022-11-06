@@ -32,7 +32,7 @@ int main(int argc, string argv[])
     //if the character is a letter rotate it with the key
     for(int i=0; i<i+1;i++)
     {
-        rotate((char) txt[i], argv[1]);
+        rotate(txt[i], argv);
     }
     printf("%s\n", ciph);
 }
