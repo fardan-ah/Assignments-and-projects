@@ -44,7 +44,7 @@ int main(int argc, string argv[])
 
 int count_command(int c)
 {
-    if( argc == 2 )
+    if( c == 2 )
         {
             return 1;
         }
