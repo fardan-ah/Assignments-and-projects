@@ -30,7 +30,6 @@ int main(int argc, string argv[])
     {
        ciph = rotate(txt[i], atoi(& argv[1]));
     }
-    printf("%i\n", ciph);
     return 0;
 }
 
