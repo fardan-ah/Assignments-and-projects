@@ -18,11 +18,6 @@ int main(int argc, string argv[])
         return 1;
     }
 
-    else
-    {
-        return 0;
-    }
-
     //convert arg[1] from string to an int
     int atoi(string argv[1]);
 
@@ -36,6 +31,7 @@ int main(int argc, string argv[])
        ciph = rotate(txt[i], atoi(&argv[1]));
     }
     printf("%i\n", ciph);
+    return 0;
 }
 
 int count_command(int c)
