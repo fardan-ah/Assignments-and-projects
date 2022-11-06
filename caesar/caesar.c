@@ -25,9 +25,9 @@ int main(int argc, string argv[])
 
     //Check for the charcters present inside argv[1] if they are digits or not
 
-   bool digit = only_digits(argv[1]);
+   
 
-    if(digit == false)
+    if(only_digits(argv[1]) == false)
     {
         printf("Usage: ./caesar key\n");
         return 1;
