@@ -25,7 +25,7 @@ int main(int argc, string argv[])
 
     //Check for the charcters present inside argv[1] if they are digits or not
 
-    string digit = only_digits(argv);
+    char digit = only_digits(argv);
 
     if(digit == false)
     {
