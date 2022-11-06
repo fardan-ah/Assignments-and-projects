@@ -24,12 +24,11 @@ int main(int argc, string argv[])
     }
 
     //convert arg[1] from string to an int
-    int atoi = argv[1];
-
-    // int atoi(argv[1]);
+    int atoi(string argv[1]);
 
     //Prompt user for a plaintext
-    // string t = get_string("plaintext: \n");
+    string txt = get_string("plaintext: \n");
+
     //if the character is a letter rotate it with the key
     // for(int i=0; i<5;i++)
     // {
