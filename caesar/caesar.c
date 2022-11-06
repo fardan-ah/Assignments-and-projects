@@ -22,7 +22,7 @@ int main(int argc, string argv[])
     int atoi(string argv[1]);
 
     //Prompt user for a plaintext
-    string txt = get_string("plaintext: \n");
+    string txt = get_string("plaintext: ");
 
     //if the character is a letter rotate it with the key
     for(int i=0; i<i+1;i++)
@@ -63,6 +63,7 @@ int rotate(char c, int k)
 {
     if(isupper(c) || islower(c))
     {
+        
         (int) c = ((int) c + k) % 26;
     }
 
