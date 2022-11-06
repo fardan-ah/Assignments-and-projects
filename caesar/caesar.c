@@ -25,6 +25,7 @@ int main(int argc, string argv[])
 
     //convert arg[1] from string to an int
     int atoi(string argv[1]);
+    int key = atoi;
 
     //Prompt user for a plaintext
     string txt = get_string("plaintext: \n");
