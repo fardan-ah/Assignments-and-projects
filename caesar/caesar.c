@@ -63,7 +63,7 @@ int rotate(char c, int k)
 {
     if(isupper(c) || islower(c))
     {
-        (int) c = ((int)c + k) % 26;
+        (int) c = ((int) c + k) % 26;
     }
 
     return c;
