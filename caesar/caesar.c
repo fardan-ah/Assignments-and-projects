@@ -25,7 +25,7 @@ int main(int argc, string argv[])
 
     //Check for the charcters present inside argv[1] if they are digits or not
 
-    string digit = only_digits(argv[1]);
+   bool digit = only_digits(argv[1]);
 
     if(digit == false)
     {
@@ -40,15 +40,15 @@ int main(int argc, string argv[])
     }
 
     //convert arg[1] from string to an int
-    int atoi(argv[1]);
+    // int atoi(argv[1]);
 
     //Prompt user for a plaintext
-    string t = get_string("plaintext: \n");
+    // string t = get_string("plaintext: \n");
     //if the character is a letter rotate it with the key
-    for(int i=0; i<5;i++)
-    {
-        string ciph= rotate(t[i],atoi)
-    }
+    // for(int i=0; i<5;i++)
+    // {
+    //     string ciph= rotate(t[i],atoi)
+    // }
 }
 
 bool only_digits(string s)
