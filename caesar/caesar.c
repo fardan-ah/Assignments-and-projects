@@ -9,14 +9,9 @@ int rotate(char c, int k);
 int main(int argc, string argv[])
 {
     //Check whether the command line prvided is correct or not
-
     count_command(argc);
 
-
     //Check for the charcters present inside argv[1] if they are digits or not
-
-
-
     if(only_digits(argv[1]) == false)
     {
         printf("Usage: ./caesar key\n");
@@ -25,9 +20,7 @@ int main(int argc, string argv[])
 
     else
     {
-        printf("nOPE\n");
         return 0;
-
     }
 
     //convert arg[1] from string to an int
