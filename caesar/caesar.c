@@ -25,7 +25,7 @@ int main(int argc, string argv[])
 
     //Check for the charcters present inside argv[1] if they are digits or not
 
-   
+
 
     if(only_digits(argv[1]) == false)
     {
@@ -53,13 +53,11 @@ int main(int argc, string argv[])
 
 bool only_digits(string s)
 {
-    for(int i=0, len= strlen(s); i<len; i++)
-    {
-        if(isdigit(s[i]))
+
+        if(isdigit(s[0]))
         {
             return true;
         }
-    }
     return false;
 }
 
