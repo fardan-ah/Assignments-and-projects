@@ -25,7 +25,6 @@ int main(int argc, string argv[])
 
     //convert arg[1] from string to an int
     int atoi(string argv[1]);
-    int key = atoi;
 
     //Prompt user for a plaintext
     string txt = get_string("plaintext: \n");
@@ -33,7 +32,7 @@ int main(int argc, string argv[])
     //if the character is a letter rotate it with the key
     for(int i=0; i<i+1;i++)
     {
-        rotate((char) txt[i], atoi);
+        rotate((char) txt[i], argv[1]);
     }
     printf("%s\n", ciph);
 }
