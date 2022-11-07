@@ -25,9 +25,10 @@ int main(int argc, string argv[])
     string txt = get_string("plaintext: ");
 
     //if the character is a letter rotate it with the key
+    printf("ciphertext: ");
     for(int i=0; i<i+1;i++)
     {
-        rotate(txt[i], atoi(& argv[1]));
+       printf("%c", rotate(txt[i], atoi(& argv[1])) );
     }
     return 0;
 }
