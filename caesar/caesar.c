@@ -4,7 +4,7 @@
 #include <string.h>
 int count_command(int c);
 bool only_digits(string s);
-int rotate(char c, int k);
+char rotate(char c, int k);
 
 int main(int argc, string argv[])
 {
@@ -59,7 +59,7 @@ bool only_digits(string s)
     return true;
 }
 
-int rotate(char c, int k)
+char rotate(char c, int k)
 {
     if(isupper(c) || islower(c))
     {
