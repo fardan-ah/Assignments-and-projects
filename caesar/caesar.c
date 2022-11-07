@@ -50,13 +50,13 @@ int count_command(int c)
 
 bool only_digits(string s)
 {
-    for(int i=0, len = strlen(s); i<len; i++)
-    {
-        if(isalpha(s[i]))
+    // for(int i=0, len = strlen(s); i<len; i++)
+    // {
+        if(isdigit(s[1]))
         {
             return false;
         }
-    }
+    // }
     return true;
 }
 
