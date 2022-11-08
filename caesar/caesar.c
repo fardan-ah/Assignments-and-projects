@@ -25,7 +25,7 @@ int main(int argc, string argv[])
     }
 
     //convert arg[1] from string to an int
-    int atoi(string argv[1]);
+    // int atoi(string argv[1]);
 
     //Prompt user for a plaintext
     string txt = get_string("plaintext: ");
@@ -34,8 +34,9 @@ int main(int argc, string argv[])
     printf("ciphertext: ");
     for(int i=0, len= strlen(txt); i<len;i++)
     {
-       printf("%i", rotate(txt[i], atoi(argv[1])) );
+       printf("%c", rotate(txt[i], atoi(argv[1])) );
     }
+    printf("\n");
     return 0;
 }
 
@@ -63,14 +64,14 @@ char rotate(char c, int k)
     {
         c = c - 'A';
         c = ( c +  k ) ;
-        // c = c + 'A';
+        c = c + 'A';
     }
 
     if(islower(c))
     {
         c = c - 'a';
-        // c = ( c +  k ) ;
-        // c = c + 'a';
+        c = ( c +  k ) ;
+        c = c + 'a';
     }
 
     return c;
