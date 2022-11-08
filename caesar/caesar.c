@@ -53,13 +53,18 @@ bool only_digits(string s)
     // int len = strlen(s);
    for(int i=0, len = strlen(s); i<len; i++)
    {
+        if(isdigit(s[i]))
+        {
+            i++
+        }
+   }
+
         if(i==strlen(s))
         {
             return true;
         }
 
         return false;
-    }
 }
 
 char rotate(char c, int k)
