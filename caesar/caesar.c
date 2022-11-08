@@ -79,5 +79,5 @@ char rotate(char c, int k)
         c = ( c + k) % 26;
     }
 
-    return (char) c;
+    return (int) c;
 }
