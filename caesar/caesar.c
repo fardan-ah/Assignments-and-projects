@@ -30,7 +30,7 @@ int main(int argc, string argv[])
 
     //if the character is a letter rotate it with the key
     printf("ciphertext: ");
-    for(int i=0; i<i+1;i++)
+    for(int i=0, len= strlen(txt); i<len;i++)
     {
        printf("%c", rotate(txt[i], atoi(& argv[1])) );
     }
