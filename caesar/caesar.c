@@ -60,13 +60,15 @@ char rotate(char c, int k)
     if(isupper(c))
     {
         c = c - 'A';
-        c = ( (char) c +  k ) % 26;
+        c = ( c +  k ) % 26;
+        c = c + 'A';
     }
 
     if(islower(c))
     {
         c = c - 'a';
-        c = ( (char) c +  k ) % 26;
+        c = ( c +  k ) % 26;
+        c = c + 'a';
     }
 
     return c;
