@@ -50,7 +50,8 @@ int count_command(int c)
 
 bool only_digits(string s)
 {
-    int i=0, len = strlen(s);
+    int i=0;
+    int len = strlen(s);
 
    while(isdigit(s[i]) && i<len)
    {
