@@ -32,7 +32,7 @@ int main(int argc, string argv[])
     printf("ciphertext: ");
     for(int i=0, len= strlen(txt); i<len;i++)
     {
-       printf("%c\n", rotate(txt[i], atoi(& argv[1])) );
+       printf("%i\n", rotate(txt[i], atoi(& argv[1])) );
     }
     return 0;
 }
