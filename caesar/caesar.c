@@ -52,7 +52,7 @@ bool only_digits(string s)
 {
     int i=0, len = strlen(s);
 
-   while(isdigit(s[i] && i<len))
+   while(isdigit(s[i]) && i<len)
    {
     i++;
    }
