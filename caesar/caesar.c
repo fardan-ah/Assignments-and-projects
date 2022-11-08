@@ -54,11 +54,11 @@ bool only_digits(string s)
     int i=0;
     do
     {
-        i++
+        i++;
     }
     while(isdigit(s[i]));
 
-    if(i==10)
+    if(i==strlen(s))
     {
         return true;
     }
