@@ -51,13 +51,12 @@ int count_command(int c)
 bool only_digits(string s)
 {
     // int len = strlen(s);
-   for(int i=0, len = strlen(s); i<len; i++)
+    int i=0;
+   do
    {
-        if(isdigit(s[i]))
-        {
-            i++
-        }
+    i++;
    }
+   while(isdigits[i]);
 
         if(i==strlen(s))
         {
