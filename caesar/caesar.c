@@ -56,11 +56,13 @@ bool only_digits(string s)
         {
             i++;
         }
-        else if(i = len)
+        else if(i == len)
         {
             return true;
         }
     }
+
+    return false;
 }
 
 char rotate(char c, int k)
