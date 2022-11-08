@@ -50,18 +50,19 @@ int count_command(int c)
 
 bool only_digits(string s)
 {
-    // int len = strlen(s);
+    int i=0, len = strlen(s);
+
    while(isdigit(s[i] && i<len))
    {
     i++;
    }
 
-        if(i==strlen(s))
-        {
-            return true;
-        }
+    if(i==strlen(s))
+    {
+        return true;
+    }
 
-        return false;
+    return false;
 }
 
 char rotate(char c, int k)
