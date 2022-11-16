@@ -1,12 +1,14 @@
 sort1 uses: Selection sort
 
 How do you know?: selection sort uses an algorithm that takes longer to execute than other algorithms.
-when executed with the txt files it takes longer to execute when compared to others
+when sort 1 is executed with txt files it takes longer to execute than others
 
-sort2 uses: TODO
+sort2 uses: Merge sort
 
-How do you know?: TODO
+How do you know?: Merge sort uses an algorithm that takes less time to execute than other algorithms.
+when sort 2 is executed with txt files it takes less time to execute than others
 
-sort3 uses: TODO
+sort3 uses: Bubble sort
 
-How do you know?: TODO
+How do you know?: Bubble sort uses an algorithm that takes less time to execute than Selection sort.
+when sort 3 is executed with txt files it takes less time to execute than selection sort
