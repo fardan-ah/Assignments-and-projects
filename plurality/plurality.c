@@ -87,6 +87,7 @@ void print_winner(void)
     {
        if(w < candidates[i].votes)
        {
+        w = candidates[i].votes;
         winner = candidates[i].name;
        }
     }
