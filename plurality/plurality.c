@@ -80,11 +80,12 @@ bool vote(string name)
 // Print the winner (or winners) of the election
 void print_winner(void)
 {
-    string winner = candidates[0].name;
-    
+    int w = candidates[0].votes;
+    string winner;
+
     for (int i=0; i < candidate_count; i++)
     {
-       if(winner < candidates[i].votes)
+       if(w < candidates[i].votes)
        {
         winner = candidates[i].name;
        }
