@@ -89,6 +89,10 @@ void print_winner(void)
             {
                 winner = candidates[i].name;
             }
+            else
+            {
+                winner = candidates[j].name;
+            }
         }
     }
     printf("%s \n", winner);
