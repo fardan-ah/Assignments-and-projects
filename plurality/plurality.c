@@ -71,6 +71,7 @@ bool vote(string name)
         if(candidates[i].name == name)
         {
             candidates[i].votes++;
+            return true;
         }
 
     }
