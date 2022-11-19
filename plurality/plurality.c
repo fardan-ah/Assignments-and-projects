@@ -81,26 +81,23 @@ bool vote(string name)
 void print_winner(void)
 {
     string winner_i;
-    string winner_j = NULL;
+    string winner_j;
+     int winnerone;
+     int winnertwo;
 
     for (int i=0; i < candidate_count; i++)
     {
        if(candidates[i].votes >= candidates[i+1].votes)
        {
+        winnerone = candidates[i].votes;
         winner_i = candidates[i].name;
        }
-
-    //    if(candidates[i].votes == candidates[i+1].votes)
-    //    {
-    //     winner_i = candidates[i].name;
-    //     winner_j = candidates[i+1].name;
-    //    }
     }
     printf("%s \n", winner_i);
 
     for (int i = 0; i < candidate_count; i++)
     {
-        if(winner_i == candidates[i].votes)
+        if(winnerone == candidates[i].votes)
         {
             winner_j = candidates[i].name;
             printf("%s \n", winner_j);
