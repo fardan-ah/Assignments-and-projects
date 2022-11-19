@@ -80,21 +80,18 @@ bool vote(string name)
 // Print the winner (or winners) of the election
 void print_winner(void)
 {
-    int w = 0;
     string winner;
 
     for (int i=0; i < candidate_count; i++)
     {
-       if(w < candidates[i].votes)
+       if(candidates[i].votes > candidates[i+1].votes)
        {
-        w = candidates[i].votes;
         winner = candidates[i].name;
        }
 
-       if(w == candidates[i].votes)
+       if(candidates[i].votes == candidates[i+1].votes)
        {
-        w = w && candidates[i].votes;
-        winner = w 
+        winner = candidates[i].names && candidates[i+1].names
        }
     }
     printf("%s \n", winner);
