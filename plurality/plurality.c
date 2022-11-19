@@ -86,12 +86,12 @@ void print_winner(void)
     {
        if(candidates[i].votes > candidates[i+1].votes)
        {
-        winner[MAX] = candidates[i].name;
+        winner[i] = candidates[i].name;
        }
 
        if(candidates[i].votes == candidates[i+1].votes)
        {
-        winner[MAX] = candidates[i].name && candidates[i+1].name;
+        winner[i] = candidates[i].name && candidates[i+1].name;
        }
     }
     printf("%s \n", winner);
