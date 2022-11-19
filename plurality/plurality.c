@@ -44,6 +44,8 @@ int main(int argc, string argv[])
         candidates[i].name = argv[i + 1];
         candidates[i].votes = 0;
     }
+    string NOT = candidates[i].name && candidates[i+1].name;
+    printf("%s \n",NOT);
 
     int voter_count = get_int("Number of voters: ");
 
