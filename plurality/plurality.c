@@ -90,11 +90,11 @@ void print_winner(void)
         winner_i = candidates[i].name;
        }
 
-       if(candidates[i].votes == candidates[i+1].votes)
-       {
-        winner_i = candidates[i].name;
-        winner_j = candidates[i+1].name;
-       }
+    //    if(candidates[i].votes == candidates[i+1].votes)
+    //    {
+    //     winner_i = candidates[i].name;
+    //     winner_j = candidates[i+1].name;
+    //    }
     }
     printf("%s %s \n", winner_i,winner_j);
     return;
