@@ -112,7 +112,7 @@ void print_winner(void)
         {
             if(candidates[i].votes > candidates[j+1].votes)
             {
-                sorted_votes[i+1] = candidates[i].votes;
+                sorted_votes[i] = candidates[i].votes;
             }
         }
 
