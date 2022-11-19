@@ -104,8 +104,8 @@ void print_winner(void)
     //     }
     // }
 
-    int sorted_votes[];
-
+    int sorted_votes[100];
+    //sorting every votes
     for (int i = 0; i < candidate_count; i++)
     {
         for (int j = 0; j < candidate_count; i++)
@@ -117,5 +117,7 @@ void print_winner(void)
         }
 
     }
+
+
     return;
 }
