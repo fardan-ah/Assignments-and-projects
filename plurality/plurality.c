@@ -104,7 +104,7 @@ void print_winner(void)
     //     }
     // }
 
-    string sorted_votes;
+    int sorted_votes[candidate_count];
 
     for (int i = 0; i < candidate_count; i++)
     {
@@ -117,5 +117,6 @@ void print_winner(void)
         }
 
     }
+    printf("%i", sorted_votes[1]);
     return;
 }
