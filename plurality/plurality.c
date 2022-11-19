@@ -105,5 +105,17 @@ void print_winner(void)
     // }
 
     string sorted_votes;
+
+    for (int i = 0; i < candidate_count; i++)
+    {
+        for (int i = 0; i < candidate_count; i++)
+        {
+            if(candidates[i].votes > candidates[j+1].votes)
+            {
+                sorted_votes[i+1] = candidates[i].votes;
+            }
+        }
+
+    }
     return;
 }
