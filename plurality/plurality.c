@@ -44,7 +44,7 @@ int main(int argc, string argv[])
         candidates[i].name = argv[i + 1];
         candidates[i].votes = 0;
     }
-    
+
     int voter_count = get_int("Number of voters: ");
 
     // Loop over all voters
@@ -89,6 +89,12 @@ void print_winner(void)
        {
         w = candidates[i].votes;
         winner = candidates[i].name;
+       }
+
+       if(w == candidates[i].votes)
+       {
+        w = w && candidates[i].votes;
+        winner = w 
        }
     }
     printf("%s \n", winner);
