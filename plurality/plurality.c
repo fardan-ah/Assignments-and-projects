@@ -82,15 +82,15 @@ void print_winner(void)
 {
     string winner_i;
     string winner_j;
-     int winnerone;
+     int winnerone = 0;
      int winnertwo;
 
     for (int i=0; i < candidate_count; i++)
     {
-       if(candidates[0].votes > candidates[i+1].votes)
+       if(candidates[i].votes > winnerone)
        {
-        winnerone = candidates[0].votes;
-        winner_i = candidates[0].name;
+        winnerone = candidates[i].votes;
+        winner_i = candidates[i].name;
        }
     }
     printf("%s \n", winner_i);
