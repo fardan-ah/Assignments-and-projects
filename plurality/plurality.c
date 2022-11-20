@@ -90,7 +90,7 @@ void print_winner(void)
        if(candidates[i].votes > winnerone)
        {
         winnerone = candidates[i].votes;
-        // winner_i = candidates[i].name;
+        winner_i = candidates[i].name;
        }
     }
     printf("%s \n", winner_i);
