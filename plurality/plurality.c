@@ -87,11 +87,12 @@ void print_winner(void)
 
     for (int i=0; i < candidate_count; i++)
     {
-       if(candidates[i].votes >= candidates[i+1].votes)
+       if(candidates[0].votes > candidates[i+1].votes)
        {
-        winnerone = candidates[i].votes;
-        winner_i = candidates[i].name;
+        winnerone = candidates[0].votes;
+        winner_i = candidates[0].name;
        }
+       else if(candidates[])
     }
     printf("%s \n", winner_i);
 
