@@ -93,7 +93,6 @@ void print_winner(void)
         winner_i = candidates[i].name;
        }
     }
-    printf("%s \n", winner_i);
 
     for (int i = 0; i < candidate_count; i++)
     {
