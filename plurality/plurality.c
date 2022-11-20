@@ -83,7 +83,6 @@ void print_winner(void)
     string winner_i;
     string winner_j;
     int winnerone = 0;
-    int winnertwo;
 
     for (int i = 0; i < candidate_count; i++)
     {
