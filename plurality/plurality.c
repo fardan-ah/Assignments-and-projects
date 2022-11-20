@@ -92,17 +92,16 @@ void print_winner(void)
         winnerone = candidates[0].votes;
         winner_i = candidates[0].name;
        }
-       else if(candidates[])
     }
     printf("%s \n", winner_i);
 
-    for (int i = 0; i < candidate_count; i++)
-    {
-        if(winnerone == candidates[i].votes)
-        {
-            winner_j = candidates[i].name;
-            printf("%s \n", winner_j);
-        }
-    }
+    // for (int i = 0; i < candidate_count; i++)
+    // {
+    //     if(winnerone == candidates[i].votes)
+    //     {
+    //         winner_j = candidates[i].name;
+    //         printf("%s \n", winner_j);
+    //     }
+    // }
     return;
 }
