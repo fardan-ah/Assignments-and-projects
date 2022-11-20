@@ -68,7 +68,7 @@ bool vote(string name)
 {
     for (int i = 0; i < candidate_count; i++)
     {
-        if(strcmp(name,candidates[i].name) == 0)
+        if (strcmp(name, candidates[i].name) == 0)
         {
             candidates[i].votes++;
             return true;
@@ -82,21 +82,21 @@ void print_winner(void)
 {
     string winner_i;
     string winner_j;
-     int winnerone = 0;
-     int winnertwo;
+    int winnerone = 0;
+    int winnertwo;
 
-    for (int i=0; i < candidate_count; i++)
+    for (int i = 0; i < candidate_count; i++)
     {
-       if(candidates[i].votes > winnerone)
-       {
-        winnerone = candidates[i].votes;
-        winner_i = candidates[i].name;
-       }
+        if (candidates[i].votes > winnerone)
+        {
+            winnerone = candidates[i].votes;
+            winner_i = candidates[i].name;
+        }
     }
 
     for (int i = 0; i < candidate_count; i++)
     {
-        if(winnerone == candidates[i].votes)
+        if (winnerone == candidates[i].votes)
         {
             winner_j = candidates[i].name;
             printf("%s \n", winner_j);
