@@ -98,7 +98,7 @@ void print_winner(void)
         if (winnerone == candidates[i].votes)
         {
             winner_j = candidates[i].name;
-            printf("%s \n", winner_j);
+            printf("%s\n", winner_j);
         }
     }
     return;
