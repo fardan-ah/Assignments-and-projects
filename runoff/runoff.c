@@ -144,7 +144,7 @@ void tabulate(void)
 {
     for (int i = 0; i < voter_count; i++)
     {
-        if (preferences[i][0] == candidates[i].votes && candidates[i].bool != true)
+        if (preferences[i][0] == candidates[i].votes && candidates[i].eliminated != true)
         {
             candidates[i].votes++;
         }
@@ -175,7 +175,7 @@ int find_min(void)
 
     for (int i = 0; i < candidate_count; i++)
     {
-        if (candidates[i].votes < min_votes && candidates[i].bool != true)
+        if (candidates[i].votes < min_votes && candidates[i].eliminated != true)
         {
             min_votes = candidates[i].votes;
         }
@@ -191,7 +191,7 @@ bool is_tie(int min)
 
     for (int i = 0; i < candidate_count; i++)
     {
-        if(candidates[i].votes == min || candidates[i].bool == true)
+        if(candidates[i].votes == min || candidates[i].eliminated == true)
         {
             tie_val++;
         }
