@@ -187,11 +187,12 @@ int find_min(void)
 // Return true if the election is tied between all candidates, false otherwise
 bool is_tie(int min)
 {
+    int  tie_val = 0;
     for (int i = 0; i < candidate_count; i++)
     {
         if(candidates[i].votes == min || candidates[i].bool == true)
         {
-            return true;
+            tie_val++;
         }
     }
     return false;
