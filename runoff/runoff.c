@@ -171,12 +171,17 @@ bool print_winner(void)
 // Return the minimum number of votes any remaining candidate has
 int find_min(void)
 {
+    int min_votes = 0;
+    
     for (int i = 0; i < candidate_count; i++)
     {
-        
+        if (candidates[i].votes < candidates[i+1].votes && candidates[i].bool != true)
+        {
+            min_votes = candidates[i].votes;
+        }
     }
 
-    return 0;
+    return min_votes;
 }
 
 // Return true if the election is tied between all candidates, false otherwise
