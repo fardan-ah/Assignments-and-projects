@@ -131,7 +131,7 @@ bool vote(int voter, int rank, string name)
     {
         if (strcmp(name,candidates[i].names) == 0)
         {
-            
+            preferences[i][j] = candidates[i].name;
             return true;
         }
     }
