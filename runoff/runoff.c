@@ -146,7 +146,7 @@ void tabulate(void)
     {
        for (int j = 0; j < candidate_count; j++)
         {
-            preferences[i][j]==
+            preferences[i][0]==
         }
     }
 
