@@ -133,7 +133,6 @@ bool vote(int voter, int rank, string name)
         if (strcmp(name,candidates[i].name) == 0)
         {
             preferences[voter][rank] = candidates[i].votes;
-            printf("%i",preferences[0][0]);
             return true;
         }
     }
