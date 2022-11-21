@@ -188,6 +188,7 @@ int find_min(void)
 bool is_tie(int min)
 {
     int  tie_val = 0;
+
     for (int i = 0; i < candidate_count; i++)
     {
         if(candidates[i].votes == min || candidates[i].bool == true)
@@ -195,6 +196,12 @@ bool is_tie(int min)
             tie_val++;
         }
     }
+
+    if (tie_val == candidate_count)
+    {
+        return true;
+    }
+    
     return false;
 }
 
