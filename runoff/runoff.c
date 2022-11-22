@@ -142,12 +142,16 @@ bool vote(int voter, int rank, string name)
 // Tabulate votes for non-eliminated candidates
 void tabulate(void)
 {
-    for (int i = 0; i < voter_count; i++)
+    for (int i = 0; i < candidate_count; i++)
     {
-        if (preferences[i][0] == candidates[i].votes && candidates[i].eliminated != true)
+        for (int j = 0; j < voter_count; i++)
         {
-            candidates[i].votes++;
+            if (preferences[j][0] == candidates[i].votes && candidates[i].eliminated != true)
+            {
+                candidates[i].votes++;
+            }
         }
+
     }
 
     return;
