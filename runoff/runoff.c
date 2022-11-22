@@ -152,7 +152,6 @@ void tabulate(void)
             if (preferences[j][0] == i && candidates[i].eliminated == false)
             {
                 candidates[i].votes++;
-                break;
             }
 
             if (candidates[i].eliminated == true)
