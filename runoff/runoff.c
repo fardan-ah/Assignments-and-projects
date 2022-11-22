@@ -147,7 +147,7 @@ void tabulate(void)
         for (int j = 0; j < voter_count; i++)
         {
             //By second loop every voter's preference is being checked
-            if (preferences[j][0] == candidates[i].votes && candidates[i].eliminated != true)
+            if (preferences[j][0] == i && candidates[i].eliminated != true)
             {
                 candidates[i].votes++;
             }
