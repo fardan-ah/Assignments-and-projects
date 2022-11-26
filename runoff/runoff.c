@@ -142,13 +142,6 @@ bool vote(int voter, int rank, string name)
 // Tabulate votes for non-eliminated candidates
 void tabulate(void)
 {
-    // for(int i=0; i<voter_count; i++)
-    // {
-    //     for(int j =0; j<candidate_count;j++)
-    //     {
-    //         printf("voter(%i) rank(%i) = %i\n",i,j, preferences[i][j]);
-    //     }
-    // }
     int s = 0;
 
     for (int i = 0; i < candidate_count; i++)
@@ -182,7 +175,7 @@ bool print_winner(void)
         //Checking if the candidate has half or more than half of the total votes
         if (candidates[i].votes > (voter_count/2))
         {
-            printf("%s", candidates[i].name);
+            printf("%s /n", candidates[i].name);
             return true;
         }
     }
