@@ -130,7 +130,7 @@ bool vote(int voter, int rank, string name)
 {
     for (int i = 0; i < candidate_count; i++)
     {
-        if (strcmp (name , candidates[i].name) == 0)
+        if (strcmp(name, candidates[i].name) == 0)
         {
             preferences[voter][rank] = i;
             return true;
@@ -173,7 +173,7 @@ bool print_winner(void)
     for (int i = 0; i < candidate_count; i++)
     {
         //Checking if the candidate has half or more than half of the total votes
-        if (candidates[i].votes > (voter_count/2))
+        if (candidates[i].votes > (voter_count / 2))
         {
             printf("%s /n", candidates[i].name);
             return true;
@@ -205,7 +205,7 @@ bool is_tie(int min)
 
     for (int i = 0; i < candidate_count; i++)
     {
-        if(candidates[i].votes == min || candidates[i].eliminated == true)
+        if (candidates[i].votes == min || candidates[i].eliminated == true)
         {
             tie_val++;
         }
