@@ -46,6 +46,7 @@ int main(int argc, char *argv[])
 
     while (fread(&d, sizeof(int16_t), 1, input))
     {
+        
         fwrite(&d, sizeof(int16_t), 1, output);
     }
 
