@@ -34,18 +34,21 @@ int main(int argc, char *argv[])
     float factor = atof(argv[3]);
 
     // TODO: Copy header from input file to output file
-    uint8_t[n];
+    int n = HEADER_SIZE;
+    uint8_t header[n];
 
-    fread(&uint8_t[n], sizeof(uint8_t), 1, input);
-    fwrite(&uint8_t[n], sizeof(uint8_t), 1, output);
+    fread(&header[n], sizeof(uint8_t), 1, input);
+    fwrite(&header[n], sizeof(uint8_t), 1, output);
 
     // TODO: Read samples from input file and write updated data to output file
-    int16_t[n];
+    int sample_size = 2;
+    int m = sample_size;
+    int16_t sample[m];
 
-    while (fread(&int16_t[n], sizeof(int16_t), 1, input))
+    while (fread(&sample[m], sizeof(int16_t), 1, input))
     {
-        int16_t[n] = int16_t[n] * factor;
-        fwrite(&int16_t[n], sizeof(int16_t), 1, output);
+        sample[m] = sample[m] * factor;
+        fwrite(&sample[m], sizeof(int16_t), 1, output);
     }
 
     // Close files
