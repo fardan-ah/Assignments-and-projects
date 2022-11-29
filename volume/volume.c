@@ -37,16 +37,14 @@ int main(int argc, char *argv[])
     char c;
 
     while (fread(&c, sizeof(uint8_t), 1, input))
-    {
         fwrite(&c, sizeof(uint8_t), 1, output);
-    }
 
     // TODO: Read samples from input file and write updated data to output file
     char d;
 
     while (fread(&d, sizeof(int16_t), 1, input))
     {
-        
+        d = d * factor;
         fwrite(&d, sizeof(int16_t), 1, output);
     }
 
