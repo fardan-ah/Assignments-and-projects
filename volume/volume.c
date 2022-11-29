@@ -36,8 +36,8 @@ int main(int argc, char *argv[])
     // TODO: Copy header from input file to output file
     char c;
 
-    while (fread(&c, sizeof(uint8_t), 1, input))
-        fwrite(&c, sizeof(uint8_t), 1, output);
+    fread(&c, sizeof(uint8_t), 1, input);
+    fwrite(&c, sizeof(uint8_t), 1, output);
 
     // TODO: Read samples from input file and write updated data to output file
     char d;
