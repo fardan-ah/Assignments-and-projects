@@ -41,14 +41,12 @@ int main(int argc, char *argv[])
     fwrite(&header[n], sizeof(uint8_t), 1, output);
 
     // TODO: Read samples from input file and write updated data to output file
-    int sample_size = 2;
-    int m = sample_size;
-    int16_t sample[m];
+    int16_t sample;
 
-    while (fread(&sample[m], sizeof(int16_t), 1, input))
+    while (fread(&sample, sizeof(int16_t), 1, input))
     {
-        sample[m] = sample[m] * factor;
-        fwrite(&sample[m], sizeof(int16_t), 1, output);
+        sample = sample * factor;
+        fwrite(&sample, sizeof(int16_t), 1, output);
     }
 
     // Close files
