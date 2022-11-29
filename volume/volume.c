@@ -34,9 +34,17 @@ int main(int argc, char *argv[])
     float factor = atof(argv[3]);
 
     // TODO: Copy header from input file to output file
-    char c;
+    char c,d;
 
-    while (fread(&c,uint8_t ptr, sizeof(uint8_t), ))
+    while (fread(&c, sizeof(uint8_t), 1, input))
+    {
+        fwrite(&c, sizeof(uint8_t), 1, output);
+    }
+
+    while (fread(&d, sizeof(int16_t), 1, input))
+    {
+        fwrite(&d, sizeof(int16_t), 1, output);
+    }
 
     // TODO: Read samples from input file and write updated data to output file
 
