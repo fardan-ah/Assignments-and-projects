@@ -3,25 +3,7 @@
 // Convert image to grayscale
 void grayscale(int height, int width, RGBTRIPLE image[height][width])
 {
-    float average = rgbtBlue + rgbtGreen + rgbtRed/3;
-
-    for(float i = 0; i < average; i++)
-    {
-        if(average >= i && average < (i + 0.4))
-        {
-            RGBTRIPLE.rgbtBlue = average;
-            RGBTRIPLE.rgbtGreen = average;
-            RGBTRIPLE.rgbtRed = average;
-        }
-
-        if(average >= (i + 0.5) && average < (i + 0.9) )
-        {
-            RGBTRIPLE.rgbtBlue = average + 1;
-            RGBTRIPLE.rgbtGreen = average + 1;
-            RGBTRIPLE.rgbtRed = average + 1;
-        }
-    }
-
+    
     return;
 }
 
