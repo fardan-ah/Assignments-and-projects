@@ -44,7 +44,8 @@ int main(int argc, char *argv[])
 
     while (fread(&sample, sizeof(int16_t), 1, input))
     {
-        sample = sample * factor;
+        //update volume
+        sample *= factor;
         fwrite(&sample, sizeof(int16_t), 1, output);
     }
 
