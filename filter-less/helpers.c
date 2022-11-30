@@ -14,7 +14,7 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
             RGBTRIPLE.rgbtRed = average;
         }
 
-        if(average >= i && average < (i + 0.5) )
+        if(average >= (i + 0.5) && average < (i + 0.9) )
         {
             RGBTRIPLE.rgbtBlue = average + 1;
             RGBTRIPLE.rgbtGreen = average + 1;
