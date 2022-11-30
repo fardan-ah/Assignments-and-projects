@@ -5,9 +5,9 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
 {
     float average = (RGBTRIPLE.rgbtBlue + RGBTRIPLE.rgbtGreen + RGBTRIPLE.Red) /3;
 
-    for(float i = 0.1, j = 0.9; i < average; i++)
+    for(float i = 0, j = 0.9; i < average; i++)
     {
-        if(average > )
+        if(average > i && average < (i + 1.4))
         RGBTRIPLE.rgbtBlue = average;
         RGBTRIPLE.rgbtGreen = average;
         RGBTRIPLE.rgbtRed = average;
