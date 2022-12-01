@@ -60,7 +60,8 @@ void sepia(int height, int width, RGBTRIPLE image[height][width])
                     break;
                 }
             }
-            
+
+            //
             //Equating all the values to the algorithmic value
             image[i][j].rgbtBlue = sepiaBlue;
             image[i][j].rgbtGreen = sepiaGreen;
