@@ -61,7 +61,11 @@ void sepia(int height, int width, RGBTRIPLE image[height][width])
                 }
             }
 
-            //
+            //Checking if the colour values are greater than 255
+            if(sepiaRed > 255)
+            {
+                sepiaRed = 255;
+            }
             //Equating all the values to the algorithmic value
             image[i][j].rgbtBlue = sepiaBlue;
             image[i][j].rgbtGreen = sepiaGreen;
