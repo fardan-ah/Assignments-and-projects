@@ -17,15 +17,20 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
             {
                 if (average >= f + .5 && average <= f + .9)
                 {
-                    average++;
+                    image[i][j].rgbtBlue = average + 1;
+                    image[i][j].rgbtGreen = average + 1;
+                    image[i][j].rgbtRed = average + 1;
+                    break;
+                }
+
+                else
+                {
+                    image[i][j].rgbtBlue = average;
+                    image[i][j].rgbtGreen = average;
+                    image[i][j].rgbtRed = average;
+                    break;
                 }
             }
-            
-            //Equating all the values to the average value
-            image[i][j].rgbtBlue = average;
-            image[i][j].rgbtGreen = average;
-            image[i][j].rgbtRed = average;
-
         }
     }
     return;
