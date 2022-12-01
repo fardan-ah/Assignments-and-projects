@@ -12,6 +12,12 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
             //finding the average of Red,Green and blue
             int average = (image[i][j].rgbtBlue + image[i][j].rgbtGreen + image[i][j].rgbtRed)/3;
 
+            //Rounding of to the nearest integer
+            for (int i = 0; i < average + 1; i++)
+            {
+                
+            }
+
             //Equating all the values to the average value
             image[i][j].rgbtBlue = average;
             image[i][j].rgbtGreen = average;
