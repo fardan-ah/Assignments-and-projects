@@ -49,6 +49,25 @@ void sepia(int height, int width, RGBTRIPLE image[height][width])
             sepiaGreen = .349 * image[i][j].rgbtRed + .686 * image[i][j].rgbtGreen + .168 * image[i][j].rgbtBlue;
             sepiaBlue = .272 * image[i][j].rgbtRed + .534 * image[i][j].rgbtGreen + .131 * image[i][j].rgbtBlue;
 
+            //Rounding of to the nearest integer
+            for (float f = 0; f < average + 1; f++)
+            {
+                if (average >= f + .5 && average <= f + .9)
+                {
+                    image[i][j].rgbtBlue = average + 1;
+                    image[i][j].rgbtGreen = average + 1;
+                    image[i][j].rgbtRed = average + 1;
+                    break;
+                }
+
+                else
+                {
+                    image[i][j].rgbtBlue = average;
+                    image[i][j].rgbtGreen = average;
+                    image[i][j].rgbtRed = average;
+                    break;
+                }
+            }
             //Equating all the values to the algorithmic value
             image[i][j].rgbtBlue = sepiaBlue;
             image[i][j].rgbtGreen = sepiaGreen;
