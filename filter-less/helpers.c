@@ -54,7 +54,7 @@ void sepia(int height, int width, RGBTRIPLE image[height][width])
             {
                 if (sepiaRed >= f + .5 && sepiaRed <= f + .9)
                 {
-                    sepiaRed;
+                    sepiaRed++;
                     break;
                 }
 
