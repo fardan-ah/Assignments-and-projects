@@ -2,18 +2,18 @@
 
 int main(void)
 {
-    float num;
+    int num;
     printf("Enter:\n");
-    scanf("%f", &num);
+    scanf("%i", &num);
     for (float f = 0; f < num + 1; f++)
             {
                 if (num >= f + .5 && num <= f + .9)
                 {
                     num++;
-                    printf("Increment = %.3f", num);
+                    printf("Increment = %i", num);
                     break;
                 }
             }
 
-            printf("n increment = %.3f\n", num);
+            printf("n increment = %i\n", num);
 }
