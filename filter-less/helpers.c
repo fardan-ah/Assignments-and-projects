@@ -57,12 +57,20 @@ void sepia(int height, int width, RGBTRIPLE image[height][width])
                     sepiaRed++;
                     break;
                 }
-
-                else
+            }
+            for (float f = 0; f < sepiaGreen + 1; f++)
+            {
+                if (sepiaGreen >= f + .5 && sepiaGreen <= f + .9)
                 {
-                    image[i][j].rgbtBlue = average;
-                    image[i][j].rgbtGreen = average;
-                    image[i][j].rgbtRed = average;
+                    sepiaGreen++;
+                    break;
+                }
+            }
+            for (float f = 0; f < sepiaBlue + 1; f++)
+            {
+                if (sepiaBlue >= f + .5 && sepiaBlue <= f + .9)
+                {
+                    sepiaBlue++;
                     break;
                 }
             }
