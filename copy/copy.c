@@ -9,7 +9,7 @@ int main(void)
             {
                 if (num >= f + .5 && num <= f + .9)
                 {
-                    num +=;
+                    num ++;
                     printf("Increment = %.3f", num);
                     break;
                 }
