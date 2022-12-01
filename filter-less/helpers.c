@@ -12,7 +12,7 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
             //finding the average of Red,Green and blue
             int average = (image[i][j].rgbtBlue + image[i][j].rgbtGreen + image[i][j].rgbtRed)/3;
 
-            //Rounding of to the nearest integer
+            //Rounding off to the nearest integer
             for (float f = 0; f < average + 1; f++)
             {
                 if (average >= f + .5 && average <= f + .9)
@@ -20,10 +20,11 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
                     average++;
                 }
             }
-                //Equating all the values to the average value
-                image[i][j].rgbtBlue = average + 1;
-                image[i][j].rgbtGreen = average + 1;
-                image[i][j].rgbtRed = average + 1;
+            
+            //Equating all the values to the average value
+            image[i][j].rgbtBlue = average;
+            image[i][j].rgbtGreen = average;
+            image[i][j].rgbtRed = average;
 
         }
     }
