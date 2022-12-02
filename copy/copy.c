@@ -9,11 +9,8 @@ int main(void)
     {
         for(int j=0; j<5;j++)
         {
-            images[i][j] = get_int("Enter ");
-        }
-    }
-
-    int temp[4];
+            image[i][j] = get_int("Enter ");
+            int temp[4];
 
             temp[0] = image[i][j];
             image[i][j] = image[i][j - 5];
@@ -26,5 +23,9 @@ int main(void)
             temp[2] = image[i][j];
             image[i][j] = image[i][j - 5];
             image[i][j - 5] = temp[2];
+        }
+    }
+
+
 
 }
