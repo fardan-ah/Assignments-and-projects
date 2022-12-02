@@ -1,8 +1,9 @@
 #include<stdio.h>
+#include<cs50.h>
 
 int main(void)
 {
-    int images[2][5];
+    int image[2][5];
 
     for (int i=0;i<2;i++)
     {
