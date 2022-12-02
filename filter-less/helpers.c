@@ -1,4 +1,5 @@
 #include "helpers.h"
+#include<stdlib.h>
 
 // Convert image to grayscale
 void grayscale(int height, int width, RGBTRIPLE image[height][width])
@@ -96,17 +97,21 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
         for (int j = 0; j < width; j++)
         {
             //Using temp for the swaps
-            int temp = image[i][j].rgbtBlue;
+            char *temp = malloc(4);
+
+            temp[0] = image[i][j].rgbtBlue;
             image[i][j].rgbtBlue = image[i][j - width].rgbtBlue;
-            image[i][j - width].rgbtBlue = temp;
+            image[i][j - width].rgbtBlue = temp[0];
 
-            temp = image[i][j].rgbtGreen;
+            temp[1] = image[i][j].rgbtGreen;
             image[i][j].rgbtGreen = image[i][j - width].rgbtGreen;
-            image[i][j - width].rgbtGreen = temp;
+            image[i][j - width].rgbtGreen = temp[1];
 
-            temp = image[i][j].rgbtRed;
+            temp[2] = image[i][j].rgbtRed;
             image[i][j].rgbtRed = image[i][j - width].rgbtRed;
-            image[i][j - width].rgbtRed = temp;
+            image[i][j - width].rgbtRed = temp[2];
+
+            free(temp);
         }
     }
     return;
