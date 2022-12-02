@@ -88,7 +88,7 @@ void sepia(int height, int width, RGBTRIPLE image[height][width])
 // Reflect image horizontally
 void reflect(int height, int width, RGBTRIPLE image[height][width])
 {
-    int max = width;
+    int max = 0;
     int min = 0;
 
     //Swaping left corner pixel colour with right corner
@@ -98,18 +98,19 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
         {
             //Using temp for the swaps
             float temp;
+            max = width - j;
 
             temp = image[i][j].rgbtBlue;
-            image[i][j].rgbtBlue = image[i][j - max].rgbtBlue;
-            image[i][j - max].rgbtBlue = temp;
+            image[i][j].rgbtBlue = image[i][max].rgbtBlue;
+            image[i][max].rgbtBlue = temp;
 
             temp = image[i][j].rgbtGreen;
-            image[i][j].rgbtGreen = image[i][j - max].rgbtGreen;
-            image[i][j - max].rgbtGreen = temp;
+            image[i][j].rgbtGreen = image[i][max].rgbtGreen;
+            image[i][max].rgbtGreen = temp;
 
             temp = image[i][j].rgbtRed;
-            image[i][j].rgbtRed = image[i][j - max].rgbtRed;
-            image[i][j - max].rgbtRed = temp;
+            image[i][j].rgbtRed = image[i][max].rgbtRed;
+            image[i][max].rgbtRed = temp;
         }
     }
     return;
