@@ -97,7 +97,7 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
         for (int j = 0; j < width; j++)
         {
             //Using temp for the swaps
-            char *temp = malloc(4);
+            int temp[4];
 
             temp[0] = image[i][j].rgbtBlue;
             image[i][j].rgbtBlue = image[i][j - max].rgbtBlue;
@@ -110,8 +110,6 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
             temp[2] = image[i][j].rgbtRed;
             image[i][j].rgbtRed = image[i][j - max].rgbtRed;
             image[i][j - max].rgbtRed = temp[2];
-
-            free(temp);
         }
     }
     return;
