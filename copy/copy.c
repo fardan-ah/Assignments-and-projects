@@ -2,18 +2,5 @@
 
 int main(void)
 {
-    int num;
-    printf("Enter:\n");
-    scanf("%i", &num);
-    for (float f = 0; f < num + 1; f++)
-            {
-                if (num >= f + .5 && num <= f + .9)
-                {
-                    num++;
-                    printf("Increment = %i", num);
-                    break;
-                }
-            }
-
-            printf("n increment = %i\n", num);
+    int images[2][5] = {3,2,6,7,1,5}, {4,9,8,0,3};
 }
