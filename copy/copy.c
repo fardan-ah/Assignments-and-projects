@@ -12,19 +12,18 @@ int main(void)
         }
     }
 
-    int temp = malloc(4);
+    int temp[4];
 
-            temp[0] = image[i][j].rgbtBlue;
-            image[i][j].rgbtBlue = image[i][j - max].rgbtBlue;
-            image[i][j - max].rgbtBlue = temp[0];
+            temp[0] = image[i][j];
+            image[i][j] = image[i][j - 5];
+            image[i][j - 5] = temp[0];
 
-            temp[1] = image[i][j].rgbtGreen;
-            image[i][j].rgbtGreen = image[i][j - max].rgbtGreen;
-            image[i][j - max].rgbtGreen = temp[1];
+            temp[1] = image[i][j];
+            image[i][j] = image[i][j - 5];
+            image[i][j - 5] = temp[1];
 
-            temp[2] = image[i][j].rgbtRed;
-            image[i][j].rgbtRed = image[i][j - max].rgbtRed;
-            image[i][j - max].rgbtRed = temp[2];
+            temp[2] = image[i][j];
+            image[i][j] = image[i][j - 5];
+            image[i][j - 5] = temp[2];
 
-            free(temp);
 }
