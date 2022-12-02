@@ -97,20 +97,20 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
         for (int j = 0; j < width; j++)
         {
             //Using temp for the swaps
-            DWORD temp;
+            uint8_t temp;
             max = width - j;
 
-            temp = image[i][j];
-            image[i][j] = image[i][max];
-            image[i][max] = temp;
+            temp = image[i][j].rgbtBlue;
+            image[i][j].rgbtBlue = image[i][max].rgbtBlue;
+            image[i][max].rgbtBlue = temp;
 
-            temp = image[i][j].;
-            image[i][j] = image[i][max];
-            image[i][max] = temp;
+            temp = image[i][j].rgbtGreen;
+            image[i][j].rgbtGreen = image[i][max].rgbtGreen;
+            image[i][max].rgbtGreen = temp;
 
-            temp = image[i][j];
-            image[i][j] = image[i][max];
-            image[i][max] = temp;
+            temp = image[i][j].rgbtRed;
+            image[i][j].rgbtRed = image[i][max].rgbtRed;
+            image[i][max].rgbtRed = temp;
         }
     }
     return;
