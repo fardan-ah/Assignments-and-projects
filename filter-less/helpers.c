@@ -119,6 +119,8 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             if (i == 0 && j == 0)
             {
                 image[i][j].blue = image[i][j].blue + image[i][j].blue + image[i][j].blue
+                image[i][j].Green = image[i][j].Green + image[i][j].Green + image[i][j].Green
+                image[i][j].Red = image[i][j].Red + image[i][j].Red + image[i][j].Red
             }
         }
     }
