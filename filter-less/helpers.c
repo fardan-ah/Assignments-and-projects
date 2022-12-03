@@ -99,9 +99,12 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
             RGBTRIPLE temp;
             max = width - j;
 
-            temp = image[i][j];
-            image[i][j] = image[i][max];
-            image[i][max] = temp;
+            if (j <= width/2)
+            {
+                temp = image[i][j];
+                image[i][j] = image[i][max];
+                image[i][max] = temp;
+            }
         }
     }
     return;
