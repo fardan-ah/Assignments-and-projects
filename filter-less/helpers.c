@@ -170,5 +170,15 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
         }
     }
 
+    //Checking for the edges
+    for (int i = 0; i < height; i++)
+    {
+        for (int j = 0; j < width; j++)
+        {
+            //Top edge
+            if ()
+        }
+    }
+
     return;
 }
