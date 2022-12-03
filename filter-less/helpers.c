@@ -111,5 +111,17 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
 // Blur image
 void blur(int height, int width, RGBTRIPLE image[height][width])
 {
+    //first checking for the corners
+    for (int i = 0; i < height; i++)
+    {
+        for (int j = 0; j < width; j++)
+        {
+            if (i == 0 && j == 0)
+            {
+                image[i][j].blue = image[i][j].blue + image[i][j].blue + image[i][j].blue
+            }
+        }
+    }
+
     return;
 }
