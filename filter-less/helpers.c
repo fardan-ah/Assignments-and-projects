@@ -130,7 +130,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             }
 
             //Top right corner
-            else if (i == 0 && j == width)
+            if (i == 0 && j == width)
             {
                 image[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j - 1].rgbtBlue +
                                         image[i + 1][j].rgbtBlue + image[i + 1][j + 1].rgbtBlue)/4;
@@ -143,7 +143,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             }
 
             //Bottom left corner
-            else if (i == height && j == 0)
+            if (i == height && j == 0)
             {
                 image[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j + 1].rgbtBlue +
                                         image[i - 1][j + 1].rgbtBlue + image[i - 1][j].rgbtBlue)/4;
@@ -156,7 +156,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             }
 
             //Bottom right corner
-            else if (i == height && j == width)
+            if (i == height && j == width)
             {
                 image[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j - 1].rgbtBlue +
                                         image[i - 1][j].rgbtBlue + image[i - 1][j - 1].rgbtBlue)/4;
@@ -226,8 +226,5 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                 image[i][j].rgbtRed = (image[i][j].rgbtRed + image[i + 1][j].rgbtRed + image[i + 1][j - 1].rgbtRed +
                                         image[i][j - 1].rgbtRed + image[i - 1][j - 1].rgbtRed + image[i - 1][j].rgbtRed)/5;
             }
-        }
-    }
-
-    return;
+        }    return;
 }
