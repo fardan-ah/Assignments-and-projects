@@ -117,11 +117,11 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
 {
     RGBTRIPLE copy[height][width];
 
-    //first checking for the corners and copying it in the copy array
     for (int i = 0; i < height; i++)
     {
         for (int j = 0; j < width; j++)
         {
+             //first checking for the corners and copying it in the copy array
             //Top left corner
             if (i == 0 && j == 0)
             {
@@ -174,20 +174,9 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                                         image[i - 1][j].rgbtRed + image[i - 1][j - 1].rgbtRed)/4;
             }
 
-            //copying the avg values from copy array into the image array
-            image[i][j].rgbtBlue = copy[i][j].rgbtBlue;
-            image[i][j].rgbtGreen = copy[i][j].rgbtGreen;
-            image[i][j].rgbtRed = copy[i][j].rgbtRed;
-        }
-    }
-
-    //Checking for the edges and copying it in the copy array
-    for (int i = 0; i < height; i++)
-    {
-        for (int j = 0; j < width; j++)
-        {
+            //Checking for the edges and copying it in the copy array
             //Top edge
-            if (i == 0 && j > 0 && j < width)
+            else if (i == 0 && j > 0 && j < width)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j + 1].rgbtBlue + image[i + 1][j + 1].rgbtBlue +
                                         image[i + 1][j].rgbtBlue + image[i + 1][j - 1].rgbtBlue + image[i][j - 1].rgbtBlue)/5;
@@ -237,6 +226,8 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                 copy[i][j].rgbtRed = (image[i][j].rgbtRed + image[i + 1][j].rgbtRed + image[i + 1][j - 1].rgbtRed +
                                         image[i][j - 1].rgbtRed + image[i - 1][j - 1].rgbtRed + image[i - 1][j].rgbtRed)/5;
             }
+            //Checking for pixels which are in 3x3
+            if ()
 
             //copying the avg values from copy array into the image array
             image[i][j].rgbtBlue = copy[i][j].rgbtBlue;
@@ -244,10 +235,6 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             image[i][j].rgbtRed = copy[i][j].rgbtRed;
         }
     }
-
-    //Checking for pixels which are in 3x3
-    for (int i = 0; )
-
     return;
 }
 
