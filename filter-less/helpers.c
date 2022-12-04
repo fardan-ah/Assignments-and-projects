@@ -1,6 +1,8 @@
 #include "helpers.h"
 #include<stdlib.h>
 
+int corners (int height, int width, RGBTRIPLE image[height][width]);
+
 // Convert image to grayscale
 void grayscale(int height, int width, RGBTRIPLE image[height][width])
 {
@@ -67,12 +69,12 @@ void sepia(int height, int width, RGBTRIPLE image[height][width])
             {
                 sepiaRed = 255;
             }
-            
+
             if(sepiaGreen > 255)
             {
                 sepiaGreen = 255;
             }
-            
+
             if(sepiaBlue > 255)
             {
                 sepiaBlue = 255;
