@@ -244,12 +244,12 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                             {
                                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue +
                                                        image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue)/9;
-                                                       
-                                copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue +
-                                                       image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue)/9;
-                                                       
-                                copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue +
-                                                       image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue)/9;
+
+                                copy[i][j].rgbtGreen = (image[i][j].rgbtGreen + image[i][j].rgbtGreen + image[i][j].rgbtGreen + image[i][j].rgbtGreen + image[i][j].rgbtGreen +
+                                                       image[i][j].rgbtGreen + image[i][j].rgbtGreen + image[i][j].rgbtGreen + image[i][j].rgbtGreen)/9;
+
+                                copy[i][j].rgbt = (image[i][j].rgbt + image[i][j].rgbt + image[i][j].rgbt + image[i][j].rgbt + image[i][j].rgbt +
+                                                       image[i][j].rgbt + image[i][j].rgbt + image[i][j].rgbt + image[i][j].rgbt)/9;
                             }
                         }
                     }
