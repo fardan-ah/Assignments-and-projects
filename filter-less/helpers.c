@@ -169,9 +169,6 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                 copy[i][j].rgbtRed = (image[i][j].rgbtRed + image[i][j - 1].rgbtRed +
                                         image[i - 1][j].rgbtRed + image[i - 1][j - 1].rgbtRed)/4;
             }
-
-            //copying the copy array into the image array
-            
         }
     }
 
