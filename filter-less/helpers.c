@@ -227,9 +227,33 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                                         image[i][j - 1].rgbtRed + image[i - 1][j - 1].rgbtRed + image[i - 1][j].rgbtRed)/6;
             }
             //Checking for pixels which are in 3x3
-            if (i != 0 || i != height && j != 0 || j != width)
+            //first condition to exclude corners
+            else if (i != 0 || i != height && j != 0 || j != width)
             {
-                if (i != 0 || i != height && j != 0 || j != width)
+                //second condition to exclude top edge
+                if (i == 0 && j > 0 && j < width)
+                {
+                    //third condition to exclude bottom edge
+                    if (i == height && j > 0 && j < width)
+                    {
+                        //fourth condition to exclude right edge
+                        if (i > 0 && i < height && j == width)
+                        {
+                            //fifth condition to exclude left edge
+                            if (i > 0 && i < height && j == 0)
+                            {
+                                copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue +
+                                                       image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue)/9;
+                                                       
+                                copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue +
+                                                       image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue)/9;
+                                                       
+                                copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue +
+                                                       image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue + image[i][j].rgbtBlue)/9;
+                            }
+                        }
+                    }
+                }
             }
 
             //copying the avg values from copy array into the image array
