@@ -227,10 +227,10 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                                         image[i][j - 1].rgbtRed + image[i - 1][j - 1].rgbtRed + image[i - 1][j].rgbtRed)/6;
             }
             //Checking for pixels which are in 3x3
-            // if (i != 0 || i != height && j != 0 || j != width)
-            // {
-            //     if (i != 0 || i != height && j != 0 || j != width)
-            // }
+            if (i != 0 || i != height && j != 0 || j != width)
+            {
+                if (i != 0 || i != height && j != 0 || j != width)
+            }
 
             //copying the avg values from copy array into the image array
             image[i][j].rgbtBlue = copy[i][j].rgbtBlue;
