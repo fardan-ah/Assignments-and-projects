@@ -245,6 +245,9 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
         }
     }
 
+    //Checking for pixels which are in 3x3
+    for (int i = 0; )
+
     return;
 }
 
