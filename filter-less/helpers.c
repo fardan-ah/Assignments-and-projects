@@ -215,7 +215,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             }
 
             //Right edge
-            if (i > 0 && i < height && j == 0)
+            if (i > 0 && i < height && j > 0 && j < height)
             {
                 image[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i + 1][j].rgbtBlue + image[i + 1][j + 1].rgbtBlue +
                                         image[i][j + 1].rgbtBlue + image[i - 1][j + 1].rgbtBlue + image[i - 1][j].rgbtBlue)/5;
