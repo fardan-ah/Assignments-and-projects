@@ -125,16 +125,6 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             //Top left corner
             if (i == 0 && j == 0)
             {
-                int avgblue = (image[i][j].rgbtBlue + image[i][j + 1].rgbtBlue +
-                               image[i + 1][j].rgbtBlue + image[i + 1][j + 1].rgbtBlue)/4;
-
-                int avgGreen =  (image[i][j].rgbtGreen + image[i][j + 1].rgbtGreen +
-                                 image[i + 1][j].rgbtGreen + image[i + 1][j + 1].rgbtGreen)/4;
-
-                int avgRed = (image[i][j].rgbtRed + image[i][j + 1].rgbtRed +
-                              image[i + 1][j].rgbtRed + image[i + 1][j + 1].rgbtRed)/4;
-
-
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j + 1].rgbtBlue +
                                         image[i + 1][j].rgbtBlue + image[i + 1][j + 1].rgbtBlue)/4;
 
