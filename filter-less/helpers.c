@@ -228,7 +228,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             }
             //Checking for pixels which are in 3x3
             //first condition to exclude corners
-            else if (i != 0 || i != height && j != 0 || j != width)
+            else if ((i != 0 || i != height) && (j != 0 || j != width))
             {
                 //second condition to exclude top edge
                 if (i == 0 && j > 0 && j < width)
@@ -248,8 +248,8 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
                                 copy[i][j].rgbtGreen = (image[i][j].rgbtGreen + image[i][j].rgbtGreen + image[i][j].rgbtGreen + image[i][j].rgbtGreen + image[i][j].rgbtGreen +
                                                        image[i][j].rgbtGreen + image[i][j].rgbtGreen + image[i][j].rgbtGreen + image[i][j].rgbtGreen)/9;
 
-                                copy[i][j].rgbt = (image[i][j].rgbt + image[i][j].rgbt + image[i][j].rgbt + image[i][j].rgbt + image[i][j].rgbt +
-                                                       image[i][j].rgbt + image[i][j].rgbt + image[i][j].rgbt + image[i][j].rgbt)/9;
+                                copy[i][j].rgbtRed = (image[i][j].rgbtRed + image[i][j].rgbtRed + image[i][j].rgbtRed + image[i][j].rgbtRed + image[i][j].rgbtRed +
+                                                       image[i][j].rgbtRed + image[i][j].rgbtRed + image[i][j].rgbtRed + image[i][j].rgbtRed)/9;
                             }
                         }
                     }
