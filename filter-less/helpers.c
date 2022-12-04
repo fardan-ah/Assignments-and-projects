@@ -117,6 +117,14 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
 {
     RGBTRIPLE copy[height][width];
 
+    typedef struct
+    {
+        BYTE avgblue;
+        BYTE avgGreen;
+        BYTE avgRed;
+    }
+    avg;
+
     //first checking for the corners and copying it in the copy array
     for (int i = 0; i < height; i++)
     {
