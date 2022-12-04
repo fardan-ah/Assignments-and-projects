@@ -241,7 +241,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             //copying the avg values from copy array into the image array
             image[i][j].rgbtBlue = copy[i][j].rgbtBlue;
             image[i][j].rgbtGreen = copy[i][j].rgbtGreen;
-            image[i][j].rgbtred = copy[i][j].rgbtred;
+            image[i][j].rgbtRed = copy[i][j].rgbtRed;
         }
     }
 
