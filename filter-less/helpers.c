@@ -250,6 +250,8 @@ int corners (int height, int width, RGBTRIPLE image[height][width])
 
                 copy[i][j].rgbtRed = (image[i][j].rgbtRed + image[i][j + 1].rgbtRed +
                                         image[i + 1][j].rgbtRed + image[i + 1][j + 1].rgbtRed)/4;
+
+                return copy[i][j];
             }
 
             //Top right corner
@@ -263,6 +265,8 @@ int corners (int height, int width, RGBTRIPLE image[height][width])
 
                 copy[i][j].rgbtRed = (image[i][j].rgbtRed + image[i][j - 1].rgbtRed +
                                         image[i + 1][j].rgbtRed + image[i + 1][j + 1].rgbtRed)/4;
+
+                return copy[i][j];
             }
 
             //Bottom left corner
