@@ -29,41 +29,43 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
 // Convert image to sepia
 void sepia(int height, int width, RGBTRIPLE image[height][width])
 {
-    int sepiaRed,sepiaGreen,sepiaBlue;
+    float sepiaRed,sepiaGreen,sepiaBlue;
+    int rsepiaRed,rsepiaGreen,rsepiaBlue;
+
     for (int i = 0; i < height; i++)
     {
         for (int j = 0; j < width; j++)
         {
             //Using sepia algorithm
-            sepiaRed = .393 * image[i][j].rgbtRed + .769 * image[i][j].rgbtGreen + .189 * image[i][j].rgbtBlue;
-            sepiaGreen = .349 * image[i][j].rgbtRed + .686 * image[i][j].rgbtGreen + .168 * image[i][j].rgbtBlue;
-            sepiaBlue = .272 * image[i][j].rgbtRed + .534 * image[i][j].rgbtGreen + .131 * image[i][j].rgbtBlue;
+            sepiaRed = (.393 * image[i][j].rgbtRed) + (.769 * image[i][j].rgbtGreen) + (.189 * image[i][j].rgbtBlue);
+            sepiaGreen = (.349 * image[i][j].rgbtRed) + (.686 * image[i][j].rgbtGreen) + (.168 * image[i][j].rgbtBlue);
+            sepiaBlue = (.272 * image[i][j].rgbtRed) + (.534 * image[i][j].rgbtGreen) + (.131 * image[i][j].rgbtBlue);
 
             //Rounding of to the nearest integer
-            sepiaRed = (int) round(sepiaRed);
-            sepiaGreen = (int) round(sepiaGreen);
-            sepiaBlue = (int) round(sepiaBlue);
+            rsepiaRed = (int) round(sepiaRed);
+            rsepiaGreen = (int) round(sepiaGreen);
+            rsepiaBlue = (int) round(sepiaBlue);
 
             //Checking if the colour values are greater than 255
-            if(sepiaRed > 255)
+            if(rsepiaRed > 255)
             {
-                sepiaRed = 255;
+                rsepiaRed = 255;
             }
 
-            if(sepiaGreen > 255)
+            if(rsepiaGreen > 255)
             {
-                sepiaGreen = 255;
+                rsepiaGreen = 255;
             }
 
-            if(sepiaBlue > 255)
+            if(rsepiaBlue > 255)
             {
-                sepiaBlue = 255;
+                rsepiaBlue = 255;
             }
 
             //Equating all the values to the algorithmic value
-            image[i][j].rgbtBlue = sepiaBlue;
-            image[i][j].rgbtGreen = sepiaGreen;
-            image[i][j].rgbtRed = sepiaRed;
+            image[i][j].rgbtBlue = rsepiaBlue;
+            image[i][j].rgbtGreen = rsepiaGreen;
+            image[i][j].rgbtRed = rsepiaRed;
         }
     }
     return;
