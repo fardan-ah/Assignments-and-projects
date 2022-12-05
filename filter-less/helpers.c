@@ -16,12 +16,11 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
             int average = (image[i][j].rgbtBlue + image[i][j].rgbtGreen + image[i][j].rgbtRed)/3;
 
             //Rounding off to the nearest integer
-            (int) round(average);
-            }
+            average = (int) round(average);
         }
     }
-    return;
 }
+    return;
 
 // Convert image to sepia
 void sepia(int height, int width, RGBTRIPLE image[height][width])
@@ -37,16 +36,9 @@ void sepia(int height, int width, RGBTRIPLE image[height][width])
             sepiaBlue = .272 * image[i][j].rgbtRed + .534 * image[i][j].rgbtGreen + .131 * image[i][j].rgbtBlue;
 
             //Rounding of to the nearest integer
-            for (float f = 0; f < sepiaRed + 1 && sepiaGreen + 1 && sepiaBlue + 1; f++)
-            {
-                if (sepiaRed >= f + .5 && sepiaRed <= f + .9)
-                {
-                    sepiaRed++;
-                    sepiaGreen++;
-                    sepiaBlue++;
-                    break;
-                }
-            }
+            sepiaRed = (int) round(average);
+            sepiaGreen = (int) round(average);
+            sepiaBlue = (int) round(average);
 
             //Checking if the colour values are greater than 255
             if(sepiaRed > 255)
