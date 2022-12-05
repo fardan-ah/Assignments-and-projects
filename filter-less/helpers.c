@@ -2,8 +2,6 @@
 #include <stdlib.h>
 #include <math.h>
 
-int corners (int height, int width, RGBTRIPLE image[height][width]);
-
 // Convert image to grayscale
 void grayscale(int height, int width, RGBTRIPLE image[height][width])
 {
@@ -230,5 +228,3 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
     }
     return;
 }
-
-
