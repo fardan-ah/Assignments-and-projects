@@ -5,17 +5,18 @@
 // Convert image to grayscale
 void grayscale(int height, int width, RGBTRIPLE image[height][width])
 {
-
+    float average;
+    int rounded;
 
     for (int i = 0; i < height; i++)
     {
         for (int j = 0; j < width; j++)
         {
             //finding the average of Red,Green and blue
-            float average = (image[i][j].rgbtBlue + image[i][j].rgbtGreen + image[i][j].rgbtRed)/3;
+            average = (image[i][j].rgbtBlue + image[i][j].rgbtGreen + image[i][j].rgbtRed)/3;
 
             //Rounding off to the nearest integer
-            int rounded = (int) round(average);
+            rounded = (int) round(average);
 
             image[i][j].rgbtBlue = rounded;
             image[i][j].rgbtGreen = rounded;
