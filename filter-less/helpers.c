@@ -93,7 +93,7 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
     }
 
     //Swaping left corner pixel colour with right corner
-        for (int i = 0; i <= height; i++)
+        for (int i = 0; i < height; i++)
         {
             for (int j = 0; j < mid; j++)
             {
