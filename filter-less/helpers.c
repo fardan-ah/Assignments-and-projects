@@ -76,17 +76,18 @@ void sepia(int height, int width, RGBTRIPLE image[height][width])
 void reflect(int height, int width, RGBTRIPLE image[height][width])
 {
     RGBTRIPLE temp;
+    int mid;
 
     //Checking if there are even or odd pixels horizontally
     if (width % 2 == 0)
     {
         float sample_mid = width/2;
-        int mid = (int) round(sample_mid);
+        mid = (int) round(sample_mid);
     }
 
     else
     {
-        int mid = width/2;
+        mid = width/2;
     }
 
     //Swaping left corner pixel colour with right corner
