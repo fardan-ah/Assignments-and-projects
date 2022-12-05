@@ -82,26 +82,36 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
     {
         float sample_mid = width/2;
         int mid = (int) round(sample_mid);
+
+         //Swaping left corner pixel colour with right corner
+        for (int i = 0; i <= height; i++)
+        {
+            for (int j = 0; j <= mid; j++)
+            {
+                //Using temp for the swaps
+                temp = image[i][j];
+                image[i][j] = image[i][width - j];
+                image[i][width - j] = temp;
+            }
+        }
     }
 
     else
     {
         int mid = width/2;
-    }
-
-
-
-    //Swaping left corner pixel colour with right corner
-    for (int i = 0; i <= height; i++)
-    {
-        for (int j = 0; j <= mid; j++)
+        //Swaping left corner pixel colour with right corner
+        for (int i = 0; i <= height; i++)
         {
-            //Using temp for the swaps
-            temp = image[i][j];
-            image[i][j] = image[i][width - j];
-            image[i][width - j] = temp;
+            for (int j = 0; j <= mid; j++)
+            {
+                //Using temp for the swaps
+                temp = image[i][j];
+                image[i][j] = image[i][width - j];
+                image[i][width - j] = temp;
+            }
         }
     }
+
     return;
 }
 
