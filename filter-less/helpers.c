@@ -77,11 +77,12 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
 {
     RGBTRIPLE temp;
     int mid;
+    float sample_mid;
 
     //Checking if there are even or odd pixels horizontally
     if (width % 2 == 0)
     {
-        float sample_mid = width/2;
+        sample_mid = width/2;
         mid = (int) round(sample_mid);
     }
 
