@@ -36,9 +36,9 @@ void sepia(int height, int width, RGBTRIPLE image[height][width])
             sepiaBlue = .272 * image[i][j].rgbtRed + .534 * image[i][j].rgbtGreen + .131 * image[i][j].rgbtBlue;
 
             //Rounding of to the nearest integer
-            sepiaRed = (int) round(average);
-            sepiaGreen = (int) round(average);
-            sepiaBlue = (int) round(average);
+            sepiaRed = (int) round(sepiaRed);
+            sepiaGreen = (int) round(sepiaGreen);
+            sepiaBlue = (int) round(sepiaBlue);
 
             //Checking if the colour values are greater than 255
             if(sepiaRed > 255)
