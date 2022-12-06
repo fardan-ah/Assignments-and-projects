@@ -77,6 +77,8 @@ void sepia(int height, int width, RGBTRIPLE image[height][width])
 void reflect(int height, int width, RGBTRIPLE image[height][width])
 {
     RGBTRIPLE temp;
+
+
     int mid;
     float sample_mid;
 
@@ -95,6 +97,10 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
     //Swaping left corner pixel colour with right corner
         for (int i = 0; i < height; i++)
         {
+             temp.rgbtBlue = 0;
+             temp.rgbtGreen = 0;
+             temp.rgbtRed = 0;
+             
             for (int j = 0; j < mid; j++)
             {
                     //Using temp for the swaps
