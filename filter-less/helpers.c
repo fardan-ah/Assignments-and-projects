@@ -82,17 +82,8 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
     int mid;
     float sample_mid;
 
-    //Checking if there are even or odd pixels horizontally
-    if (width % 2 == 0)
-    {
-        sample_mid = width/2;
-        mid = (int) round(sample_mid);
-    }
-
-    else
-    {
-        mid = width/2;
-    }
+    sample_mid = width/2;
+    mid = (int) round(sample_mid);
 
     //Swaping left corner pixel colour with right corner
         for (int i = 0; i < height; i++)
