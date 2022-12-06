@@ -100,8 +100,8 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
              temp.rgbtBlue = 0;
              temp.rgbtGreen = 0;
              temp.rgbtRed = 0;
-             
-            for (int j = 0; j < mid; j++)
+
+            for (int j = 0; j < (mid - 1); j++)
             {
                     //Using temp for the swaps
                     temp = image[i][j];
