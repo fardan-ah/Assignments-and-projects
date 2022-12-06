@@ -7,7 +7,7 @@
 void grayscale(int height, int width, RGBTRIPLE image[height][width])
 {
     float average;
-    int rounded;
+    BYTE rounded;
 
     for (int i = 0; i < height; i++)
     {
