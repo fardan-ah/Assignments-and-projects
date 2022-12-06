@@ -82,7 +82,7 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
     int mid;
     float sample_mid;
 
-    sample_mid = width/2;
+    sample_mid = width/2.0;
     mid = (int) round(sample_mid);
 
     //Swaping left corner pixel colour with right corner
@@ -118,52 +118,52 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             if (i == 0 && j == 0)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j + 1].rgbtBlue +
-                                        image[i + 1][j].rgbtBlue + image[i + 1][j + 1].rgbtBlue)/4;
+                                        image[i + 1][j].rgbtBlue + image[i + 1][j + 1].rgbtBlue)/4.0;
 
                 copy[i][j].rgbtGreen = (image[i][j].rgbtGreen + image[i][j + 1].rgbtGreen +
-                                        image[i + 1][j].rgbtGreen + image[i + 1][j + 1].rgbtGreen)/4;
+                                        image[i + 1][j].rgbtGreen + image[i + 1][j + 1].rgbtGreen)/4.0;
 
                 copy[i][j].rgbtRed = (image[i][j].rgbtRed + image[i][j + 1].rgbtRed +
-                                        image[i + 1][j].rgbtRed + image[i + 1][j + 1].rgbtRed)/4;
+                                        image[i + 1][j].rgbtRed + image[i + 1][j + 1].rgbtRed)/4.0;
             }
 
             //Top right corner
             else if (i == 0 && j == width)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j - 1].rgbtBlue +
-                                        image[i + 1][j].rgbtBlue + image[i + 1][j + 1].rgbtBlue)/4;
+                                        image[i + 1][j].rgbtBlue + image[i + 1][j + 1].rgbtBlue)/4.0;
 
                 copy[i][j].rgbtGreen = (image[i][j].rgbtGreen + image[i][j - 1].rgbtGreen +
-                                        image[i + 1][j].rgbtGreen + image[i + 1][j + 1].rgbtGreen)/4;
+                                        image[i + 1][j].rgbtGreen + image[i + 1][j + 1].rgbtGreen)/4.0;
 
                 copy[i][j].rgbtRed = (image[i][j].rgbtRed + image[i][j - 1].rgbtRed +
-                                        image[i + 1][j].rgbtRed + image[i + 1][j + 1].rgbtRed)/4;
+                                        image[i + 1][j].rgbtRed + image[i + 1][j + 1].rgbtRed)/4.0;
             }
 
             //Bottom left corner
             else if (i == height && j == 0)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j + 1].rgbtBlue +
-                                        image[i - 1][j + 1].rgbtBlue + image[i - 1][j].rgbtBlue)/4;
+                                        image[i - 1][j + 1].rgbtBlue + image[i - 1][j].rgbtBlue)/4.0;
 
                 copy[i][j].rgbtGreen = (image[i][j].rgbtGreen + image[i][j + 1].rgbtGreen +
-                                        image[i - 1][j + 1].rgbtGreen + image[i - 1][j].rgbtGreen)/4;
+                                        image[i - 1][j + 1].rgbtGreen + image[i - 1][j].rgbtGreen)/4.0;
 
                 copy[i][j].rgbtRed = (image[i][j].rgbtRed + image[i][j + 1].rgbtRed +
-                                        image[i - 1][j + 1].rgbtRed + image[i - 1][j].rgbtRed)/4;
+                                        image[i - 1][j + 1].rgbtRed + image[i - 1][j].rgbtRed)/4.0;
             }
 
             //Bottom right corner
             else if (i == height && j == width)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j - 1].rgbtBlue +
-                                        image[i - 1][j].rgbtBlue + image[i - 1][j - 1].rgbtBlue)/4;
+                                        image[i - 1][j].rgbtBlue + image[i - 1][j - 1].rgbtBlue)/4.0;
 
                 copy[i][j].rgbtGreen = (image[i][j].rgbtGreen + image[i][j - 1].rgbtGreen +
-                                        image[i - 1][j].rgbtGreen + image[i - 1][j - 1].rgbtGreen)/4;
+                                        image[i - 1][j].rgbtGreen + image[i - 1][j - 1].rgbtGreen)/4.0;
 
                 copy[i][j].rgbtRed = (image[i][j].rgbtRed + image[i][j - 1].rgbtRed +
-                                        image[i - 1][j].rgbtRed + image[i - 1][j - 1].rgbtRed)/4;
+                                        image[i - 1][j].rgbtRed + image[i - 1][j - 1].rgbtRed)/4.0;
             }
 
             //Checking for the edges and copying it in the copy array
@@ -171,39 +171,39 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             else if (i == 0 && j > 0 && j < width)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j + 1].rgbtBlue + image[i + 1][j + 1].rgbtBlue +
-                                        image[i + 1][j].rgbtBlue + image[i + 1][j - 1].rgbtBlue + image[i][j - 1].rgbtBlue)/6;
+                                        image[i + 1][j].rgbtBlue + image[i + 1][j - 1].rgbtBlue + image[i][j - 1].rgbtBlue)/6.0;
 
                 copy[i][j].rgbtGreen = (image[i][j].rgbtGreen + image[i][j + 1].rgbtGreen + image[i + 1][j + 1].rgbtGreen +
-                                        image[i + 1][j].rgbtGreen + image[i + 1][j - 1].rgbtGreen + image[i][j - 1].rgbtGreen)/6;
+                                        image[i + 1][j].rgbtGreen + image[i + 1][j - 1].rgbtGreen + image[i][j - 1].rgbtGreen)/6.0;
 
                 copy[i][j].rgbtRed = (image[i][j].rgbtRed + image[i][j + 1].rgbtRed + image[i + 1][j + 1].rgbtRed +
-                                        image[i + 1][j].rgbtRed + image[i + 1][j - 1].rgbtRed + image[i][j - 1].rgbtRed)/6;
+                                        image[i + 1][j].rgbtRed + image[i + 1][j - 1].rgbtRed + image[i][j - 1].rgbtRed)/6.0;
             }
 
             //Bottom edge
             else if (i == height && j > 0 && j < width)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j + 1].rgbtBlue + image[i - 1][j + 1].rgbtBlue +
-                                        image[i - 1][j].rgbtBlue + image[i - 1][j - 1].rgbtBlue + image[i][j - 1].rgbtBlue)/6;
+                                        image[i - 1][j].rgbtBlue + image[i - 1][j - 1].rgbtBlue + image[i][j - 1].rgbtBlue)/6.0;
 
                 copy[i][j].rgbtGreen = (image[i][j].rgbtGreen + image[i][j + 1].rgbtGreen + image[i - 1][j + 1].rgbtGreen +
-                                        image[i + 1][j].rgbtGreen + image[i - 1][j - 1].rgbtGreen + image[i][j - 1].rgbtGreen)/6;
+                                        image[i + 1][j].rgbtGreen + image[i - 1][j - 1].rgbtGreen + image[i][j - 1].rgbtGreen)/6.0;
 
                 copy[i][j].rgbtRed = (image[i][j].rgbtRed + image[i][j + 1].rgbtRed + image[i - 1][j + 1].rgbtRed +
-                                        image[i - 1][j].rgbtRed + image[i - 1][j - 1].rgbtRed + image[i][j - 1].rgbtRed)/6;
+                                        image[i - 1][j].rgbtRed + image[i - 1][j - 1].rgbtRed + image[i][j - 1].rgbtRed)/6.0;
             }
 
             //Left edge
             else if (i > 0 && i < height && j == 0)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i + 1][j].rgbtBlue + image[i + 1][j + 1].rgbtBlue +
-                                        image[i][j + 1].rgbtBlue + image[i - 1][j + 1].rgbtBlue + image[i - 1][j].rgbtBlue)/6;
+                                        image[i][j + 1].rgbtBlue + image[i - 1][j + 1].rgbtBlue + image[i - 1][j].rgbtBlue)/6.0;
 
                 copy[i][j].rgbtGreen = (image[i][j].rgbtGreen + image[i + 1][j].rgbtGreen + image[i + 1][j + 1].rgbtGreen +
-                                        image[i][j + 1].rgbtGreen + image[i - 1][j + 1].rgbtGreen + image[i - 1][j].rgbtGreen)/6;
+                                        image[i][j + 1].rgbtGreen + image[i - 1][j + 1].rgbtGreen + image[i - 1][j].rgbtGreen)/6.0;
 
                 copy[i][j].rgbtRed = (image[i][j].rgbtRed + image[i + 1][j].rgbtRed + image[i + 1][j + 1].rgbtRed +
-                                        image[i][j + 1].rgbtRed + image[i - 1][j + 1].rgbtRed + image[i - 1][j].rgbtRed)/6;
+                                        image[i][j + 1].rgbtRed + image[i - 1][j + 1].rgbtRed + image[i - 1][j].rgbtRed)/6.0;
             }
 
             //Right edge
