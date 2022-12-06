@@ -128,7 +128,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             }
 
             //Top right corner
-            else if (i == 0 && j == width)
+            else if (i == 0 && j == width - 1)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j - 1].rgbtBlue +
                                         image[i + 1][j].rgbtBlue + image[i + 1][j + 1].rgbtBlue)/4.0;
@@ -141,7 +141,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             }
 
             //Bottom left corner
-            else if (i == height && j == 0)
+            else if (i == height - 1 && j == 0)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j + 1].rgbtBlue +
                                         image[i - 1][j + 1].rgbtBlue + image[i - 1][j].rgbtBlue)/4.0;
@@ -154,7 +154,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             }
 
             //Bottom right corner
-            else if (i == height && j == width)
+            else if (i == height - 1 && j == width - 1)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j - 1].rgbtBlue +
                                         image[i - 1][j].rgbtBlue + image[i - 1][j - 1].rgbtBlue)/4.0;
@@ -168,7 +168,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
 
             //Checking for the edges and copying it in the copy array
             //Top edge
-            else if (i == 0 && j > 0 && j < width)
+            else if (i == 0 && j > 0 && j < width - 1)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j + 1].rgbtBlue + image[i + 1][j + 1].rgbtBlue +
                                         image[i + 1][j].rgbtBlue + image[i + 1][j - 1].rgbtBlue + image[i][j - 1].rgbtBlue)/6.0;
@@ -181,7 +181,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             }
 
             //Bottom edge
-            else if (i == height && j > 0 && j < width)
+            else if (i == height - 1 && j > 0 && j < width - 1)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j + 1].rgbtBlue + image[i - 1][j + 1].rgbtBlue +
                                         image[i - 1][j].rgbtBlue + image[i - 1][j - 1].rgbtBlue + image[i][j - 1].rgbtBlue)/6.0;
@@ -194,7 +194,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             }
 
             //Left edge
-            else if (i > 0 && i < height && j == 0)
+            else if (i > 0 && i < height - 1 && j == 0)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i + 1][j].rgbtBlue + image[i + 1][j + 1].rgbtBlue +
                                         image[i][j + 1].rgbtBlue + image[i - 1][j + 1].rgbtBlue + image[i - 1][j].rgbtBlue)/6.0;
@@ -207,7 +207,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             }
 
             //Right edge
-            else if (i > 0 && i < height && j == width - 1)
+            else if (i > 0 && i < height - 1 && j == width - 1)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i + 1][j].rgbtBlue + image[i + 1][j - 1].rgbtBlue +
                                         image[i][j - 1].rgbtBlue + image[i - 1][j - 1].rgbtBlue + image[i - 1][j].rgbtBlue)/6;
