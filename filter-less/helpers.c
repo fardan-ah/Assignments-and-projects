@@ -31,8 +31,8 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
 // Convert image to sepia
 void sepia(int height, int width, RGBTRIPLE image[height][width])
 {
-    float sepiaRed,sepiaGreen,sepiaBlue;
-    int rsepiaRed,rsepiaGreen,rsepiaBlue;
+    float sepiaRed, sepiaGreen, sepiaBlue;
+    int rsepiaRed, rsepiaGreen, rsepiaBlue;
 
     for (int i = 0; i < height; i++)
     {
@@ -49,17 +49,17 @@ void sepia(int height, int width, RGBTRIPLE image[height][width])
             rsepiaBlue = (int) round(sepiaBlue);
 
             //Checking if the colour values are greater than 255
-            if(rsepiaRed > 255)
+            if (rsepiaRed > 255)
             {
                 rsepiaRed = 255;
             }
 
-            if(rsepiaGreen > 255)
+            if (rsepiaGreen > 255)
             {
                 rsepiaGreen = 255;
             }
 
-            if(rsepiaBlue > 255)
+            if (rsepiaBlue > 255)
             {
                 rsepiaBlue = 255;
             }
@@ -82,24 +82,24 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
     int mid;
     float sample_mid;
 
-    sample_mid = width/2.0;
+    sample_mid = width / 2.0;
     mid = (int) round(sample_mid);
 
     //Swaping left corner pixel colour with right corner
-        for (int i = 0; i < height; i++)
-        {
-             temp.rgbtBlue = 0;
-             temp.rgbtGreen = 0;
-             temp.rgbtRed = 0;
+    for (int i = 0; i < height; i++)
+    {
+        temp.rgbtBlue = 0;
+        temp.rgbtGreen = 0;
+        temp.rgbtRed = 0;
 
-            for (int j = 0; j < mid; j++)
-            {
-                    //Using temp for the swaps
-                    temp = image[i][j];
-                    image[i][j] = image[i][width - j - 1];
-                    image[i][width - j - 1] = temp;
-            }
+        for (int j = 0; j < mid; j++)
+        {
+            //Using temp for the swaps
+            temp = image[i][j];
+            image[i][j] = image[i][width - j - 1];
+            image[i][width - j - 1] = temp;
         }
+    }
 
     return;
 }
@@ -113,18 +113,18 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
     {
         for (int j = 0; j < width; j++)
         {
-             //first checking for the corners and copying it in the copy array
+            //first checking for the corners and copying it in the copy array
             //Top left corner
             if (i == 0 && j == 0)
             {
                 copy[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j + 1].rgbtBlue +
-                                        image[i + 1][j].rgbtBlue + image[i + 1][j + 1].rgbtBlue)/4;
+                                       image[i + 1][j].rgbtBlue + image[i + 1][j + 1].rgbtBlue) / 4;
 
                 copy[i][j].rgbtGreen = (image[i][j].rgbtGreen + image[i][j + 1].rgbtGreen +
-                                        image[i + 1][j].rgbtGreen + image[i + 1][j + 1].rgbtGreen)/4;
+                                        image[i + 1][j].rgbtGreen + image[i + 1][j + 1].rgbtGreen) / 4;
 
                 copy[i][j].rgbtRed = (image[i][j].rgbtRed + image[i][j + 1].rgbtRed +
-                                        image[i + 1][j].rgbtRed + image[i + 1][j + 1].rgbtRed)/4;
+                                      image[i + 1][j].rgbtRed + image[i + 1][j + 1].rgbtRed) / 4;
             }
 
             //Top right corner
