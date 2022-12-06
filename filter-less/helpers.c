@@ -109,7 +109,7 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
 {
     RGBTRIPLE copy[height][width];
 
-    for
+    // for (int i = 0; i < )
 
     for (int i = 0; i < height; i++)
     {
