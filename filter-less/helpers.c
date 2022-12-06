@@ -99,8 +99,8 @@ void reflect(int height, int width, RGBTRIPLE image[height][width])
             {
                     //Using temp for the swaps
                     temp = image[i][j];
-                    image[i][j] = image[i][width - 1];
-                    image[i][width - 1] = temp;
+                    image[i][j] = image[i][width - j];
+                    image[i][width - j] = temp;
             }
         }
 
