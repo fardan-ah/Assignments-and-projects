@@ -17,7 +17,7 @@ void grayscale(int height, int width, RGBTRIPLE image[height][width])
             average = (image[i][j].rgbtBlue + image[i][j].rgbtGreen + image[i][j].rgbtRed)/3;
 
             //Rounding off to the nearest integer
-            rounded = (int) round(average);
+            rounded = (BYTE) round(average);
 
             image[i][j].rgbtBlue = rounded;
             image[i][j].rgbtGreen = rounded;
