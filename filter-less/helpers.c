@@ -142,39 +142,39 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
             else if (i == 0 && j == width - 1)
             {
                 image[i][j].rgbtBlue = (copy[i][j].rgbtBlue + copy[i][j - 1].rgbtBlue +
-                                       copy[i + 1][j].rgbtBlue + copy[i + 1][j + 1].rgbtBlue) / 4;
+                                        copy[i + 1][j].rgbtBlue + copy[i + 1][j + 1].rgbtBlue) / 4;
 
                 image[i][j].rgbtGreen = (copy[i][j].rgbtGreen + copy[i][j - 1].rgbtGreen +
-                                        copy[i + 1][j].rgbtGreen + copy[i + 1][j + 1].rgbtGreen) / 4;
+                                         copy[i + 1][j].rgbtGreen + copy[i + 1][j + 1].rgbtGreen) / 4;
 
                 image[i][j].rgbtRed = (copy[i][j].rgbtRed + copy[i][j - 1].rgbtRed +
-                                      copy[i + 1][j].rgbtRed + copy[i + 1][j + 1].rgbtRed) / 4;
+                                       copy[i + 1][j].rgbtRed + copy[i + 1][j + 1].rgbtRed) / 4;
             }
 
             //Bottom left corner
             else if (i == height - 1 && j == 0)
             {
-                image[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j + 1].rgbtBlue +
-                                       image[i - 1][j + 1].rgbtBlue + image[i - 1][j].rgbtBlue) / 4;
+                image[i][j].rgbtBlue = (copy[i][j].rgbtBlue + copy[i][j + 1].rgbtBlue +
+                                        copy[i - 1][j + 1].rgbtBlue + copy[i - 1][j].rgbtBlue) / 4;
 
-                image[i][j].rgbtGreen = (image[i][j].rgbtGreen + image[i][j + 1].rgbtGreen +
-                                        image[i - 1][j + 1].rgbtGreen + image[i - 1][j].rgbtGreen) / 4;
+                image[i][j].rgbtGreen = (copy[i][j].rgbtGreen + copy[i][j + 1].rgbtGreen +
+                                         copy[i - 1][j + 1].rgbtGreen + copy[i - 1][j].rgbtGreen) / 4;
 
-                image[i][j].rgbtRed = (image[i][j].rgbtRed + image[i][j + 1].rgbtRed +
-                                      image[i - 1][j + 1].rgbtRed + image[i - 1][j].rgbtRed) / 4;
+                image[i][j].rgbtRed = (copy[i][j].rgbtRed + copy[i][j + 1].rgbtRed +
+                                       copy[i - 1][j + 1].rgbtRed + copy[i - 1][j].rgbtRed) / 4;
             }
 
             //Bottom right corner
             else if (i == height - 1 && j == width - 1)
             {
-                image[i][j].rgbtBlue = (image[i][j].rgbtBlue + image[i][j - 1].rgbtBlue +
-                                       image[i - 1][j].rgbtBlue + image[i - 1][j - 1].rgbtBlue) / 4;
+                image[i][j].rgbtBlue = (copy[i][j].rgbtBlue + copy[i][j - 1].rgbtBlue +
+                                        copy[i - 1][j].rgbtBlue + copy[i - 1][j - 1].rgbtBlue) / 4;
 
-                image[i][j].rgbtGreen = (image[i][j].rgbtGreen + image[i][j - 1].rgbtGreen +
-                                        image[i - 1][j].rgbtGreen + image[i - 1][j - 1].rgbtGreen) / 4;
+                image[i][j].rgbtGreen = (copy[i][j].rgbtGreen + copy[i][j - 1].rgbtGreen +
+                                         copy[i - 1][j].rgbtGreen + copy[i - 1][j - 1].rgbtGreen) / 4;
 
-                image[i][j].rgbtRed = (image[i][j].rgbtRed + image[i][j - 1].rgbtRed +
-                                      image[i - 1][j].rgbtRed + image[i - 1][j - 1].rgbtRed) / 4;
+                image[i][j].rgbtRed = (copy[i][j].rgbtRed + copy[i][j - 1].rgbtRed +
+                                       copy[i - 1][j].rgbtRed + copy[i - 1][j - 1].rgbtRed) / 4;
             }
 
             //Checking for the edges and copying it in the copy array
