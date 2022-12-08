@@ -28,9 +28,8 @@ int main(int argc, char *argv[])
         //Read 512 bytes into a buffer
     while (fread(buffer, 1, BLOCK_SIZE, argv[1]) == BLOCK_SIZE)
     {
-
-        BYTE buffer[i] = fread()
         //If start of a new JPEG file
+        if (buffer)
             //If first JPEG (000.jpg)
             //else (n+1.jpg)
         //if already found JPEG
