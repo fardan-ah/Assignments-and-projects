@@ -11,6 +11,11 @@ int main(int argc, char *argv[])
     }
     //Open memory card
     FILE *f = fopen(argv[1], "r");
+    if (*f == NULL)
+    {
+        printf("Usage: ./recover IMAGE\n");
+        return 1;
+    }
     //Repeat until end of card (starts with 0xff 0xd8 0xff 0xe0..)
     for (int i = 0; i < 50; i++)
     {
