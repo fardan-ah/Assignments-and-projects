@@ -1,6 +1,8 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+typedef uint8_t BYTE;
+
 int main(int argc, char *argv[])
 {
     //Check for argument
@@ -9,6 +11,7 @@ int main(int argc, char *argv[])
         printf("Usage: ./recover IMAGE\n");
         return 1;
     }
+
     //Open memory card
     FILE *f = fopen(argv[1], "r");
     if (*f == NULL)
@@ -16,6 +19,7 @@ int main(int argc, char *argv[])
         printf("Could not open the provided file\n");
         return 1;
     }
+    
     //Repeat until end of card (starts with 0xff 0xd8 0xff 0xe0..)
     for (int i = 0; i < 50; i++)
     {
