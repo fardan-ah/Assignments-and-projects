@@ -6,10 +6,13 @@ int main(int argc, char *argv[])
     //Check for argument
     if (argc != 2)
     {
-        printf("")
+        printf("Usage: ./recover card.raw\n");
+        return 1;
     }
     //Open memory card
+    FILE *f = fopen(card.raw, "r");
     //Repeat until end of card (starts with 0xff 0xd8 0xff 0xe0..)
+    for (int i = 0; i = 512)
         //Read 512 bytes into a buffer
         //If start of a new JPEG file
             //If first JPEG (000.jpg)
