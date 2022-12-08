@@ -3,6 +3,11 @@
 
 int main(int argc, char *argv[])
 {
+    //Check for argument
+    if (argc != 2)
+    {
+        printf("")
+    }
     //Open memory card
     //Repeat until end of card (starts with 0xff 0xd8 0xff 0xe0..)
         //Read 512 bytes into a buffer
