@@ -6,7 +6,7 @@
 int main(int argc, char *argv[])
 {
     typedef uint8_t BYTE;
-    int BLOCK_SIZE = 50;
+    int BLOCK_SIZE = 512;
     BYTE *buffer = malloc(51 * sizeof(BYTE));
 
     //Check for argument
