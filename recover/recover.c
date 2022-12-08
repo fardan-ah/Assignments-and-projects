@@ -1,11 +1,11 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-typedef uint8_t BYTE;
-int BLOCK_SIZE = 50;
+
 
 int main(int argc, char *argv[])
-{
+{typedef uint8_t BYTE;
+int BLOCK_SIZE = 50;
     //Check for argument
     if (argc != 2)
     {
@@ -22,7 +22,7 @@ int main(int argc, char *argv[])
     }
 
     //Repeat until end of card (starts with 0xff 0xd8 0xff 0xe0..)
-    while (fread())
+    while (fread(buffer, 1, BLOCK_SIZE, argv[1]) == BLOCK_SIZE)
     {
         //Read 512 bytes into a buffer
         BYTE buffer[i] = fread()
