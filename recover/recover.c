@@ -7,7 +7,7 @@ int main(int argc, char *argv[])
 {
     typedef uint8_t BYTE;
     int BLOCK_SIZE = 50;
-    BYTE buffer[malloc(51 * sizeof(BYTE))] =
+    BYTE *buffer = malloc(51 * sizeof(BYTE));
 
     //Check for argument
     if (argc != 2)
@@ -25,9 +25,10 @@ int main(int argc, char *argv[])
     }
 
     //Repeat until end of card (starts with 0xff 0xd8 0xff 0xe0..)
+        //Read 512 bytes into a buffer
     while (fread(buffer, 1, BLOCK_SIZE, argv[1]) == BLOCK_SIZE)
     {
-        //Read 512 bytes into a buffer
+
         BYTE buffer[i] = fread()
         //If start of a new JPEG file
             //If first JPEG (000.jpg)
@@ -35,4 +36,6 @@ int main(int argc, char *argv[])
         //if already found JPEG
     }
     //Close any remaining files
+
+    free(buffer);
 }
