@@ -12,11 +12,14 @@ int main(int argc, char *argv[])
     //Open memory card
     FILE *f = fopen(card.raw, "r");
     //Repeat until end of card (starts with 0xff 0xd8 0xff 0xe0..)
-    for (int i = 0; i = 512)
+    for (int i = 0; i < 50; i++)
+    {
         //Read 512 bytes into a buffer
+        BYTE buffer[i] = fread()
         //If start of a new JPEG file
             //If first JPEG (000.jpg)
             //else (n+1.jpg)
         //if already found JPEG
+    }
     //Close any remaining files
 }
