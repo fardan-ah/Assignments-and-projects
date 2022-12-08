@@ -2,6 +2,7 @@
 #include <stdlib.h>
 
 typedef uint8_t BYTE;
+int BLOCK_SIZE = 50;
 
 int main(int argc, char *argv[])
 {
