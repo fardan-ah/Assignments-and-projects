@@ -19,9 +19,9 @@ int main(int argc, char *argv[])
         printf("Could not open the provided file\n");
         return 1;
     }
-    
+
     //Repeat until end of card (starts with 0xff 0xd8 0xff 0xe0..)
-    for (int i = 0; i < 50; i++)
+    while (fread())
     {
         //Read 512 bytes into a buffer
         BYTE buffer[i] = fread()
