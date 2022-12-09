@@ -26,28 +26,31 @@ int main(int argc, char *argv[])
     }
 
     //Repeat until end of card (starts with 0xff 0xd8 0xff 0xe0..)
-    //Read 512 bytes into a buffer
-    while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
+    for (int i = 0; i < 49; i++)
     {
-        //If start of a new JPEG file
-        if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) &&
-            (buffer[2] == 0xff) && ((buffer[3] & 0xf0) == 0xe0))
+        //Read 512 bytes into a buffer
+        while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
         {
-            int jpg_count = 0;
-            char *file_name = malloc(8);
-
-            //If first JPEG (000.jpg)
-            if(jpg_count == 0)
+            //If start of a new JPEG file
+            if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) &&
+                (buffer[2] == 0xff) && ((buffer[3] & 0xf0) == 0xe0))
             {
-                sprintf(file_name, "%03i.jpg", jpg_count);
-                jpg_count++;
+                int jpg_count = 0;
+                char *file_name = malloc(8);
+
+                //If first JPEG (000.jpg)
+                if(jpg_count == 0)
+                {
+                    sprintf(file_name, "%03i.jpg", jpg_count);
+                    jpg_count++;
+                }
+
+                FILE *img = fopen(file_name, "w");
+                fwrite(buffer, 1, BLOCK_SIZE, img)
             }
 
-            FILE *img = fopen(file_name, "w");
-            fwrite(buffer, 1, BLOCK_SIZE, img)
+            //if already found JPEG
         }
-
-        //if already found JPEG
     }
     //Close any remaining files
 
