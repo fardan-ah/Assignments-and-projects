@@ -35,6 +35,8 @@ int main(int argc, char *argv[])
             FILE *w = fopen("###.jpg", "w");
             sprintf(w, "%03i.jpg", s);
             s++;
+
+            FILE *img = fopen()
         }
             //If first JPEG (000.jpg)
             //else (n+1.jpg)
