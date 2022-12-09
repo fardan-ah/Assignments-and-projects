@@ -31,7 +31,9 @@ int main(int argc, char *argv[])
         //If start of a new JPEG file
         if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) && (buffer[2] == 0xff) && ((buffer[3] & 0xf0) == 0xe0))
         {
-            sprintf(buffer, "%03i.jpg", )
+            int s = 0;
+            sprintf(buffer, "%03i.jpg", s);
+            s++;
         }
             //If first JPEG (000.jpg)
             //else (n+1.jpg)
