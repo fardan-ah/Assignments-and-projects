@@ -27,10 +27,12 @@ int main(int argc, char *argv[])
 
     //Repeat until end of card (starts with 0xff 0xd8 0xff 0xe0..)
         //Read 512 bytes into a buffer
+        int jpg_count = 0;
+        char *file_name = malloc(8);
+        
         while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
         {
-            int jpg_count = 0;
-            char *file_name = malloc(8);
+
 
             //If start of a new JPEG file
             if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) &&
