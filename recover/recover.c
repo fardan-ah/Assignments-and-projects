@@ -35,11 +35,10 @@ int main(int argc, char *argv[])
             if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) &&
                 (buffer[2] == 0xff) && ((buffer[3] & 0xf0) == 0xe0))
             {
-                int jpg_count = 0;
                 char *file_name = malloc(8);
 
                 //If first JPEG (000.jpg)
-                if(jpg_count == 0)
+                if(i == 0)
                 {
                     sprintf(file_name, "%03i.jpg", jpg_count);
                     jpg_count++;
