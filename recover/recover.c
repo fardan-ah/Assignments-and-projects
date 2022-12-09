@@ -50,6 +50,7 @@ int main(int argc, char *argv[])
                 //else
                 else
                 {
+                    fclose(file_name);
                     sprintf(file_name, "%03i.jpg", jpg_count);
                     FILE *img = fopen(file_name, "w");
                     fwrite(buffer, 1, BLOCK_SIZE, img);
