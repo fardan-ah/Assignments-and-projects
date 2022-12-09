@@ -50,7 +50,7 @@ int main(int argc, char *argv[])
                 //else
                 else
                 {
-                    fclose(file_name);
+                    fclose(img);
                     free(file_name);
                     file_name = malloc(8);
                     sprintf(file_name, "%03i.jpg", jpg_count);
