@@ -51,7 +51,7 @@ int main(int argc, char *argv[])
                 //else
                 else
                 {
-                    close(img);
+                    fclose(img);
                     sprintf(file_name, "%03i.jpg", jpg_count);
                     FILE *img = fopen(file_name, "w");
                     fwrite(buffer, 1, BLOCK_SIZE, img);
@@ -68,7 +68,7 @@ int main(int argc, char *argv[])
         }
     }
     //Close any remaining files
-    close(file_name);
+    fclose(file_name);
 
     free(buffer);
 }
