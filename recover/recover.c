@@ -47,8 +47,6 @@ int main(int argc, char *argv[])
             //if already found JPEG
             else
             {
-                sprintf(file_name, "%03i.jpg", jpg_count);
-                jpg_count++;
                 FILE *img = fopen(file_name, "w");
                 fwrite(buffer, 1, BLOCK_SIZE, img)
             }
