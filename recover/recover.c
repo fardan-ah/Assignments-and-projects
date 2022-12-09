@@ -42,6 +42,7 @@ int main(int argc, char *argv[])
                 jpg_count++;
                 FILE *img = fopen(file_name, "w");
                 fwrite(buffer, 1, BLOCK_SIZE, img)
+                //else
             }
 
             //if already found JPEG
