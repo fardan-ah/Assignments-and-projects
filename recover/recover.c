@@ -43,8 +43,9 @@ int main(int argc, char *argv[])
                 {
                     sprintf(file_name, "%03i.jpg", jpg_count);
                     FILE *img = fopen(file_name, "w");
-                    fwrite(buffer, 1, BLOCK_SIZE, img)
+                    fwrite(buffer, 1, BLOCK_SIZE, img);
                     jpg_count++;
+                    free(file_name);
                 }
 
                 //else
@@ -53,7 +54,7 @@ int main(int argc, char *argv[])
                     close(img);
                     sprintf(file_name, "%03i.jpg", jpg_count);
                     FILE *img = fopen(file_name, "w");
-                    fwrite(buffer, 1, BLOCK_SIZE, img)
+                    fwrite(buffer, 1, BLOCK_SIZE, img);
                     jpg_count++;
                 }
             }
