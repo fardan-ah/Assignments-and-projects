@@ -31,11 +31,13 @@ int main(int argc, char *argv[])
         //Read 512 bytes into a buffer
         while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
         {
+            int jpg_count = 0;
+
             //If start of a new JPEG file
             if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) &&
-                (buffer[2] == 0xff) && ((buffer[3] & 0xf0) == 0xe0))
+                (buffer[2] == 0xff) && ((buffer[3] & 0xf0) == 0xe0) && (jpg_count == 0))
             {
-                int jpg_count = 0;
+
                 char *file_name = malloc(8);
 
                 //If first JPEG (000.jpg)
