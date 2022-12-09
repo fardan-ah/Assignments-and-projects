@@ -29,7 +29,7 @@ int main(int argc, char *argv[])
     while (fread(buffer, 1, sizeof(BYTE), argv[1]) == BLOCK_SIZE)
     {
         //If start of a new JPEG file
-        if (buffer)
+        if (buffer[0] && buffer[1] && buffer)
             //If first JPEG (000.jpg)
             //else (n+1.jpg)
         //if already found JPEG
