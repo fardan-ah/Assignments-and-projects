@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <stdint.h>
 
 
 
@@ -18,7 +19,7 @@ int main(int argc, char *argv[])
 
     //Open memory card
     FILE *f = fopen(argv[1], "r");
-    if (*f == NULL)
+    if (f == NULL)
     {
         printf("Could not open the provided file\n");
         return 1;
@@ -26,7 +27,7 @@ int main(int argc, char *argv[])
 
     //Repeat until end of card (starts with 0xff 0xd8 0xff 0xe0..)
     //Read 512 bytes into a buffer
-    while (fread(buffer, 1, BLOCK_SIZE, argv[1]) == BLOCK_SIZE)
+    while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
     {
         //If start of a new JPEG file
         if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) &&
