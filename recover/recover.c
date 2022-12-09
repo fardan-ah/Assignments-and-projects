@@ -67,6 +67,7 @@ int main(int argc, char *argv[])
         }
     }
     //Close any remaining files
+    close(file_name);
 
     free(buffer);
 }
