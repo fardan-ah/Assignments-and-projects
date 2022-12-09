@@ -37,7 +37,7 @@ int main(int argc, char *argv[])
             s++;
 
             FILE *img = fopen(w, "w");
-            fwrite()
+            fwrite(buffer, 1, BLOCK_SIZE, )
         }
             //If first JPEG (000.jpg)
             //else (n+1.jpg)
