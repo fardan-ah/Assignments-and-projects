@@ -52,7 +52,6 @@ int main(int argc, char *argv[])
                 {
                     fclose(img);
                     sprintf(file_name, "%03i.jpg", jpg_count);
-                    FILE *img = fopen(file_name, "w");
                     fwrite(buffer, 1, BLOCK_SIZE, img);
                     jpg_count++;
                 }
@@ -61,7 +60,6 @@ int main(int argc, char *argv[])
             //if already found JPEG
             else
             {
-                FILE *img = fopen(file_name, "w");
                 fwrite(buffer, 1, BLOCK_SIZE, img);
             }
         }
