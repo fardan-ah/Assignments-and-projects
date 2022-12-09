@@ -32,13 +32,13 @@ int main(int argc, char *argv[])
         while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
         {
             int jpg_count = 0;
-
+            char *file_name = malloc(8);
             //If start of a new JPEG file
             if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) &&
                 (buffer[2] == 0xff) && ((buffer[3] & 0xf0) == 0xe0) && (jpg_count == 0))
             {
 
-                char *file_name = malloc(8);
+
 
                 //If first JPEG (000.jpg)
                 if(i == 0)
@@ -52,6 +52,13 @@ int main(int argc, char *argv[])
             }
 
             //if already found JPEG
+            else
+            {
+                sprintf(file_name, "%03i.jpg", jpg_count);
+                jpg_count++;
+                FILE *img = fopen(file_name, "w");
+                fwrite(buffer, 1, BLOCK_SIZE, img)
+            }
         }
     }
     //Close any remaining files
