@@ -29,7 +29,8 @@ int main(int argc, char *argv[])
         //Read 512 bytes into a buffer
         int jpg_count = 0;
         char *file_name = malloc(8);
-        
+        FILE *img = fopen(file_name, "w");
+
         while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
         {
 
@@ -42,7 +43,6 @@ int main(int argc, char *argv[])
                 if(jpg_count == 0)
                 {
                     sprintf(file_name, "%03i.jpg", jpg_count);
-                    FILE *img = fopen(file_name, "w");
                     fwrite(buffer, 1, BLOCK_SIZE, img);
                     jpg_count++;
                 }
