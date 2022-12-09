@@ -45,13 +45,11 @@ int main(int argc, char *argv[])
                     FILE *img = fopen(file_name, "w");
                     fwrite(buffer, 1, BLOCK_SIZE, img);
                     jpg_count++;
-                    free(file_name);
                 }
 
                 //else
                 else
                 {
-                    fclose(img);
                     sprintf(file_name, "%03i.jpg", jpg_count);
                     FILE *img = fopen(file_name, "w");
                     fwrite(buffer, 1, BLOCK_SIZE, img);
@@ -63,12 +61,11 @@ int main(int argc, char *argv[])
             else
             {
                 FILE *img = fopen(file_name, "w");
-                fwrite(buffer, 1, BLOCK_SIZE, img)
+                fwrite(buffer, 1, BLOCK_SIZE, img);
             }
         }
     }
     //Close any remaining files
-    fclose(file_name);
 
     free(buffer);
 }
