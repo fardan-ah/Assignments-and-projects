@@ -7,7 +7,7 @@ int main(int argc, char *argv[])
 {
     typedef uint8_t BYTE;
     BYTE BLOCK_SIZE = 512;
-    FILE *buffer = (BYTE) malloc(512);
+    BYTE *buffer = malloc(512);
 
     //Check for argument
     if (argc != 2)
