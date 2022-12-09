@@ -31,6 +31,7 @@ int main(int argc, char *argv[])
         //If start of a new JPEG file
         if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) && (buffer[2] == 0xff) && ((buffer[3] & 0xf0) == 0xe0))
         {
+             //If first JPEG (000.jpg)
             int s = 0;
             FILE *w = fopen("###.jpg ", "w");
             sprintf(w, "%03i.jpg", s);
@@ -39,7 +40,7 @@ int main(int argc, char *argv[])
             FILE *img = fopen(w, "w");
             fwrite(buffer, 1, BLOCK_SIZE, img)
         }
-            //If first JPEG (000.jpg)
+
             //else (n+1.jpg)
         //if already found JPEG
     }
