@@ -64,6 +64,6 @@ int main(int argc, char *argv[])
             }
         }
     //Close any remaining files
-    free(buffer);
+    fclose(img);
 
 }
