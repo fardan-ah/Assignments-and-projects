@@ -33,17 +33,17 @@ int main(int argc, char *argv[])
         if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) &&
             (buffer[2] == 0xff) && ((buffer[3] & 0xf0) == 0xe0))
         {
-            int s = 0;
-            FILE *w = fopen("###.jpg ", "w");
+            int jpg_count = 0;
+            char *file_name = malloc(8);
 
             //If first JPEG (000.jpg)
-            if(s == 0)
+            if(jpg_count == 0)
             {
-                sprintf(w, "%03i.jpg", s);
-                s++;
+                sprintf(file_name, "%03i.jpg", jpg_count);
+                jpg_count++;
             }
 
-            FILE *img = fopen(w, "w");
+            FILE *img = fopen(file_name, "w");
             fwrite(buffer, 1, BLOCK_SIZE, img)
         }
 
