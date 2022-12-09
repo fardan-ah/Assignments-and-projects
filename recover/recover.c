@@ -41,6 +41,7 @@ int main(int argc, char *argv[])
                 s++;
             }
 
+            close(w);
             FILE *img = fopen(w, "w");
             fwrite(buffer, 1, BLOCK_SIZE, img)
         }
