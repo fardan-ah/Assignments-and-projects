@@ -26,8 +26,6 @@ int main(int argc, char *argv[])
     }
 
     //Repeat until end of card (starts with 0xff 0xd8 0xff 0xe0..)
-    for (int i = 0; i < 49; i++)
-    {
         //Read 512 bytes into a buffer
         while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
         {
@@ -65,7 +63,6 @@ int main(int argc, char *argv[])
                 fwrite(buffer, 1, BLOCK_SIZE, img);
             }
         }
-    }
     //Close any remaining files
     free(buffer);
 
