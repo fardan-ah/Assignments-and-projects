@@ -28,7 +28,7 @@ int main(int argc, char *argv[])
     //Repeat until end of card
     //Read 512 bytes into a buffer
     int jpg_count = 0;
-    char *file_name [8];
+    char file_name [8];
     BYTE *buffer = malloc(513 * sizeof(BYTE));
     FILE *img;
 
