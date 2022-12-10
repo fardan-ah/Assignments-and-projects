@@ -37,7 +37,7 @@ int main(int argc, char *argv[])
             (buffer[2] == 0xff) && ((buffer[3] & 0xf0) == 0xe0))
         {
             //If first JPEG (000.jpg)
-            if(jpg_count == 0)
+            if (jpg_count == 0)
             {
                 sprintf(file_name, "%03i.jpg", jpg_count);
                 jpg_count++;
@@ -56,7 +56,7 @@ int main(int argc, char *argv[])
         }
 
         //if already found JPEG
-        else if(jpg_count > 0)
+        else if (jpg_count > 0)
         {
             fwrite(buffer, 1, 512, img);
         }
