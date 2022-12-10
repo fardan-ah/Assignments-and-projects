@@ -7,7 +7,7 @@
 int main(int argc, char *argv[])
 {
     typedef uint8_t BYTE;
-    BYTE BLOCK_SIZE = 512 * sizeof(BYTE);
+    BYTE BLOCK_SIZE = (BYTE) 512;
 
 
     //Check for argument
@@ -68,5 +68,7 @@ int main(int argc, char *argv[])
     }
     //Close any remaining files
     fclose(img);
+    free(buffer);
+    free(file_name);
 
 }
