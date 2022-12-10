@@ -55,6 +55,7 @@ int main(int argc, char *argv[])
             }
 
             FILE *img = fopen(file_name, "w");
+            fwrite(buffer, 1, BLOCK_SIZE, img);
         }
 
         //if already found JPEG
