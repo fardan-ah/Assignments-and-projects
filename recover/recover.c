@@ -48,6 +48,7 @@ int main(int argc, char *argv[])
             {
                 fclose(img);
                 sprintf(file_name, "%03i.jpg", jpg_count);
+                FILE *nimg = 
                 jpg_count++;
             }
 
