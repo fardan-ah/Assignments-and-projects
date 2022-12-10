@@ -26,45 +26,46 @@ int main(int argc, char *argv[])
     }
 
     //Repeat until end of card
-        //Read 512 bytes into a buffer
-        int jpg_count = 0;
-        char *file_name = NULL;
-        BYTE *buffer = malloc(512*sizeof(BYTE));
+    //Read 512 bytes into a buffer
+    int jpg_count = 0;
+    char *file_name = NULL;
+    BYTE *buffer = malloc(512*sizeof(BYTE));
 
-        while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
+    while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
+    {
+        //If start of a new JPEG file
+        if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) &&
+            (buffer[2] == 0xff) && ((buffer[3] & 0xf0) == 0xe0))
         {
-
-            //If start of a new JPEG file
-            if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) &&
-                (buffer[2] == 0xff) && ((buffer[3] & 0xf0) == 0xe0))
+            //If first JPEG (000.jpg)
+            if(jpg_count == 0)
             {
-                //If first JPEG (000.jpg)
-                if(jpg_count == 0)
-                {
-                    sprintf(file_name, "%03i.jpg", jpg_count);
-                    fwrite(buffer, 1, BLOCK_SIZE, img);
-                    jpg_count++;
-                }
-
-                //else
-                else
-                {
-                    fclose(img);
-                    sprintf(file_name, "%03i.jpg", jpg_count);
-                    fwrite(buffer, 1, BLOCK_SIZE, img);
-                    jpg_count++;
-                }
-
-                FILE *img = fopen(file_name, "w");
+                sprintf(file_name, "%03i.jpg", jpg_count);
+                fwrite(buffer, 1, BLOCK_SIZE, img);
+                jpg_count++;
             }
 
-            //if already found JPEG
+            //else
             else
             {
+                fclose(img);
+                sprintf(file_name, "%03i.jpg", jpg_count);
                 fwrite(buffer, 1, BLOCK_SIZE, img);
+                jpg_count++;
             }
-            free(buffer);
+
+            FILE *img = fopen(file_name, "w");
         }
+
+        //if already found JPEG
+        else
+        {
+            fwrite(buffer, 1, BLOCK_SIZE, img);
+        }
+
+    free(buffer);
+
+    }
     //Close any remaining files
     fclose(img);
 
