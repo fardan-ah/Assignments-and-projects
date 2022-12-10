@@ -29,11 +29,11 @@ int main(int argc, char *argv[])
         //Read 512 bytes into a buffer
         int jpg_count = 0;
         char *file_name = NULL;
-        FILE *img = fopen(file_name, "w");
+        BYTE *buffer = malloc(512*sizeof(BYTE));
 
         while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
         {
-            BYTE *buffer = malloc(512*sizeof(BYTE));
+
             //If start of a new JPEG file
             if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) &&
                 (buffer[2] == 0xff) && ((buffer[3] & 0xf0) == 0xe0))
@@ -54,6 +54,8 @@ int main(int argc, char *argv[])
                     fwrite(buffer, 1, BLOCK_SIZE, img);
                     jpg_count++;
                 }
+
+                FILE *img = fopen(file_name, "w");
             }
 
             //if already found JPEG
