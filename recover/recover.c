@@ -30,6 +30,7 @@ int main(int argc, char *argv[])
     int jpg_count = 0;
     char *file_name = malloc(4*sizeof(int) + 4*sizeof(char));
     BYTE *buffer = malloc(513*sizeof(BYTE));
+    FILE *img;
 
     while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
     {
@@ -40,12 +41,9 @@ int main(int argc, char *argv[])
             //If first JPEG (000.jpg)
             if(jpg_count == 0)
             {
-
                 sprintf(file_name, "%03i.jpg", jpg_count);
                 jpg_count++;
             }
-
-            FILE *img = fopen(file_name, "w");
 
             //else
             else
@@ -55,7 +53,7 @@ int main(int argc, char *argv[])
                 jpg_count++;
             }
 
-
+            img = fopen(file_name, "w");
             fwrite(buffer, 1, BLOCK_SIZE, img);
         }
 
@@ -65,7 +63,7 @@ int main(int argc, char *argv[])
             fwrite(buffer, 1, BLOCK_SIZE, img);
         }
 
-    free(buffer);
+        free(buffer);
 
     }
     //Close any remaining files
