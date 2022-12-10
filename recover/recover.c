@@ -7,9 +7,7 @@
 int main(int argc, char *argv[])
 {
     typedef uint8_t BYTE;
-    BYTE BLOCK_SIZE = (BYTE) 512;
-
-
+    
     //Check for argument
     if (argc != 2)
     {
