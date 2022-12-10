@@ -30,7 +30,7 @@ int main(int argc, char *argv[])
     BYTE buffer [513];
     FILE *img;
 
-    while (fread(buffer, sizeof(BYTE), 512, f) == 512)
+    while (fread(&buffer, sizeof(BYTE), 512, f) == 512)
     {
         //If start of a new JPEG file
         if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) &&
