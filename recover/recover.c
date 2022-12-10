@@ -8,7 +8,7 @@ int main(int argc, char *argv[])
 {
     typedef uint8_t BYTE;
     BYTE BLOCK_SIZE = (BYTE) 512;
-    BYTE *buffer = NULL;
+
 
     //Check for argument
     if (argc != 2)
@@ -33,8 +33,7 @@ int main(int argc, char *argv[])
 
         while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
         {
-
-
+            BYTE *buffer = malloc(512*sizeof(BYTE));
             //If start of a new JPEG file
             if ((buffer[0] == 0xff) && (buffer[1] == 0xd8) &&
                 (buffer[2] == 0xff) && ((buffer[3] & 0xf0) == 0xe0))
@@ -62,6 +61,7 @@ int main(int argc, char *argv[])
             {
                 fwrite(buffer, 1, BLOCK_SIZE, img);
             }
+            free(buffer);
         }
     //Close any remaining files
     fclose(img);
