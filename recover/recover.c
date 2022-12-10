@@ -29,7 +29,7 @@ int main(int argc, char *argv[])
     //Read 512 bytes into a buffer
     int jpg_count = 0;
     char file_name [8];
-    BYTE *buffer = malloc(513 * sizeof(BYTE));
+    BYTE *buffer [513];
     FILE *img;
 
     while (fread(buffer, sizeof(BYTE), BLOCK_SIZE, f) == BLOCK_SIZE)
@@ -67,5 +67,4 @@ int main(int argc, char *argv[])
     }
     //Close any remaining files
     fclose(img);
-    free(buffer);
 }
