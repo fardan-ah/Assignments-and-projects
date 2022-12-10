@@ -27,7 +27,7 @@ int main(int argc, char *argv[])
     //Read 512 bytes into a buffer
     int jpg_count = 0;
     char file_name [8];
-    int buffer [513];
+    BYTE *buffer [513 * sizeof(BYTE)];
     FILE *img;
 
     while (fread(&buffer, sizeof(BYTE), 512, f) == 512)
