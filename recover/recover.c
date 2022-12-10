@@ -8,7 +8,7 @@ int main(int argc, char *argv[])
 {
     typedef uint8_t BYTE;
     BYTE BLOCK_SIZE = (BYTE) 512;
-    BYTE *buffer = malloc(512);
+    BYTE *buffer = NULL;
 
     //Check for argument
     if (argc != 2)
@@ -28,7 +28,7 @@ int main(int argc, char *argv[])
     //Repeat until end of card (starts with 0xff 0xd8 0xff 0xe0..)
         //Read 512 bytes into a buffer
         int jpg_count = 0;
-        char *file_name = malloc(8);
+        char *file_name = NULL;
         FILE *img = fopen(file_name, "w");
 
         while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
