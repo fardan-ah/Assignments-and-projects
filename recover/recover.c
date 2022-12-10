@@ -29,7 +29,7 @@ int main(int argc, char *argv[])
     //Read 512 bytes into a buffer
     int jpg_count = 0;
     char *file_name = NULL;
-    BYTE *buffer = malloc(512*sizeof(BYTE));
+    BYTE *buffer = malloc(513*sizeof(BYTE));
 
     while (fread(buffer, 1, BLOCK_SIZE, f) == BLOCK_SIZE)
     {
