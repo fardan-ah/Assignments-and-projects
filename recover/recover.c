@@ -25,7 +25,7 @@ int main(int argc, char *argv[])
         return 1;
     }
 
-    //Repeat until end of card (starts with 0xff 0xd8 0xff 0xe0..)
+    //Repeat until end of card
         //Read 512 bytes into a buffer
         int jpg_count = 0;
         char *file_name = NULL;
