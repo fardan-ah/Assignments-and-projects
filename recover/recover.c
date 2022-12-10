@@ -52,13 +52,13 @@ int main(int argc, char *argv[])
             }
 
             img = fopen(file_name, "w");
-            fwrite(buffer, 1, 512, img);
+            fwrite(buffer, sizeof(BYTE), 512, img);
         }
 
         //if already found JPEG
         else
         {
-            fwrite(buffer, 1, 512, img);
+            fwrite(buffer, sizeof(BYTE), 512, img);
         }
 
 
