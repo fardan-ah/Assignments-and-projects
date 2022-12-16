@@ -66,8 +66,8 @@ person *create_family(int generations)
         n_pers->parents[1] = NULL;
 
         // TODO: Randomly assign alleles
-        n_pers->parents[0]->alleles[0] = random_allele();
-        n_pers->alleles[1]->alleles[1] = random_allele();
+        n_pers->alleles[0] = random_allele();
+        n_pers->alleles[1] = random_allele();
 
 
     }
@@ -86,7 +86,7 @@ void free_family(person *p)
     }
 
     // TODO: Free parents recursively
-    p->parents[0] 
+    p->parents[0]
 
     // TODO: Free child
 
