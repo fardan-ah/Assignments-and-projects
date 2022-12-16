@@ -86,6 +86,7 @@ void free_family(person *p)
     }
 
     // TODO: Free parents recursively
+    p->parents[0] 
 
     // TODO: Free child
 
