@@ -46,8 +46,8 @@ person *create_family(int generations)
     if (generations > 1)
     {
         // Create two new parents for current person by recursively calling create_family
-        n_pers->parents[0] = create_family(generations - 1);
-        n_pers->parents[1] = create_family(generations - 1);
+        person *parent0 = create_family(generations - 1);
+        person *parent1 = create_family(generations - 1);
 
         // TODO: Set parent pointers for current person
         n_pers->parents[0] = parent0;
