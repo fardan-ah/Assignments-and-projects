@@ -66,20 +66,24 @@ person *create_family(int generations)
         n_pers->parents[1] = NULL;
 
         // TODO: Randomly assign alleles
-        n_pers->alleles[0] = random_allele();
-        n_pers->alleles[1] = random_allele();
+        n_pers->parents[0]->alleles[0] = random_allele();
+        n_pers->alleles[1]->alleles[1] = random_allele();
 
 
     }
 
     // TODO: Return newly created person
-    return NULL;
+    return n_pers;
 }
 
 // Free `p` and all ancestors of `p`.
 void free_family(person *p)
 {
     // TODO: Handle base case
+     if (p == NULL)
+    {
+        return;
+    }
 
     // TODO: Free parents recursively
 
