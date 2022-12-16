@@ -59,14 +59,14 @@ person *create_family(int generations)
         char f_alleles = random_alleles();
         char s_alleles = random_alleles();
 
-        while(f_alleles == n_pers->alleles[0] && s_alleles == n_pers->alleles[1] )
+        while(f_alleles == parent0->alleles[0] && s_alleles == parent->alleles[1] )
         {
             int i = rand() % 2;
             if (i == 0)
             {
-                
+                 n_pers->alleles = parent0->allelels
             }
-             n_pers->alleles = parent0->allelels
+
         }
 
     }
