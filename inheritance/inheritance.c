@@ -54,19 +54,8 @@ person *create_family(int generations)
         n_pers->parents[1] = parent1;
 
         // TODO: Randomly assign current person's alleles based on the alleles of their parents
-        char f_alleles = random_alleles();
-        char s_alleles = random_alleles();
-
-        while(f_alleles == parent0->alleles[0] && s_alleles == parent->alleles[1] )
-        {
-            int i = rand() % 2;
-            if (i == 0)
-            {
-                 n_pers->alleles = parent0->allelels
-            }
-
-        }
-
+        n_pers->alleles[0] = n_pers->parents[0]->alleles[rand() % 2];
+        n_pers->alleles[1] = n_pers->parents[1]->alleles[rand() % 2];
     }
 
     // If there are no generations left to create
