@@ -37,6 +37,32 @@ unsigned int hash(const char *word)
 bool load(const char *dictionary)
 {
     // TODO
+    //Open dictionary file
+    FILE *f = fopen(dictionary, "r");
+    if (f != NULL)
+    {
+        return false;
+    }
+
+    //Read strings from file one at a time
+    char *read_d[143091];
+    int tmp = 0;
+    while (fscanf(f, "%s", read_d) != EOF)
+    {
+        //Create a new node for each word
+        node *n = malloc(sizeof(node));
+        //Check if there is space left in memory for malloc
+        if (n == NULL)
+        {
+            return false;
+        }
+        //Copy word into node
+        strcpy(n->word, read_d[tmp]);
+        tmp++;
+
+        //hash word to obtain a hash value
+    }
+    //Insert node into hash table at that location
     return false;
 }
 
