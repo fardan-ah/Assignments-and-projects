@@ -46,6 +46,7 @@ bool load(const char *dictionary)
 
     //Read strings from file one at a time
     char read_d[45];
+    char *tmp_word;
     while (fscanf(f, "%s", read_d) != EOF)
     {
         //Create a new node for each word
@@ -59,6 +60,7 @@ bool load(const char *dictionary)
 
         //Copy word into node
         strcpy(n->word, read_d[45]);
+        tmp_word = 
 
         //check for the next node
         if ()
