@@ -77,7 +77,7 @@ bool load(const char *dictionary)
         hash(const char *tmp_word);
 
         //Insert node into hash table at that location
-        table[N]
+        table[] = 
     }
 
     return false;
