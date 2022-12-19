@@ -51,11 +51,13 @@ bool load(const char *dictionary)
     {
         //Create a new node for each word
         node *n = malloc(sizeof(node));
+
         //Check if there is space left in memory for malloc
         if (n == NULL)
         {
             return false;
         }
+
         //Copy word into node
         strcpy(n->word, read_d[tmp]);
         tmp++;
