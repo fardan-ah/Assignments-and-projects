@@ -45,7 +45,7 @@ bool load(const char *dictionary)
     }
 
     //Read strings from file one at a time
-    char *read_d[46];
+    char read_d[46];
     int tmp = 0;
     while (fscanf(f, "%s", read_d) != EOF)
     {
