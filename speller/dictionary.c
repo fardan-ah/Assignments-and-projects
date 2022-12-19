@@ -59,8 +59,8 @@ bool load(const char *dictionary)
         }
 
         //Copy word into node
-        strcpy(n->word, read_d[45]);
-        tmp_word = 
+        tmp_word = strcpy(n->word, read_d[45]);
+
 
         //check for the next node
         if ()
