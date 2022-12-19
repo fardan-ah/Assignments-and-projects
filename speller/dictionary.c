@@ -48,6 +48,7 @@ bool load(const char *dictionary)
     char read_d[45];
     char *tmp_word;
     int tmp = 0;
+    
     while (fscanf(f, "%s", read_d) != EOF)
     {
         //Create a new node for each word
