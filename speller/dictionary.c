@@ -69,7 +69,10 @@ bool load(const char *dictionary)
 
         //Insert node into hash table at that location
         table[tmp]->word = tmp_word;
-        if (tmp == )
+        if (tmp == hash(const char *tmp_word))
+        {
+            table[tmp]->next = 
+        }
     }
 
     return false;
