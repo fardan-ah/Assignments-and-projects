@@ -48,7 +48,7 @@ bool load(const char *dictionary)
     char read_d[45];
     char *tmp_word;
     int tmp = 0;
-    
+
     while (fscanf(f, "%s", read_d) != EOF)
     {
         //Create a new node for each word
@@ -67,7 +67,7 @@ bool load(const char *dictionary)
         //check for the next node
 
         //hash word to obtain a hash value
-        tmp = hash(const char *tmp_word);
+        tmp += hash(const char *tmp_word);
 
         //Insert node into hash table at that location
         table[tmp]->word = tmp_word;
