@@ -62,14 +62,14 @@ bool load(const char *dictionary)
 
         //Copy word into node
         tmp_word = strcpy(n->word, read_d[45]);
-        n->next = NULL;
 
         //hash word to obtain a hash value
         tmp += hash(const char *tmp_word);
 
         //Insert node into hash table at that location
+        n->next = table[tmp];
         table[tmp]->word = tmp_word;
-        
+
     }
 
     return false;
