@@ -30,15 +30,7 @@ bool check(const char *word)
 unsigned int hash(const char *word)
 {
     // TODO: Improve this hash function
-    //aaa
-    //aac
-    //aal
-    //aar
-    //aau
-    //aab
-    //aaf
-    //aah
-    //aad
+    //[abcdefghi]
     if (word[0] == )
     return toupper(word[0]) - 'A';
 }
