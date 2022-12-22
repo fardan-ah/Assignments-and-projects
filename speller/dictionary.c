@@ -35,7 +35,10 @@ unsigned int hash(const char *word)
     //aal
     //aar
     //aau
-    //aa
+    //aab
+    //aaf
+    //aah
+    //aad
     if (word[0] == )
     return toupper(word[0]) - 'A';
 }
