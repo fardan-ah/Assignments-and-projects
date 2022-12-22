@@ -30,8 +30,8 @@ bool check(const char *word)
 unsigned int hash(const char *word)
 {
     // TODO: Improve this hash function
-    if (word[0] == A && word[1] =)
-    if (word[0] == )
+    if (word[0] == A && (word[1] >= 97 || word[1] <= 122) && (word[2] >= 97 || word[1] <= 122) )
+    
     return toupper(word[0]) - 'A';
 }
 
