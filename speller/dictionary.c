@@ -37,10 +37,7 @@ unsigned int hash(const char *word)
         {
             return toupper(word[0]) - 'A';
         }
-        else if (word[0] == first + 1 && (word[1] >= 97 || word[1] <= 122) && (word[2] >= 97 || word[2] <= 122))
-        {
-            return toupper(word[0]) - 'A';
-        }
+        first++;
     }
 }
 
