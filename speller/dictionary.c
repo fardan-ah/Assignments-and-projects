@@ -31,7 +31,7 @@ unsigned int hash(const char *word)
 {
     int first = 97;
     // TODO: Improve this hash function
-    for (int i = 0; i < 15624; i++)
+    for (int i = 0; i < 25; i++)
     {
         if (word[0] == first && (word[1] >= 97 || word[1] <= 122) && (word[2] >= 97 || word[2] <= 122))
         {
