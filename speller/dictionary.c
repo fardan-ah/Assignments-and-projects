@@ -29,10 +29,18 @@ bool check(const char *word)
 // Hashes word to a number
 unsigned int hash(const char *word)
 {
+    int first = 97;
     // TODO: Improve this hash function
-    if (word[0] == 97 && (word[1] >= 97 || word[1] <= 122) && (word[2] >= 97 || word[2] <= 122))
+    for (int i = 0; i < ; i++)
     {
-        return toupper(word[0]) - 'A';
+        if (word[0] == first && (word[1] >= 97 || word[1] <= 122) && (word[2] >= 97 || word[2] <= 122))
+        {
+            return toupper(word[0]) - 'A';
+        }
+        else if (word[0] == first + 1 && (word[1] >= 97 || word[1] <= 122) && (word[2] >= 97 || word[2] <= 122))
+        {
+            return toupper(word[0]) - 'A';
+        }
     }
 }
 
