@@ -37,9 +37,10 @@ unsigned int hash(const char *word)
         {
             for (int j = 0; j < 25; j++)
             {
+                if (word[1] >= 97 || word[1] <= 122)
                 for (int k = 0; k < 25; k++)
                 {
-                    if ( && (word[1] >= 97 || word[1] <= 122) && (word[2] >= 97 || word[2] <= 122))
+                    if ( && () && (word[2] >= 97 || word[2] <= 122))
                     {
                         if ()
                         return toupper(word[0]) - 'A';
