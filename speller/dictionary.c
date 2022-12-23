@@ -35,34 +35,7 @@ unsigned int hash(const char *word)
     // TODO: Improve this hash function
     for (int i = 0; i < 25; i++)
     {
-        if (word[0] == first)
-        {
-            for (int j = 0; j < 25; j++)
-            {
-                if (word[1] == second)
-                {
-                    for (int k = 0; k < 25; k++)
-                    {
-                        if (word[2] == third)
-                        {
-                            return toupper(word[0]) - 'A' + toupper(word[1]) - 'A' + toupper(word[2]) - 'A';
-                        }
-                        else
-                        {
-                            third++;
-                        }
-                    }
-                }
-                else
-                {
-                    second++;
-                }
-            }
-        }
-        else
-        {
-            first++;
-        }
+        if (toupper(word[0]) - 'A') + toupper(word[1]) - 'A' + toupper(word[2]) - 'A';
     }
 }
 
