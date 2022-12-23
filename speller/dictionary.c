@@ -30,6 +30,8 @@ bool check(const char *word)
 unsigned int hash(const char *word)
 {
     int first = 97;
+    int second = 97;
+    int third = 97;
     // TODO: Improve this hash function
     for (int i = 0; i < 25; i++)
     {
@@ -37,14 +39,24 @@ unsigned int hash(const char *word)
         {
             for (int j = 0; j < 25; j++)
             {
-                if (word[1] >= 97 || word[1] <= 122)
-                for (int k = 0; k < 25; k++)
+                if (word[1] == second)
                 {
-                    if ( && () && (word[2] >= 97 || word[2] <= 122))
+                    for (int k = 0; k < 25; k++)
                     {
-                        if ()
-                        return toupper(word[0]) - 'A';
+                        if (word[2] == third)
+                        {
+                            if ()
+                            return toupper(word[0]) - 'A';
+                        }
+                        else
+                        {
+                            third++;
+                        }
                     }
+                }
+                else
+                {
+                    second++;
                 }
             }
         }
