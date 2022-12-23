@@ -45,7 +45,6 @@ unsigned int hash(const char *word)
                     {
                         if (word[2] == third)
                         {
-                            if ()
                             return toupper(word[0]) - 'A';
                         }
                         else
