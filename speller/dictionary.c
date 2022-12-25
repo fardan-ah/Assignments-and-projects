@@ -92,7 +92,7 @@ bool load(const char *dictionary)
 
 
     fclose(f);
-    return false;
+    return true;
 }
 
 // Returns number of words in dictionary if loaded, else 0 if not yet loaded
@@ -117,5 +117,7 @@ unsigned int size(void)
 bool unload(void)
 {
     // TODO
+    //Hash word to obtain a hash value
+    //Access linked list at that index in the hash table
     return false;
 }
