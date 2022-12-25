@@ -69,7 +69,7 @@ bool load(const char *dictionary)
     char read_d[46];
     char *tmp_word;
     unsigned int tmp = 0;
-    long int *Pno_of_words = no_of_words;
+    long int *Pno_of_words = &no_of_words;
 
     while (fscanf(f, "%s", read_d) != EOF)
     {
@@ -102,19 +102,7 @@ bool load(const char *dictionary)
 // Returns number of words in dictionary if loaded, else 0 if not yet loaded
 unsigned int size(void)
 {
-    long int size = 0;
-    for (long int i = 0; i < 143091; i++)
-    {
-        if (table[]->next != NULL)
-        {
-            size++;
-        }
-
-        else
-        {
-            return size;
-        }
-    }
+   return no_of_words;
 }
 
 // Unloads dictionary from memory, returning true if successful, else false
