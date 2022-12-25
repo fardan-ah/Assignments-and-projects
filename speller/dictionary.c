@@ -35,9 +35,8 @@ unsigned int hash(const char *word)
     {
         if (((toupper(word[0]) - 'A') != 0) && ((toupper(word[1]) - 'A') != 0) && ((toupper(word[2]) - 'A') != 0))
         {
-            index += toupper(word[0]) - 'A';
-            index += toupper(word[0]) - 'A';
-            index += toupper(word[0]) - 'A';
+            return (toupper(word[0]) - 'A' + 625) + (toupper(word[0]) - 'A' + 25) + toupper(word[0]) - 'A';
+
         }
 
         else
