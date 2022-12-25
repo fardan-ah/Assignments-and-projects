@@ -64,7 +64,7 @@ bool load(const char *dictionary)
 
     //Read strings from file one at a time
     char read_d[46];
-    const char *tmp_word;
+    char *tmp_word;
     unsigned int tmp = 0;
 
     while (fscanf(f, "%s", read_d) != EOF)
@@ -86,7 +86,7 @@ bool load(const char *dictionary)
 
         //Insert node into hash table at that location
         n->next = table[tmp];
-        table[tmp]->next = tmp_word;
+        table[tmp]->word = tmp_word;
         fclear(n);
     }
 
