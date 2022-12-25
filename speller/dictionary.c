@@ -101,7 +101,10 @@ unsigned int size(void)
     {
         for (long int i = 0; i != '\0' ; i++)
         {
-            size++;
+            if (table[j]->word != NULL)
+            {
+                size++;
+            }
         }
     }
    return no_of_words;
