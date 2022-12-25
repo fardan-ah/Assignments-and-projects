@@ -86,7 +86,7 @@ bool load(const char *dictionary)
 
         //Insert node into hash table at that location
         n->next = table[tmp];
-        fclear(n);
+        free(n);
     }
 
 
