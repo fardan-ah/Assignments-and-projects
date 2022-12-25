@@ -100,7 +100,7 @@ unsigned int size(void)
     long int size = 0;
     for (long int i = 0; i < 143091; i++)
     {
-        if (table[tmp]->next != NULL)
+        if (table[]->next != NULL)
         {
             size++;
         }
