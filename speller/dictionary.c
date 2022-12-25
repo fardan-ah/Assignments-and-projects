@@ -30,21 +30,18 @@ bool check(const char *word)
 unsigned int hash(const char *word)
 {
     // TODO: Improve this hash function
-    for (int i = 0; i < 25; i++)
+    if ((word[0] == 97) && (word[1] != 97))
     {
-        if ((word[0] == 97) && (word[1] != 97))
-        {
-            return (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
-        }
+        return (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
+    }
 
-        else if ((word[0] == 97) && (word[1] == 97))
-        {
-           return toupper(word[3]) - 'A';
-        }
-        else if ((word[0] != 97) && (word[1] != 97) && (word[2] != 97))
-        {
-            return (toupper(word[0]) - 'A' + 625) + (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
-        }
+    else if ((word[0] == 97) && (word[1] == 97))
+    {
+        return toupper(word[3]) - 'A';
+    }
+    else if ((word[0] != 97) && (word[1] != 97) && (word[2] != 97))
+    {
+        return (toupper(word[0]) - 'A' + 625) + (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
     }
 }
 
@@ -95,8 +92,18 @@ bool load(const char *dictionary)
 unsigned int size(void)
 {
     int size;
-    for (int i = 0; i < )
-    return 0;
+    for (int i = 0; i < ; i++)
+    {
+        if (table[tmp]->next != NULL)
+        {
+            size++;
+        }
+
+        else
+        {
+            return size;
+        }
+    }
 }
 
 // Unloads dictionary from memory, returning true if successful, else false
