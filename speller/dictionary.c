@@ -88,10 +88,10 @@ bool load(const char *dictionary)
         n->next = table[tmp];
         table[tmp]->word = tmp_word;
         table[tmp]->next = NULL;
-
+        fclear(n);
     }
 
-    fclear(n);
+
     fclose(f);
     return false;
 }
