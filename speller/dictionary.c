@@ -63,7 +63,7 @@ bool load(const char *dictionary)
     }
 
     //Read strings from file one at a time
-    char read_d[46];
+    char read_d[45];
     const char *tmp_word;
     unsigned int tmp = 0;
 
@@ -79,7 +79,7 @@ bool load(const char *dictionary)
         }
 
         //Copy word into node
-        tmp_word = strcpy(n->word, &read_d[46]);
+        tmp_word = strcpy(n->word, &read_d[45]);
 
         //hash word to obtain a hash value
         tmp += hash(tmp_word);
