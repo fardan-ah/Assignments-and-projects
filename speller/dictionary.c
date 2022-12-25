@@ -16,8 +16,6 @@ typedef struct node
 }
 node;
 
-long int no_of_words = 0;
-
 // TODO: Choose number of buckets in hash table
 const unsigned int N = 15625;
 
@@ -71,7 +69,6 @@ bool load(const char *dictionary)
 
     while (fscanf(f, "%s", read_d) != EOF)
     {
-        no_of_words++;
         //Create a new node for each word
         node *n = malloc(sizeof(node));
 
@@ -100,6 +97,7 @@ bool load(const char *dictionary)
 // Returns number of words in dictionary if loaded, else 0 if not yet loaded
 unsigned int size(void)
 {
+    for (long int i = 0; i < )
    return no_of_words;
 }
 
