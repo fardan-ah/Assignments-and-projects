@@ -119,5 +119,6 @@ bool unload(void)
     // TODO
     //Hash word to obtain a hash value
     //Access linked list at that index in the hash table
+    //traverse linked list ,looking for the word (strcasecmp)
     return false;
 }
