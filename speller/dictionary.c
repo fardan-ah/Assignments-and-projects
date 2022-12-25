@@ -29,20 +29,23 @@ bool check(const char *word)
 // Hashes word to a number
 unsigned int hash(const char *word)
 {
+    int index = 0;
+
     // TODO: Improve this hash function
     if ((word[0] == 97) && (word[1] != 97))
     {
-        return (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
+        index += (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
     }
-
     else if ((word[0] == 97) && (word[1] == 97))
     {
-        return toupper(word[3]) - 'A';
+        index += toupper(word[3]) - 'A';
     }
     else if ((word[0] != 97) && (word[1] != 97) && (word[2] != 97))
     {
-        return (toupper(word[0]) - 'A' + 625) + (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
+        index += (toupper(word[0]) - 'A' + 625) + (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
     }
+
+    return index;
 }
 
 // Loads dictionary into memory, returning true if successful, else false
