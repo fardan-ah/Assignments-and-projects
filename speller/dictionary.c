@@ -99,9 +99,9 @@ unsigned int size(void)
 {
     for (long int j = 0; j <= N; j++)
     {
-        for (long int i = 0; i < 143091; i++)
+        for (long int i = 0; i != \0 ; i++)
         {
-            
+
         }
     }
    return no_of_words;
