@@ -34,16 +34,16 @@ unsigned int hash(const char *word)
     {
         if ((word[0] == 97) && (word[1] != 97))
         {
-            return (toupper(word[0]) - 'A') + (toupper(word[0]) - 'A' + 25) + toupper(word[0]) - 'A';
+            return (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
         }
 
         else if ((word[0] == 97) && (word[1] == 97))
         {
-           return (toupper(word[0]) - 'A') + (toupper(word[0]) - 'A') + toupper(word[0]) - 'A';
+           return toupper(word[3]) - 'A';
         }
-        else
+        else if ((word[0] != 97) && (word[1] != 97) && (word[2] != 97))
         {
-            return (toupper(word[0]) - 'A' + 625) + (toupper(word[0]) - 'A' + 25) + toupper(word[0]) - 'A';
+            return (toupper(word[0]) - 'A' + 625) + (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
         }
     }
 }
