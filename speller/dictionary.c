@@ -63,7 +63,7 @@ bool load(const char *dictionary)
     }
 
     //Read strings from file one at a time
-    char *read_d;
+    char read_d[46];
     const char *tmp_word;
     unsigned int tmp = 0;
 
