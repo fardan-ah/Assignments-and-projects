@@ -29,6 +29,8 @@ bool check(const char *word)
     //Hash word to obtain a hash value
     //Access linked list at that index in the hash table
     //traverse linked list ,looking for the word (strcasecmp)
+        //start with cursor set to first item in linked list
+        //Keep moving cursor until you get to NULL, checking each node for the word
     return false;
 }
 
