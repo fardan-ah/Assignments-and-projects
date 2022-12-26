@@ -70,7 +70,10 @@ bool load(const char *dictionary)
     }
 
     //assigning memory for the hash table
-    table[N] = malloc(sizeof(node));
+    for (int i = 0; i <= N; i++)
+    {
+        table[i] = malloc(sizeof(node));
+    }
 
     //Read strings from file one at a time
     char read_d[46];
