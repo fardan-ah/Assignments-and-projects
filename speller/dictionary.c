@@ -69,7 +69,7 @@ bool load(const char *dictionary)
         return false;
     }
 
-    
+    table[N] = malloc(sizeof(node));
 
     //Read strings from file one at a time
     char read_d[46];
