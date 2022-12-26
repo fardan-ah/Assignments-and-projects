@@ -28,7 +28,7 @@ bool check(const char *word)
     // TODO
     //Hash word to obtain a hash value
     int index = hash(word);
-    
+
     //Access linked list at that index in the hash table
     //traverse linked list ,looking for the word (strcasecmp)
         //start with cursor set to first item in linked list
@@ -68,6 +68,8 @@ bool load(const char *dictionary)
     {
         return false;
     }
+
+    
 
     //Read strings from file one at a time
     char read_d[46];
