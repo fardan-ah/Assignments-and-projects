@@ -94,7 +94,7 @@ bool load(const char *dictionary)
         //assigning memory for the hash table
         if (table[tmp] == NULL)
         {
-            table[tmp] = malloc(sizeof(node));
+            table[tmp] = NULL;
         }
 
         //Insert node into hash table at that location
