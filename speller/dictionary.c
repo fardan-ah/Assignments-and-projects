@@ -53,7 +53,7 @@ unsigned int hash(const char *word)
     else if ((word[0] != 97) && (word[1] != 97) && (word[2] != 97))
     {
         index += (toupper(word[0]) - 'A' + 625) + (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
-    }
+    } 
 
     return index;
 }
@@ -64,20 +64,14 @@ bool load(const char *dictionary)
     // TODO
     //Open dictionary file
     FILE *f = fopen(dictionary, "r");
-    if (f != NULL)
+    if (f == NULL)
     {
+        printf("File error\n");
         return false;
     }
 
-    //assigning memory for the hash table
-    for (int i = 0; i <= N; i++)
-    {
-        table[i] = malloc(sizeof(node));
-    }
-
     //Read strings from file one at a time
-    char read_d[46];
-    char *tmp_word;
+    char *read_d;
     unsigned int tmp = 0;
 
     while (fscanf(f, "%s", read_d) != EOF)
@@ -92,14 +86,20 @@ bool load(const char *dictionary)
         }
 
         //Copy word into node
-        tmp_word = strcpy(n->word, &read_d[46]);
+        strcpy(n->word, read_d);
 
         //hash word to obtain a hash value
-        tmp += hash(tmp_word);
+        tmp += hash(n->word);
+
+        //assigning memory for the hash table
+        if (table[tmp] == NULL)
+        {
+            table[tmp] = NULL;
+        }
 
         //Insert node into hash table at that location
         n->next = table[tmp];
-        table[tmp] = n->word;
+        table[tmp] = n;
         free(n);
     }
 
@@ -111,17 +111,17 @@ bool load(const char *dictionary)
 // Returns number of words in dictionary if loaded, else 0 if not yet loaded
 unsigned int size(void)
 {
-    for (long int j = 0; j <= N; j++)
-    {
-        for (long int i = 0; i != '\0' ; i++)
-        {
-            if (table[j]->word != NULL)
-            {
-                size++;
-            }
-        }
-    }
-   return no_of_words;
+//     for (long int j = 0; j <= N; j++)
+//     {
+//         for (long int i = 0; i != '\0' ; i++)
+//         {
+//             if (table[j]->word != NULL)
+//             {
+//                 size++;
+//             }
+//         }
+//     }
+   return 0;
 }
 
 // Unloads dictionary from memory, returning true if successful, else false
