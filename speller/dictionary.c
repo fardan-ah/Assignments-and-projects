@@ -112,16 +112,16 @@ bool load(const char *dictionary)
 // Returns number of words in dictionary if loaded, else 0 if not yet loaded
 unsigned int size(void)
 {
-//     for (long int j = 0; j <= N; j++)
-//     {
-//         for (long int i = 0; i != '\0' ; i++)
-//         {
-//             if (table[j]->word != NULL)
-//             {
-//                 size++;
-//             }
-//         }
-//     }
+    for (long int j = 0; j <= N; j++)
+    {
+        while( i != '\0' ; i++)
+        {
+            if (table[j]->word != NULL)
+            {
+                size++;
+            }
+        }
+    }
    return 0;
 }
 
