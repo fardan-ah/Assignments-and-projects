@@ -92,10 +92,10 @@ bool load(const char *dictionary)
         tmp += hash(n->word);
 
         //assigning memory for the hash table
-        if (table[tmp] == NULL)
-        {
-            table[tmp] = NULL;
-        }
+        // if (table[tmp] == NULL)
+        // {
+        //     table[tmp] = NULL;
+        // }
 
         //Insert node into hash table at that location
         n->next = table[tmp];
