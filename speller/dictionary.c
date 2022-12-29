@@ -98,8 +98,9 @@ bool load(const char *dictionary)
         }
 
         //Insert node into hash table at that location
-        n->next = table[tmp];
         table[tmp] = n;
+        n->next = table[tmp];
+
         free(n);
     }
 
