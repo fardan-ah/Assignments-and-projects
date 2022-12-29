@@ -53,7 +53,7 @@ unsigned int hash(const char *word)
     else if ((word[0] != 97) && (word[1] != 97) && (word[2] != 97))
     {
         index += (toupper(word[0]) - 'A' + 625) + (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
-    } 
+    }
 
     return index;
 }
@@ -71,7 +71,7 @@ bool load(const char *dictionary)
     }
 
     //Read strings from file one at a time
-    char *read_d;
+    char *read_d = NULL;
     unsigned int tmp = 0;
 
     while (fscanf(f, "%s", read_d) != EOF)
