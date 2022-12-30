@@ -17,7 +17,7 @@ typedef struct node
 node;
 
 //Number of words
-int no_of_words = 0;
+int *no_of_words = 0;
 
 // TODO: Choose number of buckets in hash table
 const unsigned int N = 15625;
