@@ -46,7 +46,7 @@ bool check(const char *word)
 
         else
         {
-            cursor = cursor->word;
+            cursor = cursor->next;
         }
     }
 
