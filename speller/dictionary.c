@@ -111,10 +111,11 @@ bool load(const char *dictionary)
 unsigned int size(void)
 {
     int no_of_words = 0;
+    int j = 0;
 
     for (int i = 0; i < N; i++)
     {
-        while(table[i] != NULL)
+        while(table[j] != NULL)
         {
             no_of_words++;
         }
