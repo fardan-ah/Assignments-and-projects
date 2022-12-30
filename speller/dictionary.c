@@ -144,12 +144,13 @@ bool unload(void)
     {
         //Point cursor to the first node of hash table
         node *cursor = table[i];
+        node *tmp = table[i];
         while (cursor != NULL)
         {
             //Point tmp to the first node of table
-            node *tmp = table[i];
             cursor = cursor->next;
             free(tmp);
+            tmp = cursor;
         }
 
     }
