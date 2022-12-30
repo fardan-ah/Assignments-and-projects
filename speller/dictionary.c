@@ -21,7 +21,7 @@ node;
 int no_of_words;
 
 // TODO: Choose number of buckets in hash table
-const unsigned int N = 15625;
+const unsigned int N = 15626;
 
 // Hash table
 node *table[N];
@@ -156,7 +156,7 @@ bool unload(void)
     }
 
     //Check if the hash table is free
-    if (table[N] == NULL)
+    if (table[N - 1] == NULL)
     {
         return true;
     }
