@@ -79,7 +79,9 @@ bool load(const char *dictionary)
 
     while (fscanf(f, "%s", read_d) != EOF)
     {
-        size();
+        //Count of number of words
+        no_of_words++;
+
         //Create a new node for each word
         node *n = malloc(sizeof(node));
 
@@ -114,7 +116,6 @@ bool load(const char *dictionary)
 // Returns number of words in dictionary if loaded, else 0 if not yet loaded
 unsigned int size(void)
 {
-   no_of_words++;
    return 0;
 }
 
