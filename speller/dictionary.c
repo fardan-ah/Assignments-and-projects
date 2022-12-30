@@ -139,7 +139,16 @@ unsigned int size(void)
 bool unload(void)
 {
     // TODO
-    //Point tmp and cursor to the first node of table
+    //Iterate over each the linked lists
+    for (int i = 0; i < N; i++)
+    {
+        node *cursor = table[index];
+        while ()
+        //Point tmp and cursor to the first node of table
+
+    }
+
+
 
     return false;
 }
