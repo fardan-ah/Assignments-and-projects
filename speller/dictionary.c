@@ -155,7 +155,11 @@ bool unload(void)
 
     }
 
-
+    //Check if the hash table is free
+    if (table[N] == NULL)
+    {
+        return true;
+    }
 
     return false;
 }
