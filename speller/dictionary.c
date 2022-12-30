@@ -59,7 +59,7 @@ unsigned int hash(const char *word)
     int index = 0;
 
     // TODO: Improve this hash function
-    if ((word[0] == 97) && (word[1] != 97))
+    if ((word[0] == 97) && (word[1] != 97)  && (word[2] != ))
     {
         index += (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
     }
