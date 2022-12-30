@@ -142,9 +142,15 @@ bool unload(void)
     //Iterate over each the linked lists
     for (int i = 0; i < N; i++)
     {
-        node *cursor = table[index];
-        while ()
-        //Point tmp and cursor to the first node of table
+        //Point cursor to the first node of hash table
+        node *cursor = table[i];
+        while (cursor != NULL)
+        {
+            //Point tmp to the first node of table
+            node *tmp = table[i];
+            cursor = cursor->next;
+            free(tmp);
+        }
 
     }
 
