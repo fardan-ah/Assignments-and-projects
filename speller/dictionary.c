@@ -115,8 +115,9 @@ unsigned int size(void)
 
     for (int i = 0; i < N; i++)
     {
-        while(table[j] != NULL)
+        for (int j = 0; j < N; j++)
         {
+            if (table[i])
             no_of_words++;
         }
     }
