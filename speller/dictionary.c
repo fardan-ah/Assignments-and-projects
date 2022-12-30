@@ -33,9 +33,22 @@ bool check(const char *word)
     int index = hash(word);
 
     //Access linked list at that index in the hash table
+    node *cursor = table[index];
+
     //traverse linked list ,looking for the word (strcasecmp)
-        //start with cursor set to first item in linked list
-        //Keep moving cursor until you get to NULL, checking each node for the word
+    while(cursor != NULL)
+    {
+        if (cursor != word)
+        {
+            cursor = cursor->word;
+        }
+
+        else
+        {
+            return true;
+        }
+    }
+
     return false;
 }
 
@@ -77,7 +90,7 @@ bool load(const char *dictionary)
     char *read_d = NULL;
     unsigned int tmp = 0;
     no_of_words = 0;
-    
+
     while (fscanf(f, "%s", read_d) != EOF)
     {
         //Count no of words with each iteration
