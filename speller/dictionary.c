@@ -39,14 +39,14 @@ bool check(const char *word)
     //traverse linked list ,looking for the word (strcasecmp)
     while(cursor != NULL)
     {
-        if (cursor != word)
+        if (strcasecmp(cursor, word) == 0)
         {
-            cursor = cursor->word;
+            return true;
         }
 
         else
         {
-            return true;
+            cursor = cursor->word;
         }
     }
 
