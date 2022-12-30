@@ -119,6 +119,7 @@ bool load(const char *dictionary)
 
         //Copy word into node
         strcpy(n->word, read_d);
+        n->next = NULL;
 
         //hash word to obtain a hash value
         tmp += hash(n->word);
