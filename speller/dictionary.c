@@ -103,7 +103,7 @@ bool load(const char *dictionary)
     unsigned int tmp = 0;
     no_of_words = 0;
 
-    while (fscanf(f, "%s", read_d) != EOF)
+    while (fscanf(f, "%s", &read_d[LENGTH]) != EOF)
     {
         //Count no of words with each iteration
         no_of_words++;
