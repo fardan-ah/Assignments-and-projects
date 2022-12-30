@@ -97,13 +97,13 @@ bool load(const char *dictionary)
             n->next = table[tmp];
             table[tmp] = n;
         }
-        table[tmp] = n;
 
-        free(n);
+        else
+        {
+          table[tmp] = n;
+        }
+
     }
-
-
-    fclose(f);
     return true;
 }
 
