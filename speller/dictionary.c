@@ -150,7 +150,7 @@ bool unload(void)
             //Point tmp to the first node of table
             cursor = cursor->next;
             free(tmp);
-            tmp = cursor;
+            tmp = tmp->next;
         }
 
     }
