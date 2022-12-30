@@ -139,6 +139,7 @@ unsigned int size(void)
 bool unload(void)
 {
     // TODO
+    //Point tmp and cursor to the first node of table
 
     return false;
 }
