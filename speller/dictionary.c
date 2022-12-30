@@ -60,7 +60,7 @@ unsigned int hash(const char *word)
 
     // TODO: Improve this hash function
     //when the first letter is 'a' and second is not 'a'
-    if ((word[0] == 97) && (word[1] != 97)  && (isspace(word[1]) == 0))
+    if ((word[0] == 97) && (word[1] != 97)  && (isspace(word[1]) != 0))
     {
         index += (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
     }
@@ -78,7 +78,7 @@ unsigned int hash(const char *word)
     }
 
     //when the first letter is 'a' and second is not 'a' but a space
-    else if ((word[0] == 97) && (word[1] != 97)  && (isspace(word[1]) != 0))
+    else if ((word[0] == 97) && (word[1] != 97)  && (isspace(word[1]) == 0))
     {
         index += (toupper(word[0]) - 'A');
     }
