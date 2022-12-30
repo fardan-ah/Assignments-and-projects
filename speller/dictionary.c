@@ -161,9 +161,8 @@ bool unload(void)
     //Check if the hash table is free
     if (table[N - 1] == NULL)
     {
-        printf("haoooooooooo\n");
         return true;
     }
-printf("nai\n");
+    
     return false;
 }
