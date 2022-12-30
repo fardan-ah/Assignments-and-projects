@@ -17,7 +17,7 @@ typedef struct node
 node;
 
 //Number of words
-long
+int no_of_words = 0;
 
 // TODO: Choose number of buckets in hash table
 const unsigned int N = 15625;
@@ -113,8 +113,7 @@ bool load(const char *dictionary)
 // Returns number of words in dictionary if loaded, else 0 if not yet loaded
 unsigned int size(void)
 {
-    int word = 0;
-    word++;
+   no_of_words++;
    return 0;
 }
 
