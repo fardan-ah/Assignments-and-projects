@@ -88,7 +88,7 @@ bool load(const char *dictionary)
     }
 
     //Read strings from file one at a time
-    char *read_d = NULL;
+    char read_d[LENGTH  + 1];
     unsigned int tmp = 0;
     no_of_words = 0;
 
@@ -163,6 +163,6 @@ bool unload(void)
     {
         return true;
     }
-    
+
     return false;
 }
