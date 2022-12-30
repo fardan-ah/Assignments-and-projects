@@ -127,6 +127,7 @@ bool load(const char *dictionary)
     }
 
     unload();
+    fclose(f);
     return true;
 }
 
