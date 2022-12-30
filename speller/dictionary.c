@@ -113,15 +113,15 @@ bool load(const char *dictionary)
         tmp += hash(n->word);
 
         //Insert node into hash table at that location
-        if (table[tmp] != NULL)
+        if (table[tmp] == NULL)
         {
-            n->next = table[tmp];
             table[tmp] = n;
         }
 
         else
         {
-          table[tmp] = n;
+            n->next = table[tmp];
+            table[tmp] = n;
         }
 
     }
