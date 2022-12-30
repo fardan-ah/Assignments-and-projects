@@ -79,6 +79,7 @@ bool load(const char *dictionary)
 
     while (fscanf(f, "%s", read_d) != EOF)
     {
+        size();
         //Create a new node for each word
         node *n = malloc(sizeof(node));
 
