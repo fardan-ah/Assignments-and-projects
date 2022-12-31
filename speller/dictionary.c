@@ -154,8 +154,6 @@ bool load(const char *dictionary)
         tmp = 0;
 
     }
-
-    unload();
     fclose(f);
     return true;
 }
