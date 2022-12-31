@@ -135,10 +135,10 @@ bool load(const char *dictionary)
         n->next = NULL;
 
         //hash word to obtain a hash value
-        tmp += hash(n->word);
+        
 
         //Insert node into hash table at that location
-        if (table[tmp] == NULL)
+        if (table[hash(n->word)] == NULL)
         {
             table[tmp] = n;
         }
