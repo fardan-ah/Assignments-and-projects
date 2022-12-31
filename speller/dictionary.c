@@ -76,7 +76,7 @@ unsigned int hash(const char *word)
        //when the second letter is not an 'a' There is a need of adding 25
         else if ((word[1] != 97))
         {
-            index += (toupper(word[1]) - 'A' + 25) + (toupper(word[2]) - 'A');
+            index += ((toupper(word[1]) - 'A') * 25) + (toupper(word[2]) - 'A');
         }
     }
 
@@ -86,13 +86,13 @@ unsigned int hash(const char *word)
         //when the second letter is 'a' There is a no need of adding 25
         if (word[1] == 97)
         {
-            index += (toupper(word[0]) - 'A' + 625) + (toupper(word[2]) - 'A');
+            index += ((toupper(word[0]) - 'A') * 625) + (toupper(word[2]) - 'A');
         }
 
         //when the second letter is not an 'a' There is a need of adding 25
         else
         {
-            index += (toupper(word[0]) - 'A' + 625) + (toupper(word[1]) - 'A' + 25) + (toupper(word[2]) - 'A');
+            index += ((toupper(word[0]) - 'A') * 625) + ((toupper(word[1]) - 'A') * 25) + (toupper(word[2]) - 'A');
         }
     }
     return index;
