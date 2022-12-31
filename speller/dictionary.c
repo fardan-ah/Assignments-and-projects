@@ -194,7 +194,7 @@ bool unload(void)
 
     }
 
-    if (freee == N)
+    if ((freee + 1) != N)
     {
         return true;
     }
