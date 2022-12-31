@@ -68,7 +68,11 @@ unsigned int hash(const char *word)
             index += (toupper(word[0]) - 'A');
         }
 
+        //when the second letter is 'a' There is no need of adding 25
         else if(word[1] == 97)
+        {
+            
+        }
     }
 
     //when the first letter is 'a' and second is also an 'a'
