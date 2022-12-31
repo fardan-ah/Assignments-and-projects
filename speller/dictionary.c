@@ -60,7 +60,7 @@ unsigned int hash(const char *word)
 
     // TODO: Improve this hash function
     //when the first letter is 'a' There is no need of adding 625
-    if ((word[0] == 97))
+    if ((word[0] == 97) || (word[0] == 65))
     {
         if ((isspace(word[1]) == 0))
         {
