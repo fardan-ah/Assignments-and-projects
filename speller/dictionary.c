@@ -199,5 +199,7 @@ bool unload(void)
         free = 0;
         return true;
     }
+
+    free = 0;
     return false;
 }
