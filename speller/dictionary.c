@@ -63,10 +63,12 @@ unsigned int hash(const char *word)
     //when the first letter is 'a' There is no need of adding 625
     if ((word[0] == 97))
     {
-        if(isspace(word[1]) != 0)
+        if ((isspace(word[1]) == 0))
         {
-            index += (toupper(word[1]) - 'A' + 25) + toupper(word[2]) - 'A';
+            index += (toupper(word[0]) - 'A');
         }
+
+        else if(word[1] == 97)
     }
 
     //when the first letter is 'a' and second is also an 'a'
@@ -76,10 +78,7 @@ unsigned int hash(const char *word)
     }
 
     //when the first letter is 'a' and second is not 'a' but a space
-    else if ((word[0] == 97) && (word[1] != 97)  && (isspace(word[1]) == 0))
-    {
-        index += (toupper(word[0]) - 'A');
-    }
+
 
     //when the first three letters are not a
     else if ((word[0] != 97) && (word[1] != 97) && (word[2] != 97))
