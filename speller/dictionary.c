@@ -169,6 +169,8 @@ unsigned int size(void)
 bool unload(void)
 {
     // TODO
+    int freee = 0;
+
     //Iterate over each the linked lists
     for (int i = 0; i < N; i++)
     {
@@ -181,12 +183,18 @@ bool unload(void)
             cursor = cursor->next;
             free(tmp);
             tmp = tmp->next;
+
+        }
+
+        //Check if the hash table is free
+        if (table[i] == NULL)
+        {
+            freee++;
         }
 
     }
 
-    //Check if the hash table is free
-    if (table[N - 1] == NULL)
+    if (freee == N)
     {
         return true;
     }
