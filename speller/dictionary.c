@@ -81,7 +81,7 @@ unsigned int hash(const char *word)
     }
 
     //when the first letter is not an 'a' There is a need of adding 625
-    else if ((word[0] != 97) || (word[0] != 65))
+    else if ((word[0] != 97) && (word[0] != 65))
     {
         //when the second letter is 'a' There is a no need of adding 25
         if (word[1] == 97)
