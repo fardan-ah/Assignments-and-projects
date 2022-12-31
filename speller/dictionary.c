@@ -41,6 +41,7 @@ bool check(const char *word)
     {
         if (strcasecmp(cursor->word, word) == 0)
         {
+            index = 0;
             return true;
         }
 
@@ -49,7 +50,8 @@ bool check(const char *word)
             cursor = cursor->next;
         }
     }
-
+    
+    index = 0;
     return false;
 }
 
