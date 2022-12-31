@@ -73,7 +73,7 @@ unsigned int hash(const char *word)
             index += (toupper(word[2]) - 'A');
         }
 
-        //when the all three letters are 'a'
+       //when the second letter is not an 'a' There is a need of adding 25
         else if ((word[1] != 97))
         {
             index += (toupper(word[1]) - 'A' + 25) + (toupper(word[2]) - 'A');
