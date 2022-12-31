@@ -112,11 +112,12 @@ bool load(const char *dictionary)
 
     //Read strings from file one at a time
     char read_d[LENGTH  + 1];
-    unsigned int tmp = 0;
     no_of_words = 0;
 
     while (fscanf(f, "%s", read_d) != EOF)
     {
+        unsigned int tmp = 0;
+
         //Count no of words with each iteration
         no_of_words++;
 
