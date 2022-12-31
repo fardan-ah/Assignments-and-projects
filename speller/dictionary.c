@@ -50,7 +50,7 @@ bool check(const char *word)
             cursor = cursor->next;
         }
     }
-    
+
     index = 0;
     return false;
 }
