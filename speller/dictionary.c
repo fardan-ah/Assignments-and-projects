@@ -171,7 +171,7 @@ bool unload(void)
     // TODO
 
     //Iterate over each the linked lists
-    for (int i = 0; i < N; i++)
+    for (int i = 0; i <= N; i++)
     {
         //Point tmp and cursor to the first node of hash table
         node *cursor = table[i];
