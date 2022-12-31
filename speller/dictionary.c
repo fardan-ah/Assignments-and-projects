@@ -68,7 +68,7 @@ unsigned int hash(const char *word)
     //when the first letter is 'a' and second is also an 'a'
     else if ((word[0] == 97) && (word[1] == 97))
     {
-        index += toupper(word[3]) - 'A';
+        index += toupper(word[0]) - 'A';
     }
 
     //when the first three letters are not a
