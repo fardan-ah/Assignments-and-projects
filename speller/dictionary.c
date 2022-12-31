@@ -196,8 +196,8 @@ bool unload(void)
 
     if ((freee + 1) == N)
     {
+        free = 0;
         return true;
     }
-
     return false;
 }
