@@ -37,7 +37,7 @@ bool check(const char *word)
     node *cursor = table[index];
 
     //traverse linked list ,looking for the word (strcasecmp)
-    while(cursor != NULL)
+    while (cursor != NULL)
     {
         if (strcasecmp(cursor->word, word) == 0)
         {
@@ -70,12 +70,12 @@ unsigned int hash(const char *word)
         }
 
         //when the second letter is 'a' There is no need of adding 25
-        else if(word[1] == 97)
+        else if (word[1] == 97)
         {
             index += (toupper(word[2]) - 'A');
         }
 
-       //when the second letter is not an 'a' There is a need of adding 25
+        //when the second letter is not an 'a' There is a need of adding 25
         else if ((word[1] != 97))
         {
             index += ((toupper(word[1]) - 'A') * 25) + (toupper(word[2]) - 'A');
@@ -162,7 +162,7 @@ bool load(const char *dictionary)
 unsigned int size(void)
 {
 
-   return no_of_words;
+    return no_of_words;
 }
 
 // Unloads dictionary from memory, returning true if successful, else false
