@@ -181,7 +181,7 @@ bool unload(void)
         {
             cursor = cursor->next;
             free(tmp);
-            tmp = cursor->next;
+            tmp = tmp->next;
 
         }
 
