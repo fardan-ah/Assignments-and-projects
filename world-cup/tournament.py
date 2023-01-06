@@ -17,7 +17,8 @@ def main():
     teams = []
     # TODO: Read teams into memory from file
     f = open(sys.argv[1])
-    int (csv.DictReader(f))
+    x = int(csv.DictReader(f))
+    teams.append(x)
 
 
     counts = {}
