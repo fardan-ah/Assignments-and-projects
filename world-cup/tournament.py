@@ -18,8 +18,7 @@ def main():
     # TODO: Read teams into memory from file
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
-
-    for i in range(16):
+        for team in reader:
         reader["rating"] = int(reader["rating"])
         teams.append(reader)
 
