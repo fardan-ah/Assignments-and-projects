@@ -20,6 +20,7 @@ def main():
         reader = csv.DictReader(file)
 
     for i in range(16):
+        int (reader[i].rating)
         teams.append(reader)
 
 
