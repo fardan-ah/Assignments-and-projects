@@ -19,8 +19,8 @@ def main():
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
         for team in reader:
-        team["rating"] = int(team["rating"])
-        teams.append(team)
+            team["rating"] = int(team["rating"])
+            teams.append(team)
 
 
     counts = {}
