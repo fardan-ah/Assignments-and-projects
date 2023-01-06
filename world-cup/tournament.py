@@ -28,6 +28,7 @@ def main():
     # TODO: Simulate N tournaments and keep track of win counts
     for i in range(N):
         team_name = simulate_tournament(teams)
+        x += 1
         count
 
     # Print each team's chances of winning, according to simulation
