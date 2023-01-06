@@ -20,12 +20,13 @@ def main():
         reader = csv.DictReader(file)
 
     for i in range(16):
-        reader[i].rating = int(reader[i].rating)
+        reader[i]["rating"] = int(reader[i]["rating"])
         teams.append(reader[i])
 
 
     counts = {}
     # TODO: Simulate N tournaments and keep track of win counts
+    simulate_tournament(teams)
 
     # Print each team's chances of winning, according to simulation
     for team in sorted(counts, key=lambda team: counts[team], reverse=True):
