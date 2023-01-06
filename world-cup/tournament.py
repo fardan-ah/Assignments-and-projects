@@ -28,12 +28,9 @@ def main():
     for i in range(N):
         team_name = simulate_tournament(teams)
         if team_name in counts:
-            x += 1
-            counts[team_name] = x
+            counts[team_name] += 1
         else:
-            x = 0
-            x += 1
-            counts[team_name] = x
+            counts[team_name] = 1
 
     # Print each team's chances of winning, according to simulation
     for team in sorted(counts, key=lambda team: counts[team], reverse=True):
