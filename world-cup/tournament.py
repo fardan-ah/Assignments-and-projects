@@ -20,8 +20,8 @@ def main():
         reader = csv.DictReader(file)
 
     for i in range(16):
-        reader[i]["rating"] = int(reader[i]["rating"])
-        teams.append(reader[i])
+        reader["rating"] = int(reader["rating"])
+        teams.append(reader)
 
 
     counts = {}
