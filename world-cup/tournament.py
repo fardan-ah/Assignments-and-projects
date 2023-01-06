@@ -65,13 +65,11 @@ def simulate_round(teams):
 def simulate_tournament(teams):
     """Simulate a tournament. Return name of winning team."""
     # TODO
-    tmp = simulate_round(teams)
+    while teams > 1:
+        teams = simulate_round(teams)
 
-    for i in range(256):
-        if len(tmp) != 1:
-            simulate_round(teams)
-        else:
-            return tmp
+    return teams[0]["team"]
+
 
 
 if __name__ == "__main__":
