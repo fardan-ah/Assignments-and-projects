@@ -22,7 +22,6 @@ def main():
             team["rating"] = int(team["rating"])
             teams.append(team)
 
-
     counts = {}
     # TODO: Simulate N tournaments and keep track of win counts
     for i in range(N):
@@ -66,7 +65,6 @@ def simulate_tournament(teams):
         teams = simulate_round(teams)
 
     return teams[0]["team"]
-
 
 
 if __name__ == "__main__":
