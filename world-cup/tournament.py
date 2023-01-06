@@ -19,7 +19,7 @@ def main():
     with open(sys.argv[1]) as file:
         reader = csv.DictReader(file)
 
-    for i = 16
+    for i in range(16):
         teams.append(reader)
 
 
