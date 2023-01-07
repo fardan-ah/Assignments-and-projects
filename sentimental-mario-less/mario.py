@@ -4,10 +4,11 @@ from cs50 import get_int
 def main():
     number = get_height()
     for i in range(number - 1):
-        for j in range(number - 1):
-        for k in range(number - i):
-
-        print("#", end="")
+        for j in range(number - i):
+            print(" ", end="")
+        for k in range(i):
+            print("#", end="")
+        print("")
 
 
 def get_height():
