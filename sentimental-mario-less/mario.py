@@ -15,9 +15,7 @@ def main():
 def get_height():
     while True:
         height = get_int("Enter the height of pyramid: ")
-        if height <= 8:
-            return height
-        elif height >= 1:
+        if height in range(8):
             return height
 
 main()
