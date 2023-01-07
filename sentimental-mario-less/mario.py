@@ -3,7 +3,9 @@ from cs50 import get_int
 
 def main():
     number = get_height()
+
     for i in range(number):
+        i += 1
         for j in range(number - i):
             print(" ", end="")
         for k in range(i + 1):
