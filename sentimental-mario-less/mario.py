@@ -16,5 +16,7 @@ def get_height():
         height = get_int("Enter the height of pyramid: ")
         if height <= 8:
             return height
+        elif height >= 1:
+            return height
 
 main()
