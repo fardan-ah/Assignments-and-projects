@@ -1,6 +1,7 @@
 # TODO
 from cs50 import get_int
 
+
 def main():
     number = get_height()
 
@@ -10,6 +11,8 @@ def main():
         for k in range(i + 1):
             print("#", end="")
         print("")
+
+# Take height from the user 1 to 8 inculsive
 
 
 def get_height():
