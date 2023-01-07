@@ -1,14 +1,15 @@
 # TODO
 from cs50 import get_int
 
-number = get_int("Enter the height of pyramid: ")
-if number > 8:
-    while (number > 8):
-        number = get_int("Enter the height of pyramid: ")
+def main():
+    number = get_height()
+    for i in range(number - 1)
 
-for i in range(number - 1):
-    for j in range(number - i):
-        print(" ")
-    for k in range(j <= i):
-        print("#")
-    print("")
+
+def get_height():
+    while True:
+        height = get_int("Enter the height of pyramid: ")
+        if height <= 8:
+            return height
+
+main()
