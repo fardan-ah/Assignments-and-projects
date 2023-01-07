@@ -7,4 +7,4 @@ while (number > 8):
 for i in range(number - 1):
     j = 1
     for j in range(number - 1):
-        print("#")
+        print("")
