@@ -5,7 +5,7 @@ def main():
     number = get_height()
 
     for i in range(number - 1):
-        for j in range(number - i):
+        for j = 1 in range(number - i):
             print(" ", end="")
         for k in range(i + 1):
             print("#", end="")
