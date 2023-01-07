@@ -6,8 +6,9 @@ def main():
 
     for i in range(number):
         i += 1
-        for j in range(number - i):
+        for j in range(i <= number):
             print(" ", end="")
+        i -= 1
         for k in range(i + 1):
             print("#", end="")
         print("")
