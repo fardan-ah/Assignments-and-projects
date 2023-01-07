@@ -19,4 +19,4 @@ Prediction for 1000000 simulations was also incorrect as it kept kept france at 
 
 Suppose you're charged a fee for each second of compute time your program uses.
 After how many simulations would you call the predictions "good enough"?: TODO
-100000
+After about 10000 predictions
