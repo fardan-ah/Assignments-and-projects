@@ -8,6 +8,7 @@ if number > 8:
 
 for i in range(number - 1):
     for j in range(number - 1):
-        for k in range(number - k):
-            print(" ")
+        print(" ")
+    for k in range(number - k):
         print("#")
+    print("")
