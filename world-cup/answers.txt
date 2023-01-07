@@ -11,11 +11,11 @@ Questions:
 
 Which predictions, if any, proved incorrect as you increased the number of simulations?: TODO
 Prediction for 10 simulations was incorrect as it kept portugal first belgium last
-Prediction for 100 simulations was incorrect as it kept portugal first belgium last
-Prediction for 1000 simulations was incorrect as it kept portugal first belgium last
-Prediction for 10000 simulations was incorrect as it kept portugal first belgium last
-Prediction for 100000 simulations was incorrect as it kept portugal first belgium last
-Prediction for 1000000 simulations was incorrect as it kept portugal first belgium last
+Prediction for 100 simulations was incorrect as it kept france at 5% chance of winning
+Prediction for 1000 simulations was also incorrect as it kept kept france at 2.8% chance of winning and belgium of 20.7% of winning
+Prediction for 1000 simulations was also incorrect as it kept kept france at 3.3% chance of winning and belgium of 20.7% of winning
+Prediction for 1000 simulations was also incorrect as it kept kept france at 3.4% chance of winning and belgium of 21.1% of winning
+Prediction for 1000 simulations was also incorrect as it kept kept france at 3.4% chance of winning and belgium of 21.1% of winning
 
 Suppose you're charged a fee for each second of compute time your program uses.
 After how many simulations would you call the predictions "good enough"?: TODO
