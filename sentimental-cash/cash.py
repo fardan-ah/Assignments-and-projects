@@ -72,15 +72,19 @@ def cal_quarters(p):
 
 # dimes = 10 cents
 def cal_dimes(q):
-    dimes = 0
-    min = 10, max = 19
-    for i in range(q):
-        if q >= min:
-            if q <= max:
-                dimes+=1
-                return dimes
-            else:
-
+    dimes=10, min = 11, max = 19
+    if q >= 10:
+        if q <= max:
+            return 1
+    else:
+        for i in range(q-3):
+            if q >= dimes*2:
+                if q <= dimes + max:
+                    i-=3
+                    return i
+                else:
+                    dimes+=10
+         return 0
 
 
 # nickels = 5 cents
@@ -89,3 +93,6 @@ def cal_nickels(r):
 
 # pennies = 1 cents
 def cal_pennies(s):
+
+
+main()
