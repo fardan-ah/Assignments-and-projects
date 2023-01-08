@@ -42,7 +42,9 @@ def cal_quarters(p):
             return 1
         else:
             for i in range(p):
-                if 
+                if p >= q:
+                    if p <= max:
+                        return i += 1
 
     # If the change (in dollars) is Less than 0.25
     else:
