@@ -23,8 +23,11 @@ def main():
     pennies = cal_pennies(change)
     change = change - pennies * 1
 
+    #Add the coins
+    coins = quarter + dimes + nickels + pennies
+
     # Print the amount of change
-    print(f"{change}")
+    print(f"{coins}")
 
 
 
