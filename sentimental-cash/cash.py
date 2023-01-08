@@ -41,13 +41,23 @@ def cal_quarters(p):
     for i in range(p):
         if p >= min_one:
             if p <= max_one:
-                return i+=1
+                i+=1
+                return i
         elif p >= min_two:
             if p <= max_two:
-                return i+=1
+                i+=2
+                return i
         elif p >= min_three:
             if p <= max_three:
-                return i+=1
+                i+=3
+                return i
+        else:
+            min_one+=1
+            max_one+=1
+            min_two+=1
+            max_two+=1
+            min_three+=1
+            max_three+=1
 
 # dimes = 10 cents
 def cal_dimes(q):
