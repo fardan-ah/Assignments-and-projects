@@ -8,7 +8,7 @@ def main():
 
 
     quarter = cal_quarters(change)
-    change = int(change) - quarter * 25
+    change = int(change*100) - quarter * 25
 
     # Calculate the no. of dimes
 
