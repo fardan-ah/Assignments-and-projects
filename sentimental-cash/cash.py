@@ -44,6 +44,9 @@ def cal_quarters(p):
             if p <= max_one:
                 quarters+=1
                 return quarters
+            else:
+                min = min + 0.25
+                max = max + 
         if p >= min_two:
             if p <= max_two:
                 quarters+=2
