@@ -61,6 +61,7 @@ def cal_quarters(p):
                 max = max + 0.25
         else:
             quarters+=4
+    return 0
 
 # dimes = 10 cents
 def cal_dimes(q):
