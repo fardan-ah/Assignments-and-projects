@@ -34,6 +34,7 @@ def get_change():
 
 # quraters = 25 cents
 def cal_quarters(p):
+    quarters = 0
     min_one = 0.25, max_one = 0.49
     min_two = 0.50, max_two = 0.74
     min_three = 0.75, max_three = 1.00
@@ -52,6 +53,7 @@ def cal_quarters(p):
                 i+=3
                 return i
         else:
+            quarters += 4
             min_one+=1
             max_one+=1
             min_two+=1
