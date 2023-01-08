@@ -42,16 +42,16 @@ def cal_quarters(p):
     for i in range(p):
         if p >= min_one:
             if p <= max_one:
-                i+=1
-                return i
+                quarter+=1
+                return quarter
         elif p >= min_two:
             if p <= max_two:
-                i+=2
-                return i
+                quarter+=2
+                return quarter
         elif p >= min_three:
             if p <= max_three:
-                i+=3
-                return i
+                quarter+=3
+                return quarter
         else:
             quarters += 4
             min_one+=1
