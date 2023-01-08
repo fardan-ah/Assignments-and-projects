@@ -5,10 +5,13 @@ def main():
     change = get_change()
 
     # Calculate the no. of quarters
+
+
     quarter = cal_quarters(change)
     change = change - quarter * 25
 
     # Calculate the no. of dimes
+    
     dimes = cal_dimes(change)
     change = change - dimes * 10
 
@@ -36,6 +39,7 @@ def get_change():
 def cal_quarters(p):
     quarters = 0
     min = 0.25, max = 0.49
+
     # Iterate quarter with 4 for each dollar
     for i in range(p):
         if p >= min:
@@ -68,7 +72,7 @@ def cal_dimes(q):
     dimes = 0
     min = 0.10, max = 0.19
     for i in range(q):
-        
+
 
 
 # nickels = 5 cents
