@@ -51,17 +51,17 @@ int calculate_quarters(int cents)
 {
     int q=25, a=26, b=49;
 
-    if(cents==25 || (cents>=a && cents<=b))
+    if(cents== 25 || (cents>=a && cents<=b))
     {
         return 1;
     }
-    for(int i=2;i<=cents;i++)
+    for(int i = 2;i <= cents; i++)
     {
-        if(cents>=a-1+q && cents<=b+q)
+        if(cents >= a- 1+ q && cents <= b+ q)
         {
             return i++;
         }
-        q=25+q;
+        q= 25 + q;
     }
     return 0;
 }
