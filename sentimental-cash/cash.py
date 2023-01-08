@@ -35,34 +35,32 @@ def get_change():
 # quraters = 25 cents
 def cal_quarters(p):
     quarters = 0
-    min_one = 0.25, max_one = 0.49
-    min_two = 0.50, max_two = 0.74
-    min_three = 0.75, max_three = 1.00
+    min = 0.25, max = 0.49
     # Check if the change (in dollars) is greater than 0.25
     for i in range(p):
-        if p >= min_one:
-            if p <= max_one:
+        if p >= min:
+            if p <= max:
                 quarters+=1
                 return quarters
             else:
                 min = min + 0.25
-                max = max + 
-        if p >= min_two:
-            if p <= max_two:
+                max = max + 0.25
+        if p >= min:
+            if p <= max:
                 quarters+=2
                 return quarters
-        if p >= min_three:
-            if p <= max_three:
+            else:
+            min = min + 0.25
+            max = max + 0.25
+        if p >= min:
+            if p <= max:
                 quarters+=3
                 return quarters
+            else:
+                min = min + 0.25
+                max = max + 0.25
         else:
             quarters+=4
-            min_one+=1
-            max_one+=1
-            min_two+=1
-            max_two+=1
-            min_three+=1
-            max_three+=1
 
 # dimes = 10 cents
 def cal_dimes(q):
