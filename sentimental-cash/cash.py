@@ -53,7 +53,7 @@ def cal_quarters(p):
                 quarters+=3
                 return quarters
         else:
-            quarters += 4
+            quarters+=4
             min_one+=1
             max_one+=1
             min_two+=1
