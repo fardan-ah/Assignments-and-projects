@@ -102,6 +102,7 @@ def cal_nickels(r):
 def cal_pennies(s):
     for i in range(s):
         if i == s:
+            i+=1
             return i
     return 0
 
