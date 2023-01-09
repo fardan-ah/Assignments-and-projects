@@ -100,10 +100,10 @@ def cal_nickels(r):
 
 # pennies = 1 cents
 def cal_pennies(s):
-    for i in range(s):
-        if i == s:
-            i+=1
-            return i
+    pennies = 1
+    for pennies in range(s):
+        if pennies == s:
+            return pennies
     return 0
 
 
