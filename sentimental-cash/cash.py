@@ -2,7 +2,7 @@
 from cs50 import get_float
 
 def main():
-    change = int(get_change()*100)
+    change = get_change()
 
     # Calculate the no. of quarters
 
@@ -34,7 +34,7 @@ def main():
 # Function to check if the user provides a non negative number
 def get_change():
     while True:
-        amount = get_float("Change owed: ")
+        amount = int(get_float("Change owed: "))
         if amount > -1:
             return amount
 
