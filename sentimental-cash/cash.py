@@ -34,7 +34,7 @@ def main():
 # Function to check if the user provides a non negative number
 def get_change():
     while True:
-        amount = get_float("Change owed: ", end="")
+        amount = get_float("Change owed: ")
         if amount > -1:
             return amount
 
