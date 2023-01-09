@@ -2,7 +2,7 @@
 from cs50 import get_float
 
 def main():
-    change = int(get_change())
+    change = int(get_change()*100)
 
     # Calculate the no. of quarters
 
