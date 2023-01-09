@@ -40,31 +40,17 @@ def get_change():
 
 # quraters = 25 cents
 def cal_quarters(p):
-    quarters = 0, min = 25, max = 49
+    min = 0, max = 24
 
     # Iterate quarter with 4 for each dollar
-    for quarters in range(p):
+    for i in range(p):
         if p >= min:
             if p <= max:
-                quarters+=1
-                return quarters
+                return i
             else:
                 min = min + 25
                 max = max + 25
-        if p >= min:
-            if p <= max:
-                quarters+=2
-                return quarters
-            else:
-            min = min + 0.25
-            max = max + 0.25
-        if p >= min:
-            if p <= max:
-                quarters+=3
-                return quarters
-            else:
-                min = min + 0.25
-                max = max + 0.25
+
     return 0
 
 # dimes = 10 cents
