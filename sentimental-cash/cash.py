@@ -2,7 +2,7 @@
 from cs50 import get_float
 
 def main():
-    change = get_change()
+    change = int(get_change())
 
     # Calculate the no. of quarters
 
@@ -40,8 +40,7 @@ def get_change():
 
 # quraters = 25 cents
 def cal_quarters(p):
-    quarters = 0
-    min = 0.25, max = 0.49
+    quarters = 0, min = 25, max = 49
 
     # Iterate quarter with 4 for each dollar
     for i in range(p):
@@ -50,8 +49,8 @@ def cal_quarters(p):
                 quarters+=1
                 return quarters
             else:
-                min = min + 0.25
-                max = max + 0.25
+                min = min + 25
+                max = max + 25
         if p >= min:
             if p <= max:
                 quarters+=2
@@ -66,8 +65,6 @@ def cal_quarters(p):
             else:
                 min = min + 0.25
                 max = max + 0.25
-        else:
-            quarters+=4
     return 0
 
 # dimes = 10 cents
