@@ -43,7 +43,7 @@ def cal_quarters(p):
     quarters = 0, min = 25, max = 49
 
     # Iterate quarter with 4 for each dollar
-    for i in range(p):
+    for quarters in range(p):
         if p >= min:
             if p <= max:
                 quarters+=1
