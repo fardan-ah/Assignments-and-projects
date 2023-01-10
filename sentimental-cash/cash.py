@@ -6,13 +6,10 @@ def main():
     change = get_change()
 
     # Calculate the no. of quarters
-
-
     quarter = cal_quarters(change)
     change = change - quarter * 25
 
     # Calculate the no. of dimes
-
     dimes = cal_dimes(change)
     change = change - dimes * 10
 
@@ -81,6 +78,8 @@ def cal_dimes(q):
 
 
 # Calculate no. of nickels
+
+
 def cal_nickels(r):
     nickels = 5
     min = 5
@@ -103,6 +102,8 @@ def cal_nickels(r):
 
 
 # Calculate no. of pennies
+
+
 def cal_pennies(s):
     for pennies in range(s):
         if pennies + 1 == s:
