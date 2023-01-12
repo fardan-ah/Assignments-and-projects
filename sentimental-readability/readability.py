@@ -32,20 +32,28 @@ def main():
 
 def count_letters(rtext):
     letter = 0
-    length = len(text)
+    length = len(rtext)
     for i in range(length):
         if (text[i].isalpha()):
             letter += 1
     return letter
 
 
-
 def count_sentences(stext):
+    sentences = 0
+    length = len(stext)
+    for i in range(length):
+        if text[i] == '.' or text[i] == '!' or text[i] == '?':
+            sentences += 1
+    return sentences
 
 
 def count_words(wtext):
-    words = 0
-    length = len()
+    words = 1
+    length = len(wtext)
+    for i in range(length):
+        if (text[i].isspace()):
+            words += 1
     return words
 
 
