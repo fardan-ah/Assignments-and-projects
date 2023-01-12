@@ -1,9 +1,9 @@
 def main():
     text = input("Text: ")
-    length = len(text)
+    lengt = len(text)
     count = 0
-    for i in range(lenght):
+    for i in range(lengt):
         if (text[i].isalpha()):
             count+=1
-    print("Letter: "+ count)
+    print(f"Letter: {count}")
 main()
