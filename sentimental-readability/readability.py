@@ -22,7 +22,7 @@ def main():
         max = 2.49
         for i in range(16):
             tmp = 1.0
-            if CLI >= a and CLI <= b:
+            if CLI >= min and CLI <= max:
                 i += 2
                 print(f"Grade {i}")
             else:
