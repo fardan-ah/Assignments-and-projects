@@ -10,8 +10,8 @@ def main():
     sentences = count_sentences(text) / (words * 100)
 
     # Coleman-Liau index
-    CLI = 0.0588 * letter - 0.296 * sentences - 15.8
-    if (CLI < 1.0):
+    CLI = (0.0588 * letter) - (0.296 * sentences) - 15.8
+    if CLI < 1.0:
         print("Before Grade 1")
     elif CLI > 1.0 and CLI < 1.4:
         print("Grade 1")
