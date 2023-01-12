@@ -15,7 +15,7 @@ def main():
         print("Before Grade 1")
     elif CLI > 1.0 and CLI < 1.4:
         print("Grade 1")
-    elif (CLI >= 16.0):
+    elif CLI >= 16.0:
         print("Grade 16+")
     else:
         min = 1.50
