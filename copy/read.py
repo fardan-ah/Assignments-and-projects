@@ -1,12 +1,9 @@
-lengt = len(text)
 def main():
     text = input("Text: ")
-    word = 1
+    lengt = len(text)
+    letters = 0
     for i in range(lengt):
-        if (text[i].isspace()):
-            word += 1
-
-    print(f"Words: {word}")
-    return word
-
+        if text[i].isalpha():
+            letters += 1
+    print(f"Letter: {letters}")
 main()
