@@ -1,5 +1,5 @@
 def main():
     text = input("Text: ")
-    lengt = text.count(text, 0, 5)
+    lengt = text.count(text)
     print(f"Letter: {lengt}")
 main()
