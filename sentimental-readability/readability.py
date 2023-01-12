@@ -24,16 +24,15 @@ def main():
             if CLI >= min and CLI <= max:
                 i += 2
                 print(f"Grade {i}")
-                
-            else:
-                min += tmp
-                max += tmp
+            min += tmp
+            max += tmp
 
 
 def count_letters(rtext):
     letter = 0
     length = len(rtext)
     for i in range(length):
+        # isalpha will check for the letters
         if (rtext[i].isalpha()):
             letter += 1
     return letter
@@ -43,6 +42,7 @@ def count_sentences(stext):
     sentences = 0
     length = len(stext)
     for i in range(length):
+        # '.' , '!', '?' separates each sentence
         if stext[i] == '.' or stext[i] == '!' or stext[i] == '?':
             sentences += 1
     return sentences
@@ -52,6 +52,7 @@ def count_words(wtext):
     words = 1
     length = len(wtext)
     for i in range(length):
+        # isspace will give the no. of words
         if (wtext[i].isspace()):
             words += 1
     return words
