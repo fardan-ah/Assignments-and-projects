@@ -45,7 +45,8 @@ def count_sentences(stext):
 
 
 def count_words(wtext):
-    words = wtext.count()
+    words = 0
+    length = len()
     return words
 
 
