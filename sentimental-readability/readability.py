@@ -1,5 +1,4 @@
 # TODO
-import string
 
 def main():
     text = input("Text: ")
@@ -20,11 +19,12 @@ def main():
     else:
         min = 1.50
         max = 2.49
-        for i in range(16):
+        for i in range(15):
             tmp = 1.0
             if CLI >= min and CLI <= max:
                 i += 2
                 print(f"Grade {i}")
+                
             else:
                 min += tmp
                 max += tmp
