@@ -1,6 +1,6 @@
 # TODO
 import string
-
+# Global length of  the string
 
 def main():
     text = input("Text: ")
