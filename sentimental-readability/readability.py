@@ -41,11 +41,12 @@ def count_letters(rtext):
 
 
 
-def count_sentences():
+def count_sentences(stext):
 
 
-def count_words():
-    words = 0
+def count_words(wtext):
+    words = wtext.count()
+    return words
 
 
 main()
