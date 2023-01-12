@@ -32,7 +32,11 @@ def main():
 
 
 def count_letters(rtext):
-    letter = rtext.count(isalpha())
+    letter = 0
+    length = len(text)
+    for i in range(length):
+        if (text[i].isalpha()):
+            letter += 1
     return letter
 
 
@@ -41,6 +45,7 @@ def count_sentences():
 
 
 def count_words():
+    words = 0
 
 
 main()
