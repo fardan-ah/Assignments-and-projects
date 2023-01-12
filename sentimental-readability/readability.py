@@ -6,8 +6,8 @@ def main():
 
     # Letter per 100 words and sentences per 100 words
     words = count_words(text)
-    letter = count_letters(text) / (words * 100)
-    sentences = count_sentences(text) / (words * 100)
+    letter = count_letters(text) / words * 100
+    sentences = count_sentences(text) / words * 100
 
     # Coleman-Liau index
     CLI = (0.0588 * letter) - (0.296 * sentences) - 15.8

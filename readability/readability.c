@@ -12,8 +12,8 @@ int main(void)
     string text = get_string("Text: ");
     float word = count_words(text);
 
-    float letter = count_letter(text) / (word * 100);
-    float sentence = (count_sentences(text) / (word * 100));
+    float letter = count_letter(text) / word * 100;
+    float sentence = (count_sentences(text) / word * 100);
     float CLI = 0.0588* letter - 0.296 * sentence - 15.8;
 
     if (CLI < 1.0)
