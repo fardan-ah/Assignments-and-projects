@@ -5,8 +5,8 @@ import sys
 def main():
 
     # TODO: Check for command-line usage
-    if sys.argv[4] is not /0:
-        print("Usage: python key ")
+    if sys.argv[4] is not '/0':
+        print("Usage: python key .csv .txt")
 
     # TODO: Read database file into a variable
 

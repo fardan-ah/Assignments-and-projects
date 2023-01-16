@@ -1,15 +1,6 @@
-# Online Python compiler (interpreter) to run Python online.
-# Write Python 3 code in this online editor and run it.
+import sys
 
-print("             ███████ ")
-print("──────────███       ███")
-print("─────────█║║║║║║║║║║║║║█")
-print("────────█║║║║███████║║║║█")
-print("───────█║║║║██─────██║║║║█")
-print("──────█║║║║██───────██║║║║█")
-print("─────█║║║║██─────────██║║║║█")
-print("─────█║║║██───────────██║║║█")
-print("─────█║║║█─────────────█║║║█")
-print("─────█║║║█─────────────█║║║█")
-print("─────█║║║█─────────────█║║║█")
-print("─────█║║║█─────────────█║║║█")
+def main():
+    if sys.argv[4] is not '/0':
+            print("Usage: python key .csv .txt")
+main()
