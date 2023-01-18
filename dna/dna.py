@@ -9,8 +9,7 @@ def main():
         sys.exit("Usage: python dna.py FILENAME TEXTFILE")
 
     # TODO: Read database file into a variable
-    f_data = open(argv{2})
-    f_data.read()
+    with
 
 
     # TODO: Read DNA sequence file into a variable
