@@ -5,8 +5,8 @@ import sys
 def main():
 
     # TODO: Check for command-line usage
-    if len(sys.argv) is '/0':
-        print("Usage: python key .csv .txt")
+    if len(sys.argv) is not 3:
+        sys.exit("Usage: python dna.py FILENAME TEXTFILE")
 
     # TODO: Read database file into a variable
 
