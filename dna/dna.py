@@ -9,12 +9,13 @@ def main():
         sys.exit("Usage: python dna.py FILENAME TEXTFILE")
 
     # TODO: Read database file into a variable
-    with open(argv[2], newline = ' ') as f:
+    with open(argv[2], newline = '') as f:
         file_data = csv.reader(f)
 
 
     # TODO: Read DNA sequence file into a variable
-    
+    with open(argv[3], ) as ff:
+        file_text = ff.read()
 
     # TODO: Find longest match of each STR in DNA sequence
 
