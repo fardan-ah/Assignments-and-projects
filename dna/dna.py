@@ -14,7 +14,7 @@ def main():
 
 
     # TODO: Read DNA sequence file into a variable
-    with open(argv[3], ) as ff:
+    with open(argv[3], encoding = "utf-8") as ff:
         file_text = ff.read()
 
     # TODO: Find longest match of each STR in DNA sequence
