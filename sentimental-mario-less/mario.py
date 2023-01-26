@@ -13,8 +13,6 @@ def main():
         print("")
 
 # Take height from the user 1 to 8 inculsive
-
-
 def get_height():
     while True:
         height = get_int("Enter the height of pyramid: ")
