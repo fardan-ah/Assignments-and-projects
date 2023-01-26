@@ -9,8 +9,10 @@ def main():
         sys.exit("Usage: python dna.py FILENAME TEXTFILE")
 
     # TODO: Read database file into a variable
+    databases = []
     with open(sys.argv[1]) as f:
-        file_data = csv.reader(f)
+        reader = csv.DictReader(f)
+
 
     # TODO: Read DNA sequence file into a variable
     with open(sys.argv[2]) as ff:
