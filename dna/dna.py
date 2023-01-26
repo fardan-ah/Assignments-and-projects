@@ -29,7 +29,7 @@ def main():
     num_TATC = longest_match(sys.argv[2], "TATC")
 
     # TODO: Check database for matching profiles
-    
+    for name in 
 
     return
 
