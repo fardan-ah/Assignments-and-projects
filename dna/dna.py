@@ -13,7 +13,9 @@ def main():
     with open(sys.argv[1]) as f:
         reader = csv.DictReader(f)
         for name in reader:
-            name[""]
+            name["AGATC"] = int(name["AGATC"])
+            name["AATG"] = int(name["AATG"])
+            name["TATC"] = int(name["TATC"])
 
 
     # TODO: Read DNA sequence file into a variable
