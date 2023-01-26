@@ -24,6 +24,7 @@ def main():
         file_text = ff.read()
 
     # TODO: Find longest match of each STR in DNA sequence
+    Sample = []
 
     # TODO: Check database for matching profiles
 
