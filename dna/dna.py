@@ -12,6 +12,8 @@ def main():
     databases = []
     with open(sys.argv[1]) as f:
         reader = csv.DictReader(f)
+        for name in reader:
+            name[""]
 
 
     # TODO: Read DNA sequence file into a variable
