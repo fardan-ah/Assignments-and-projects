@@ -5,16 +5,15 @@ import sys
 def main():
 
     # TODO: Check for command-line usage
-    if len(sys.argv) is not 3:
+    if len(sys.argv) != 3:
         sys.exit("Usage: python dna.py FILENAME TEXTFILE")
 
     # TODO: Read database file into a variable
-    with open(argv[2], newline = '') as f:
+    with open(sys.argv[1]) as f:
         file_data = csv.reader(f)
 
-
     # TODO: Read DNA sequence file into a variable
-    with open(argv[3], encoding = "utf-8") as ff:
+    with open(sys.argv[2]) as ff:
         file_text = ff.read()
 
     # TODO: Find longest match of each STR in DNA sequence

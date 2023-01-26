@@ -1,6 +1,6 @@
 import sys
 
 def main():
-    if sys.argv[4] is not {/0}:
+    if len(sys.argv) != 3:
             print("Usage: python key .csv .txt")
 main()
