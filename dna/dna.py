@@ -12,13 +12,12 @@ def main():
     databases = []
     with open(sys.argv[1]) as f:
         reader = csv.DictReader(f)
-        # Make the STRs into integer form
+        # Make STRs from string to integer form
         for name in reader:
             name["AGATC"] = int(name["AGATC"])
             name["AATG"] = int(name["AATG"])
             name["TATC"] = int(name["TATC"])
-        databases.append(name)
-
+            databases.append(name)
 
     # TODO: Read DNA sequence file into a variable
     with open(sys.argv[2]) as ff:
