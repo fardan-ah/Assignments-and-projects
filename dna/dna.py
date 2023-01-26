@@ -24,12 +24,12 @@ def main():
         file_text = ff.read()
 
     # TODO: Find longest match of each STR in DNA sequence
-    Sample = []
     num_AGATC = longest_match(sys.argv[2], "AGATC")
     num_AATG = longest_match(sys.argv[2], "AATG")
     num_TATC = longest_match(sys.argv[2], "TATC")
 
     # TODO: Check database for matching profiles
+    
 
     return
 
