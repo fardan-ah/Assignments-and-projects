@@ -24,9 +24,11 @@ def main():
         file_text = ff.read()
 
     # TODO: Find longest match of each STR in DNA sequence
-    data_1 = longest_match(sys.argv[2], "AGATC")
-    data_2 = longest_match(sys.argv[2], "AATG")
-    data_3 = longest_match(sys.argv[2], "TATC")
+    data_bases = {}
+        data_bases[]
+        data_1 = longest_match(sys.argv[2], "AGATC")
+        data_2 = longest_match(sys.argv[2], "AATG")
+        data_3 = longest_match(sys.argv[2], "TATC")
 
     # TODO: Check database for matching profiles
     for name in reader:
