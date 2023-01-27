@@ -31,7 +31,7 @@ def main():
 
     # TODO: Check database for matching profiles
     if data_bases["AGATC"] == databases["AGATC"]:
-        print(f"{databases["name"]}")
+        print(f"{databases[name]}")
 
     return
 
