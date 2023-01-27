@@ -26,12 +26,16 @@ def main():
     # TODO: Find longest match of each STR in DNA sequence
     data_bases = {}
     name = 0
-    data_bases[AGATC] = longest_match(sys.argv[2], "AGATC")
-    data_bases[AATG] = longest_match(sys.argv[2], "AATG")
-    data_bases[TATC] = longest_match(sys.argv[2], "TATC")
+    data_bases["AGATC"] = longest_match(sys.argv[2], "AGATC")
+    data_bases["AATG"] = longest_match(sys.argv[2], "AATG")
+    data_bases["TATC"] = longest_match(sys.argv[2], "TATC")
 
     # TODO: Check database for matching profiles
-    if data_bases[AGATC] == databases[name]:
+    if data_bases[0] == databases[name]:
+        print(f"{databases[name]}")
+    elif data_bases[1] == databases[name]:
+        print(f"{databases[name]}")
+    elif data_bases[2] == databases[name]:
         print(f"{databases[name]}")
 
     return
