@@ -31,11 +31,11 @@ def main():
     data_bases["TATC"] = longest_match(sys.argv[2], "TATC")
 
     # TODO: Check database for matching profiles
-    if data_bases[0] == databases[name]:
+    if data_bases[name] == databases[name]:
         print(f"{databases[name]}")
-    elif data_bases[1] == databases[name]:
+    elif data_bases[name] == databases[name]:
         print(f"{databases[name]}")
-    elif data_bases[2] == databases[name]:
+    elif data_bases[name] == databases[name]:
         print(f"{databases[name]}")
 
     return
