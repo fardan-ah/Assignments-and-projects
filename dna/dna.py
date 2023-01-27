@@ -30,7 +30,7 @@ def main():
     data_bases["TATC"] = longest_match(sys.argv[2], "TATC")
 
     # TODO: Check database for matching profiles
-    if data_bases["AGATC"] == databases["AGATC"]:
+    if data_bases[AGATC] == databases[AGATC]:
         print(f"{databases[name]}")
 
     return
