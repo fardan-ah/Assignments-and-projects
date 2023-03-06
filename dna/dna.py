@@ -24,18 +24,20 @@ def main():
         file_text = ff.read()
 
     # TODO: Find longest match of each STR in DNA sequence
-    data_bases = {}
-    data_bases["AGATC"] = longest_match(sys.argv[2], "AGATC")
-    data_bases["AATG"] = longest_match(sys.argv[2], "AATG")
-    data_bases["TATC"] = longest_match(sys.argv[2], "TATC")
+    data_bases = []
+    name["AGATC"] = longest_match(sys.argv[2], "AGATC")
+    name["AATG"] = longest_match(sys.argv[2], "AATG")
+    name["TATC"] = longest_match(sys.argv[2], "TATC")
 
     # TODO: Check database for matching profiles
-    if data_bases["AGATC"] == databases["AGATC"]:
+    if data_bases["AGATC"] == database[1]:
         print(f"{databases[name]}")
-    elif data_bases["AATG"] == databases[name]:
+    elif data_bases["AATG"] == database[2]:
         print(f"{databases[name]}")
-    elif data_bases["TATC"] == databases[name]:
+    elif data_bases["TATC"] == database[3]:
         print(f"{databases[name]}")
+    else:
+        print("NO match")
 
     return
 

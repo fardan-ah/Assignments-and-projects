@@ -44,10 +44,9 @@ def cal_quarters(p):
 
     # Iterate quarter with 4 for each dollar
     for i in range(p):
-        if p >= min:
-            if p <= max:
-                return i
-            else:
+        if p >= min and p <= max:
+            return i
+        else:
                 min = min + 25
                 max = max + 25
 
