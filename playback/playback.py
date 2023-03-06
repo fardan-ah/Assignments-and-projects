@@ -1,7 +1,5 @@
-import string
-
-text = input("")
-text[
-print(f"{text.split('...')}")
+text = input()
+for i in range(3):
+    print(f"{text[i]}", end= "...")
 
 
