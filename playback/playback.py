@@ -1,2 +1,2 @@
 text = input()
-print(f"{text}", end="...")
+print(text, sep="...")
