@@ -1,3 +1,3 @@
 text = input()
-text = text.strip()
-print(text)
+text = text.split(' ')
+print(text[0])
