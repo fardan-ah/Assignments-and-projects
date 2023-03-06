@@ -1,3 +1,5 @@
 text = input()
-text = text.split(' ')
-print(text[0])
+text = text.split()
+for i in range(len(text)):
+    print(f"{text[i]}...", end= "")
+print("")
