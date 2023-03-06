@@ -1,3 +1,3 @@
 text = input()
-text.sep("...")
-print(f"{text}", sep="...")
+text = text.partition(sep= "...")
+print(text)
