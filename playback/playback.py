@@ -1,2 +1,3 @@
 text = input()
-print( text, sep="...")
+text.sep("...")
+print(f"{text}", sep="...")
