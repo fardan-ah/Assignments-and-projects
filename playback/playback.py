@@ -1,3 +1,3 @@
 text = input()
-text = text.partition(sep= ...)
+text = text.partition(sep= '...')
 print(text)
