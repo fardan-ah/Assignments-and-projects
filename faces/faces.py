@@ -1,3 +1,4 @@
+import string
 def main():
     emoji = input()
     convert(emoji)
