@@ -3,11 +3,9 @@ def main():
     emoji = input()
     convert(emoji)
 
-def convert(face):
-    if face == ":)":
-        face.replace(":)", "🙂")
-    else:
-        face.replace(":(", "😐")
-    print(face)
+def convert():
+        emoji.replace(":)", "🙂")
+        emoji.replace(":(", "🙁")
+    print(emoji)
 
 main()
