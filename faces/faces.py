@@ -1,6 +1,12 @@
 def main():
-    emoji = input("How does monday make you feel like: ")
+    emoji = input()
+    convert(emoji)
 
-def convert():
+def convert(face):
+    if face == ":)":
+        face.replace(":)", "🙂")
+    else:
+        face.replace(":(", "😐")
+    print(face)
 
 main()
