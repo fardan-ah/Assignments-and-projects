@@ -1,11 +1,14 @@
 import string
 def main():
     emoji = input()
-    convert(emoji)
-
-def convert():
-        emoji.replace(":)", "🙂")
-        emoji.replace(":(", "🙁")
+    emoji = convert(emoji)
     print(emoji)
+
+def convert(text):
+        if ":)" in text:
+             text.replace(":)", "🙂")
+        elif ":(" in text:
+             text.replace(":(", "🙁")
+        return text
 
 main()
