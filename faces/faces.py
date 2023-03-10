@@ -1,5 +1,5 @@
 def main():
-    emoji = input("")
+    emoji = input("How does monday make you feel like: ")
 
 def convert():
 
