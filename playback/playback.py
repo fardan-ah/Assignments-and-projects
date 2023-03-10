@@ -1,3 +1,3 @@
 text = input()
-text = text.split()
+text = text.join("...")
 print(text)
