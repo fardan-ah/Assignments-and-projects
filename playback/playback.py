@@ -1,4 +1,3 @@
 text = input()
-text1 = input("->")
-text = text.join(text1)
+text = text.maketrans(" ", ".")
 print(text)
