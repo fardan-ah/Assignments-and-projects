@@ -4,6 +4,6 @@ def main():
 
 
 def convert(text):
-    text.replace("h", "🙂") or text.replace(":(", "🙁")
+    text.replace(")", "🙂") or text.replace("(", "🙁")
     return text
 main()
