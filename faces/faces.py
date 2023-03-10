@@ -2,6 +2,7 @@ import string
 def main():
     emoji = input()
     emoji = convert(emoji)
+    emoji.replace(":)", "🙂")
     print(emoji)
 
 def convert(text):
