@@ -1,9 +1,8 @@
 def main():
-    emoji = convert(input())
-    print(emoji)
-
+    print(convert(input()))
 
 def convert(text):
-    text.replace(")", "🙂") or text.replace("(", "🙁")
+    text = text.replace(":)", "🙂").replace(":(", "🙁")
     return text
+
 main()
