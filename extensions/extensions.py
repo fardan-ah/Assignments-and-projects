@@ -1,6 +1,6 @@
 f_name = input("File name: ").lower()
-match f_name:
-    case ".gif" in:
+match f_name :
+    case ".gif":
         print("image/gif")
     case ".jpg" | ".jpeg":
         print("image/jpg")
