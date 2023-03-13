@@ -1,16 +1,16 @@
 f_name = input("File name: ").lower()
-match f_name :
-    case ".gif":
-        print("image/gif")
-    case ".jpg" | ".jpeg":
-        print("image/jpg")
-    case ".png":
-        print("image/png")
-    case ".pdf":
-        print("image/pdf")
-    case ".txt":
-        print("image/txt")
-    case ".zip":
-        print("image/zip")
-    case _:
-        print("application/octet-stream")
+
+if ".gif" in f_name:
+    print("image/gif")
+elif (".jpg" in f_name:
+    print("image/jpg")
+elif ".png" in f_name:
+    print("image/png")
+elif ".pdf" in f_name:
+    print("image/pdf")
+elif ".txt" in f_name:
+    print("image/txt")
+elif ".zip" in f_name:
+    print("image/zip")
+else:
+    print("application/octet-stream")
