@@ -1,4 +1,4 @@
-greet = input().lower().strip()
+greet = input("Greeting: ").lower().strip()
 if "hello" in greet:
     print("$0")
 elif "h" in greet:
