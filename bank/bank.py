@@ -1,7 +1,7 @@
-greet = input().casefold().strip()
+greet = input().lower().strip()
 if "h" in greet:
     print("$20")
-elif "hello" in greet:
+elif greet == "hello":
     print("$0")
 else:
     print("$100")
