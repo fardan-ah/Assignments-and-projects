@@ -1,8 +1,8 @@
 f_name = input("File name: ").lower()
 
 if ".gif" in f_name:
-    f_name.remove
-    print("image/gif")
+    f_name.removeprefix(".gif")
+    print(f"{f_name}/gif")
 elif ".jpg" in f_name:
     print("image/jpg")
 elif ".jpeg" in f_name:
