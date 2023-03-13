@@ -2,7 +2,9 @@ f_name = input("File name: ").lower()
 
 if ".gif" in f_name:
     print("image/gif")
-elif (".jpg" in f_name:
+elif ".jpg" in f_name:
+    print("image/jpg")
+elif ".jpeg" in f_name:
     print("image/jpg")
 elif ".png" in f_name:
     print("image/png")
