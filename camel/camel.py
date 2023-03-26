@@ -1,7 +1,6 @@
 camel = input("camelCase: ")
-print("snake_case: ", end="")
 for letter in camel:
-    if camel.islower():
+    if letter.islower():
         print(letter, end="")
     else:
         print(f"_{letter}", end="")
