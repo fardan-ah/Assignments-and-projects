@@ -1,7 +1,8 @@
 amount = int(input("Insert coin: "))
+due = 50
 while True:
     if amount < 50:
-        amount = 50 - amount
-        print(f"Amount due: {amount}")
+        due = due - amount
+        print(f"Amount due: {due}")
         amount = int(input("Insert coin: "))
 print("Change owed: 0")
