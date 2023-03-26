@@ -1,8 +1,8 @@
 camel = input("camelCase: ")
 print("snake_case: ", end="")
-for _ in range(len(camel)):
+for letter in camel:
     if camel.islower():
-        print(camel, end="")
+        print(letter, end="")
     else:
-        print(f"_{camel}", end="")
+        print(f"_{letter}", end="")
 print()
