@@ -9,12 +9,17 @@ def main():
 def is_valid(s):
     # begin with two letters
     if (i[0] and i[1]).isalpha():
-        if len(s)
-    for i in s:
+        # MAx 6 characs
+        if len(s) == 5:
+            # NumbR only in suffix (FIRST cant be 0)
+            if s[5].isdigit() and s[0] != 0:
+                for i in s:
 
 
-# MAx 6 characs
-# NumbR only in suffix (FIRST cant be 0)
+
+
+
+
 # No signs
 
 
