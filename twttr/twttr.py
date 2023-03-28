@@ -1,5 +1,5 @@
 text = input("Input: ")
-for i in text.lower():
+for i in text:
     if i not in ["a", "e", "i", "o", "u"]:
         print(i, end="")
 print("")
