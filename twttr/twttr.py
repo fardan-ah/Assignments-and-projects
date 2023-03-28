@@ -1,5 +1,8 @@
-text = input("Input: ").lower()
-for i in text:
+text = input("Input: ")
+for i in text.lower():
     if i not in ["a", "e", "i", "o", "u"]:
-        print(i.upper(), end="")
+        if text.isupper():
+            print(i.upper(), end="")
+        else:
+            print(i, end="")
 print("")
