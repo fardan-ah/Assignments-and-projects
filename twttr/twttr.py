@@ -1,7 +1,7 @@
 text = input("Input: ")
 for i in text.lower():
     if i not in ["a", "e", "i", "o", "u"]:
-        if text.isupper():
+        if i.isupper():
             print(i.upper(), end="")
         else:
             print(i, end="")
