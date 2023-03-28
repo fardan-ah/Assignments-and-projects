@@ -9,7 +9,7 @@ def main():
 def is_valid(s):
     # begin with two letters
     if (i[0] and i[1]).isalpha():
-        if
+        if len(s)
     for i in s:
 
 
