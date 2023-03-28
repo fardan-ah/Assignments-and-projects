@@ -14,6 +14,7 @@ def is_valid(s):
             # NumbR only in suffix (FIRST cant be 0)
             if s[5].isdigit() and s[0] != 0:
                 for i in s:
+                    if i not in ["_", " ", ]
 
 
 
