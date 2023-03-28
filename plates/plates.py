@@ -7,21 +7,15 @@ def main():
 
 
 def is_valid(s):
-    # begin with two letters
-    if (i[0] and i[1]).isalpha():
-        # MAx 6 characs
-        if len(s) == 5:
-            # NumbR only in suffix (FIRST cant be 0)
-            if s[5].isdigit() and s[0] != 0:
+    # begin with two letters, maximum characters are 6 and digits only in suffix (FIRST cant be 0)
+    if (i[0] and i[1]).isalpha() and len(s) == 5 and s[5].isdigit() and s[0] != 0:
                 for i in s:
-                    if i not in ["_", " ", ]
-
-
-
-
-
-
-# No signs
+                    if i not in ["_", " ", ",", ".", "!", "?", "-", "'"]:
+                        return True
+                    else:
+                        return false
+    else:
+         return false
 
 
 main()
