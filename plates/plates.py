@@ -10,7 +10,7 @@ def is_valid(s):
     tmp = 0
     max = len(s)
     # begin with two letters, maximum characters are 6 and digits only in suffix (FIRST cant be 0)
-    if 0 <= max <= 6:
+    if max <= 6:
         if (s[0] and s[1]).isalpha() and max <= 6 and s[max - 1].isdigit() and s[max - 1] != 0:
                     for i in s:
                         if i not in ["_", " ", ",", ".", "!", "?", "-", "'"]:
