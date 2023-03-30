@@ -24,5 +24,18 @@ def is_valid(s):
     else:
          return False
 
+def is_Walid(s):
+     alphas = []
+     digits = []
+     for i in s.isalpha():
+          alphas = i
+     for j in s.isdigit():
+          digits = j
+     max = len(s)
+     if 2 <= max <= 6:
+          if alpha[0] and alpha[1]
+
+
+
 
 main()
