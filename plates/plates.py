@@ -33,6 +33,9 @@ def is_valid_nums(str):
     for i in str:
         if i.isdigit() and i == 0:
             match i:
+                case "2":
+                    if str[max].isdigit() and str[max - 1].isdigit() and str[max - 2].isdigit() and str[max - 3].isdigit:
+                        return True
                 case "3":
                     if str[max].isdigit() and str[max - 1].isdigit() and str[max - 2].isdigit() and str[max - 3].isdigit:
                         return True
@@ -49,7 +52,7 @@ def is_valid_nums(str):
 def is_valid_alpha(t):
     max = len(t)
     if t[0].isalpha:
-        
+
 
 
 main()
