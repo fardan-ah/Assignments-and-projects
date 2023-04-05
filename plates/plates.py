@@ -48,7 +48,8 @@ def is_valid_nums(str):
 
 def is_valid_alpha(t):
     max = len(t)
-    for j in t:
-        if j.isalpha():
+    if t[0].isalpha:
+        
+
 
 main()
