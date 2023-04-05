@@ -34,13 +34,13 @@ def is_valid_nums(str):
         if i.isdigit() and i == 0:
             match i:
                 case "2":
-                    if str[max].isdigit() and str[max - 1].isdigit() and str[max - 2].isdigit() and str[max - 3].isdigit:
+                    if (i + 3).isdigit() and (i + 2).isdigit() and (i + 1).isdigit():
                         return True
                 case "3":
-                    if str[max].isdigit() and str[max - 1].isdigit():
+                    if (i + 2).isdigit() and (i + 1).isdigit():
                         return True
                 case "4":
-                    str[max].isdigit():
+                    (i + 1).isdigit():
                         return True
                 case "5":
                         return True
@@ -50,7 +50,11 @@ def is_valid_nums(str):
 
 def is_valid_alpha(t):
     max = len(t)
-    if t[0].isalpha:
+    for j in t:
+        if j == 0 and j.isalpha():
+            
+
+
 
 
 
