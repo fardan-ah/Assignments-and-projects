@@ -42,12 +42,12 @@ def is_valid_nums(str):
                 case "5":
                     str[max].isdigit() and str[max - 1].isdigit():
                         return True
-        else:
-                 return False
+                case _:
+                    return False
 
 def is_valid_alpha(t):
     max = len(t)
     for j in t:
         if j.isalpha():
-            
+
 main()
