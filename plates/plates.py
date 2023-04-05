@@ -49,10 +49,9 @@ def is_valid_nums(str):
     return False
 
 def is_valid_alpha(t):
-    max = len(t)
-    for j in t:
-        if j == 0 and j.isalpha():
-            
+    mid = len(s)/2
+    alpha = t[0:mid]
+
 
 
 
