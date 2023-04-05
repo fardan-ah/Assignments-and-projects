@@ -44,6 +44,7 @@ def is_valid_nums(str):
                         return True
                 case _:
                     return False
+    return False
 
 def is_valid_alpha(t):
     max = len(t)
