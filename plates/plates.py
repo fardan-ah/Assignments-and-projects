@@ -29,24 +29,11 @@ def is_valid(s):
          return False
 
 def is_valid_nums(str):
-    max = len(str)
-    for i in str:
-        if i.isdigit() and i == 0:
-            match i:
-                case "2":
-                    if (i + 3).isdigit() and (i + 2).isdigit() and (i + 1).isdigit():
-                        return True
-                case "3":
-                    if (i + 2).isdigit() and (i + 1).isdigit():
-                        return True
-                case "4":
-                    (i + 1).isdigit():
-                        return True
-                case "5":
-                        return True
-                case _:
-                    return False
-    return False
+   nums = str[2:0]
+   for i in nums:
+       if i.isalpha():
+           return False
+       if i == 0
 
 def is_valid_alpha(t):
     alpha = t[0:2]
