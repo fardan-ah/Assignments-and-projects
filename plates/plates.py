@@ -51,7 +51,8 @@ def is_valid_nums(str):
 def is_valid_alpha(t):
     alpha = t[0:2]
     for i in alpha:
-        if i.isalpha() and i == 0:
+        if i.isdigit():
+            return False
 
 
 
