@@ -37,10 +37,10 @@ def is_valid_nums(str):
                     if str[max].isdigit() and str[max - 1].isdigit() and str[max - 2].isdigit() and str[max - 3].isdigit:
                         return True
                 case "3":
-                    if str[max].isdigit() and str[max - 1].isdigit() and str[max - 2].isdigit():
+                    if str[max].isdigit() and str[max - 1].isdigit():
                         return True
                 case "4":
-                    str[max].isdigit() and str[max - 1].isdigit():
+                    str[max].isdigit():
                         return True
                 case "5":
                         return True
