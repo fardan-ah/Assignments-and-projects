@@ -11,29 +11,16 @@ def is_valid(s):
     max = len(s)
     # begin with two letters, maximum characters are 6 and digits only in suffix (FIRST cant be 0)
     if 2 <= max <= 6:
-        if (s[0] and s[1]).isalpha():
-             s[max - 1].isdigit() and s[max - 2] != "0":
-                    for i in s:
-                        if s[i].isdigit():
-                            if s[i] == 0:
-                                return False
-                        if i not in ["_", " ", ",", ".", "!", "?", "-", "'"]:
-                            tmp += 1
-                        else:
-                            return False
-                    if tmp == max:
-                        return True
-        else:
-             return False
+        if (s.is_valid_nums(s) and s.is_valid_alpha(s)) not in ["_", " ", ",", ".", "!", "?", "-", "'"]:
     else:
          return False
 
 def is_valid_nums(str):
    nums = str[2:0]
+   if str.startswith(0):
+       return False
    for i in nums:
        if i.isalpha():
-           return False
-       if i.startswith("0"):
            return False
 
 def is_valid_alpha(t):
