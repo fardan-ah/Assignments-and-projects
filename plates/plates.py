@@ -42,23 +42,7 @@ def isnums(str):
                 case "5":
                     str[max].isdigit() and str[max - 1].isdigit():
                         return True
-
-
-
-
-
-
-
-
-
-                 and len(s) == 6:
-
-
-        if i
-
-
-
-
-
+        else:
+                 return False
 
 main()
