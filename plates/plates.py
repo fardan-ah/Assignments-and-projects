@@ -53,6 +53,7 @@ def is_valid_alpha(t):
     for i in alpha:
         if i.isdigit():
             return False
+    return True
 
 
 
