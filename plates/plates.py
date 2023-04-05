@@ -28,7 +28,7 @@ def is_valid(s):
     else:
          return False
 
-def isnums(str):
+def is_valid_nums(str):
     max = len(str)
     for i in str:
         if i.isdigit() and i == 0:
@@ -45,4 +45,9 @@ def isnums(str):
         else:
                  return False
 
+def is_valid_alpha(t):
+    max = len(t)
+    for j in t:
+        if j.isalpha():
+            
 main()
