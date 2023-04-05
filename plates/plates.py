@@ -33,7 +33,8 @@ def is_valid_nums(str):
    for i in nums:
        if i.isalpha():
            return False
-       if i == 0
+       if i.startswith("0"):
+           return False
 
 def is_valid_alpha(t):
     alpha = t[0:2]
