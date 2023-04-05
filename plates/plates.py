@@ -29,8 +29,8 @@ def is_valid(s):
          return False
 
 def isnums(str):
-    for i in range(len(str)):
-        if i.isdigit() == 0:
+    for i in str:
+        if i.isdigit() and i == 0:
             match i:
                 case "3":
                     if str[max].isdigit() and str[max - 1].isdigit() and str[max - 2].isdigit() and str[max - 3].isdigit:
