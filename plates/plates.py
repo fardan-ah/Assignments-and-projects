@@ -11,8 +11,12 @@ def is_valid(s):
     max = len(s)
     # begin with two letters, maximum characters are 6 and digits only in suffix (FIRST cant be 0)
     if 2 <= max <= 6:
-        if (s[0] and s[1]).isalpha() and max <= 6 and s[max - 1].isdigit() and s[max - 2] != "0":
+        if (s[0] and s[1]).isalpha():
+             s[max - 1].isdigit() and s[max - 2] != "0":
                     for i in s:
+                        if s[i].isdigit():
+                            if s[i] == 0:
+                                return False
                         if i not in ["_", " ", ",", ".", "!", "?", "-", "'"]:
                             tmp += 1
                         else:
@@ -24,16 +28,34 @@ def is_valid(s):
     else:
          return False
 
-def is_Walid(s):
-     alphas = []
-     digits = []
-     for i in s.isalpha():
-          alphas = i
-     for j in s.isdigit():
-          digits = j
-     max = len(s)
-     if 2 <= max <= 6:
-          if alpha[0] and alpha[1]
+def isnums(str):
+    for i in range(len(str)):
+        if i.isdigit() == 0:
+            match i:
+                case "3":
+                    if str[max].isdigit() and str[max - 1].isdigit() and str[max - 2].isdigit() and str[max - 3].isdigit:
+                        return True
+                case "4":
+                    str[max].isdigit() and str[max - 1].isdigit() and str[max - 2].isdigit():
+                        return True
+                case "5":
+                    str[max].isdigit() and str[max - 1].isdigit():
+                        return True
+
+
+
+
+
+
+
+
+
+                 and len(s) == 6:
+
+
+        if i
+
+
 
 
 
