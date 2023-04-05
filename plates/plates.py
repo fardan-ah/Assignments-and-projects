@@ -29,6 +29,7 @@ def is_valid(s):
          return False
 
 def isnums(str):
+    max = len(str)
     for i in str:
         if i.isdigit() and i == 0:
             match i:
