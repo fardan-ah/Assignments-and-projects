@@ -51,6 +51,9 @@ def is_valid_nums(str):
 def is_valid_alpha(t):
     mid = len(s)/2
     alpha = t[0:mid]
+    for i in alpha:
+        if i.isalpha() and i == 0:
+            
 
 
 
