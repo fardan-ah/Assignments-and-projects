@@ -26,7 +26,8 @@ def is_valid_alpha(t):
 
 # Digits only in suffix (First can't be 0)
 def is_valid_nums(str):
-   nums = str[2:0]
+   max = len(str)
+   nums = str[2:max]
    if str.startswith(str,0):
        return False
    for i in nums:
