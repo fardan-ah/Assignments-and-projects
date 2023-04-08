@@ -9,7 +9,6 @@ def main():
 def is_valid(s):
     tmp = 0
     max = len(s)
-    # begin with two letters, maximum characters are 6 and digits only in suffix (FIRST cant be 0)
     if 2 <= max <= 6:
         if (is_valid_nums(s) and is_valid_alpha(s)) and s not in ["_", " ", ",", ".", "!", "?", "-", "'"]:
             return True
@@ -28,11 +27,13 @@ def is_valid_alpha(t):
 def is_valid_nums(str):
    max = len(str)
    nums = str[2:max]
-   if str.startswith(str,0):
+   if nums.startswith(0):
        return False
-   for i in nums:
-       if i.isalpha():
-           return False
+   else:
+       for i in nums:
+           if i.isalpha():
+               return False
+    return True
 
 
 
