@@ -16,14 +16,7 @@ def is_valid(s):
     else:
          return False
 
-def is_valid_nums(str):
-   nums = str[2:0]
-   if str.startswith(str,0):
-       return False
-   for i in nums:
-       if i.isalpha():
-           return False
-
+# Begin with two letters
 def is_valid_alpha(t):
     alpha = t[0:2]
     for i in alpha:
@@ -31,9 +24,14 @@ def is_valid_alpha(t):
             return False
     return True
 
-
-
-
+# Digits only in suffix (First can't be 0)
+def is_valid_nums(str):
+   nums = str[2:0]
+   if str.startswith(str,0):
+       return False
+   for i in nums:
+       if i.isalpha():
+           return False
 
 
 
