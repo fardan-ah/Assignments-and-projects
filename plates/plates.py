@@ -10,8 +10,12 @@ def is_valid(s):
     tmp = 0
     max = len(s)
     if 2 <= max <= 6:
-        if (is_valid_nums(s) and is_valid_alpha(s)) and s not in ["_", " ", ",", ".", "!", "?", "-", "'"]:
-            return True
+        if (is_valid_nums(s) and is_valid_alpha(s)):
+            for i in s:
+                if i not in ["_", " ", ",", ".", "!", "?", "-", "'"]:
+                    tmp += 1
+            if i == max:
+                return True
     else:
          return False
 
