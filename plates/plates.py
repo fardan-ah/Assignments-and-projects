@@ -23,11 +23,14 @@ def is_valid(s):
 # Begin with two letters
 def is_valid_alpha(t):
     alpha = t[0:3]
+    tmp = 0
     for i in alpha:
+        tmp += 1
+        if tmp == 3 and i.isdigit():
+            return True
         if i.isdigit():
             return False
-        if i == i.isdigit():
-            return True
+
     return True
 
 
