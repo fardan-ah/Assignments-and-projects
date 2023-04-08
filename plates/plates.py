@@ -29,7 +29,7 @@ def is_valid_alpha(t):
 def is_valid_nums(str):
    max = len(str)
    nums = str[2:max]
-   if nums.startswith(0):
+   if nums.startswith("0"):
        return False
    else:
        for i in nums:
