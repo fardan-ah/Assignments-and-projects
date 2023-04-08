@@ -15,6 +15,7 @@ def is_valid(s):
     else:
          return False
 
+
 # Begin with two letters
 def is_valid_alpha(t):
     alpha = t[0:2]
@@ -22,6 +23,7 @@ def is_valid_alpha(t):
         if i.isdigit():
             return False
     return True
+
 
 # Digits only in suffix (First can't be 0)
 def is_valid_nums(str):
@@ -33,8 +35,8 @@ def is_valid_nums(str):
        for i in nums:
            if i.isalpha():
                return False
-    return True
-
+           elif i == len(nums):
+               return True
 
 
 main()
