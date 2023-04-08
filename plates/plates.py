@@ -14,7 +14,7 @@ def is_valid(s):
             for i in s:
                 if i not in ["_", " ", ",", ".", "!", "?", "-", "'"]:
                     tmp += 1
-            if i == max:
+            if tmp == max:
                 return True
     else:
          return False
