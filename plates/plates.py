@@ -45,7 +45,7 @@ def is_valid_nums(str):
    else:
        for i in nums:
            tmp += 1
-           if tmp = max and i.isalpha():
+           if tmp == max and i.isalpha():
                return False
            else:
                return True
