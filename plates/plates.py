@@ -29,13 +29,15 @@ def is_valid_alpha(t):
 def is_valid_nums(str):
    nums = str[2:len(str)]
    max = len(nums)
+   tmp = 0
    if nums.startswith("0"):
        return False
    else:
        for i in nums:
+           tmp += 1
            if i.isalpha():
                return False
-           elif i == max:
+           elif tmp == max:
                return True
 
 
