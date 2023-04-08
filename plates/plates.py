@@ -33,7 +33,7 @@ def is_valid_alpha(t):
 
 # Digits only in suffix (First can't be 0)
 def is_valid_nums(str):
-   mid = len(str)/2
+   mid = int(len(str)/2)
    nums = str[mid:len(str)]
    max = len(nums)
    tmp = 0
