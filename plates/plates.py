@@ -22,7 +22,7 @@ def is_valid(s):
 
 # Begin with two letters
 def is_valid_alpha(t):
-    alpha = t[0:2]
+    alpha = t[0:3]
     for i in alpha:
         if i.isdigit():
             return False
