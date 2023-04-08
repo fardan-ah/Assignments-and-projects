@@ -26,7 +26,7 @@ def is_valid_alpha(t):
     for i in alpha:
         if i.isdigit():
             return False
-        if (i[0] + 2).isdigit():
+        if i == i.isdigit():
             return True
     return True
 
@@ -42,7 +42,7 @@ def is_valid_nums(str):
    else:
        for i in nums:
            tmp += 1
-           if (i + 1).isalpha():
+           if i.isalpha():
                return False
            elif tmp == max:
                return True
