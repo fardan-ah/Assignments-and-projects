@@ -27,15 +27,15 @@ def is_valid_alpha(t):
 
 # Digits only in suffix (First can't be 0)
 def is_valid_nums(str):
-   max = len(str)
    nums = str[2:max]
+   max = len(nums)
    if nums.startswith("0"):
        return False
    else:
        for i in nums:
            if i.isalpha():
                return False
-           elif i == len(nums):
+           elif i == max:
                return True
 
 
