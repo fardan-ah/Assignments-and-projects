@@ -26,7 +26,8 @@ def is_valid_alpha(t):
     for i in alpha:
         if i.isdigit():
             return False
-        if i 
+        if (i[0] + 2).isdigit():
+            return True
     return True
 
 
