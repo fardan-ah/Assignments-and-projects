@@ -45,10 +45,12 @@ def is_valid_nums(str):
    else:
        for i in nums:
            tmp += 1
-           if i.isalpha():
+           if tmp = max and i.isalpha():
                return False
-           elif tmp == max:
+           else:
                return True
+
+
 
 
 main()
