@@ -1,4 +1,4 @@
 Fruits = [
-    {Item: }
+    {"Item": "Apple", "Calories": }
 ]
 fruit = input("Item: ").lower()
