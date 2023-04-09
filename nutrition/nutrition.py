@@ -25,4 +25,4 @@ Fruits = [
 fruit = input("Item: ")
 for i in Fruits:
         if fruit in i["Item"]:
-                print(f"Calories: {i["Calories"]}")
+                print("Calories:", i["Calories"])
