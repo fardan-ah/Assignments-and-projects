@@ -27,5 +27,3 @@ for i in Fruits:
         if fruit in i:
                 print("s")
                 print(i["Calories"])
-else:
-        print("n")
