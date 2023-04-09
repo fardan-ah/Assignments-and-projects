@@ -24,6 +24,6 @@ Fruits = [
 
 fruit = input("Item: ")
 for i in Fruits:
-        if fruit is i:
+        if fruit in i:
                 print("s")
                 print(i["Calories"])
