@@ -22,7 +22,7 @@ Fruits = [
     {"Item": "Watermelon", "Calories": "80"},
 ]
 
-fruit = input("Item: ")
+fruit = input("Item: ").title()
 for i in Fruits:
         if fruit in i["Item"]:
                 print("Calories:", i["Calories"])
