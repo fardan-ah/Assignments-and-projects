@@ -25,4 +25,4 @@ Fruits = [
 fruit = input("Item: ")
 for fruit in Fruits:
     print("s")
-    print(Fruits["Calories"])
+    print(Fruits[fruit])
