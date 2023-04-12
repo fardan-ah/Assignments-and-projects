@@ -4,7 +4,8 @@
 while True:
     try:
         x, y= int(input("Fraction: ")).split("/")
-        per
-        print(f"{(x/y) * 100}")
+        percentage = (x/y) * 100
+        if percentage
+        print(f"{}")
     except(ValueError, ZeroDivisionError):
         pass
