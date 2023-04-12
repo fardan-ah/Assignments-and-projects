@@ -3,6 +3,6 @@
 
 while True:
     try:
-        x, y= input("Fraction: ").split("/")
+        x, y= int(input("Fraction: ")).split("/")
     except(ValueError, ZeroDivisionError):
         pass
