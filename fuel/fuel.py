@@ -3,8 +3,8 @@
 
 while True:
     try:
-        x, y= int(input("Fraction: ")).split("/")
-        percentage = (x/y) * 100
+        x, y= input("Fraction: ").split("/")
+        percentage = (int(x)/int(y)) * 100
         if percentage <= 1:
             print("E")
         elif percentage >= 99:
