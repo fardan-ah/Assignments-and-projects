@@ -5,7 +5,11 @@ while True:
     try:
         x, y= int(input("Fraction: ")).split("/")
         percentage = (x/y) * 100
-        if 0 < percentage
-        print(f"{percentage}%")
+        if percentage <= 1:
+            print("E")
+        elif percentage >= 99:
+            print("F")
+        else:
+            print(f"{percentage}%")
     except(ValueError, ZeroDivisionError):
         pass
