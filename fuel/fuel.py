@@ -4,7 +4,7 @@
 while True:
     try:
         x, y= input("Fraction: ").split("/")
-        percentage = (int(x)/int(y)) * 100
+        percentage = int((int(x)/int(y)) * 100)
         if percentage <= 1:
             print("E")
         elif percentage >= 99:
