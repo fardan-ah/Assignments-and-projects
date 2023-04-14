@@ -4,7 +4,7 @@
 while True:
     try:
         x, y= input("Fraction: ").split("/")
-        percentage = rounded((int(x)/int(y)) * 100)
+        percentage = round((int(x)/int(y)) * 100)
     except(ValueError, ZeroDivisionError):
         pass
     else:
