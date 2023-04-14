@@ -3,11 +3,11 @@
 
 while True:
     try:
-        x, y= int(input("Fraction: ").split("/"))
+        x, y= input("Fraction: ").split("/")
+        if int(x) > int(y):
+            tmp += 1
         percentage = round((int(x)/int(y)) * 100)
-    except(ValueError, ZeroDivisionError):
-        pass
-    except x > y:
+    except(ValueError, ZeroDivisionError, NameError):
         pass
     else:
         break
