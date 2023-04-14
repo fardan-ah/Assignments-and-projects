@@ -11,7 +11,7 @@ while True:
         break
 if percentage <= 1:
     print("E")
-elif percentage >= 99:
+elif percentage == [99, 100]:
     print("F")
 else:
     print(f"{percentage}%")
