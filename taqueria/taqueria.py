@@ -17,6 +17,7 @@ while True:
         if food in items:
             price = price + items[food]
     except EOFError:
+        print("")
         break
     except KeyError:
         break
