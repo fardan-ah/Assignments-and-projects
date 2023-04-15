@@ -18,4 +18,4 @@ while True:
             price = price + items[food]
     except EOFError:
         break
-print(price)
+print(f"Total: ${price}")
