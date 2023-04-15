@@ -18,4 +18,6 @@ while True:
             price = price + items[food]
     except EOFError:
         break
+    except KeyError:
+        break
 print(f"Total: ${price}")
