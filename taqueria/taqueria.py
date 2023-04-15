@@ -16,8 +16,9 @@ while True:
         food = input("Item: ").lower().title()
         if food in items:
             price = price + items[food]
+            print(f"Total: ${price:.2f}")
     except EOFError:
         print("")
-        print(f"Total: ${price:.2f}")
+        break
     except KeyError:
         pass
