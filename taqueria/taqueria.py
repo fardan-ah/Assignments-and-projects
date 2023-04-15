@@ -21,4 +21,4 @@ while True:
         break
     except KeyError:
         break
-print(f"Total: ${price}")
+print(f"Total: ${price:.2f}")
