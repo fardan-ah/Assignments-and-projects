@@ -12,6 +12,10 @@ items = {
 
 price = 0
 while True:
-    food = input("Item: ").lower().title()
-    if food in items:
-        price = price + items
+    try:
+        food = input("Item: ").lower().title()
+        if food in items:
+            price = price + items[key]
+    except EOFError:
+        break
+print(price)
