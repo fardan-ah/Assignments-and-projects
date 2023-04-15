@@ -19,6 +19,5 @@ while True:
     except EOFError:
         print("")
         print(f"Total: ${price:.2f}")
-        pass
     except KeyError:
         pass
