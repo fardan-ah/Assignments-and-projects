@@ -18,7 +18,7 @@ while True:
             price = price + items[food]
     except EOFError:
         print("")
-        break
+        print(f"Total: ${price:.2f}")
+        pass
     except KeyError:
-        break
-print(f"Total: ${price:.2f}")
+        pass
