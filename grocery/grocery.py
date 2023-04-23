@@ -1,7 +1,7 @@
 grocery = {}
-while True:
+for item in grocery:
     try:
-        grocery = input().lower()
+        grocery[item] = input().lower()
     except EOFError:
         print("")
         break
