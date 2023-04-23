@@ -6,4 +6,4 @@ while True:
         print("")
         break
 for i in grocery:
-    print(grocery)
+    print(grocery[i])
