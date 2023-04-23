@@ -5,5 +5,5 @@ while True:
     except EOFError:
         print("")
         break
-for i in grocery:
+for i in range(len(grocery)):
     print(grocery[i])
