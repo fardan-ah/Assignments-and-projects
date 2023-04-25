@@ -23,7 +23,7 @@ while True:
         month, date = month.split(" ")
         print(date, month, year)
         break
-    except ValueError:
+    else:
         pass
 
 #for i in months:
