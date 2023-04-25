@@ -6,7 +6,7 @@ def main():
     grocery = {}
     while True:
         try:
-           grocery.get(input().lower())
+           grocery = grocery.get(input().lower())
         except EOFError:
             print("")
             break
