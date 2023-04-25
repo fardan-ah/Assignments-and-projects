@@ -1,2 +1,2 @@
-date, month, year = input().split("/")
+month, date, year = input().split("/")
 print(date, month, year)
