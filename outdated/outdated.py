@@ -12,6 +12,8 @@ months = [
     "November",
     "December"
 ]
-
-month, date, year = input().split("/")
-print(date, month, year)
+try:
+    month, date, year = input().split("/")
+    print(date, month, year)
+except ValueError:
+    month, year = 
