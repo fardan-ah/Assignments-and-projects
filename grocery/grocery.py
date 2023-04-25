@@ -9,3 +9,8 @@ while True:
     except EOFError:
         print()
         break
+    if item in grocery:
+        grocery[item] += 1
+    else:
+        #item and value
+        item = 1
