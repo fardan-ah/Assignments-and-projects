@@ -12,15 +12,19 @@ months = [
     "November",
     "December"
 ]
-
-try:
-    tmp = input()
-    month, date, year = tmp.split("/")
-    print(date, month, year)
-except ValueError:
-    month, year = tmp.split(",")
-    month, date = month.split(" ")
-    print(date, month, year)
+while True:
+    try:
+        tmp = input()
+        month, date, year = tmp.split("/")
+        print(date, month, year)
+        break
+    except ValueError:
+        month, year = tmp.split(",")
+        month, date = month.split(" ")
+        print(date, month, year)
+        break
+    except ValueError:
+        pass
 
 #for i in months:
    # if i
