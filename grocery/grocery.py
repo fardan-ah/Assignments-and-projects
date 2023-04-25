@@ -3,9 +3,10 @@
 
 def main():
     i = 0
+    grocery = {}
     while True:
         try:
-            grocery{}.get(input().lower())
+            grocery.get(input().lower())
 
 
             i += 1
