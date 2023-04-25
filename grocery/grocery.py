@@ -14,5 +14,5 @@ while True:
     else:
         #item and value
         grocery[item] = 1
-for i in grocery:
+for i in sorted(grocery):
     print(grocery[i], i, sep= " ")
