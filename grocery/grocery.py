@@ -3,9 +3,9 @@
 
 def main():
     i = 0
-    grocery = {
-        input().lower()
-    }
+    #grocery = {
+    #    input().lower()
+    #}
     while True:
         try:
              grocery = {
