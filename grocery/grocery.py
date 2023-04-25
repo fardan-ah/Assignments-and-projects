@@ -3,13 +3,15 @@
 
 def main():
     i = 0
-    grocery = {}
+    grocery = {
+        dict.get(input().lower())
+    }
     while True:
         try:
             grocery.get(input().lower())
         except EOFError:
             print("")
             break
-    for i in grocery:
-        print(i)
+
+    print(grocery)
 main()
