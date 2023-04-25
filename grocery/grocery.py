@@ -5,9 +5,9 @@ def main():
     i = 0
     while True:
         try:
-            grocery = {
-                items : input().lower()
-                }
+            grocery[i] = input().lower()
+
+
             i += 1
         except EOFError:
             print("")
