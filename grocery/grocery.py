@@ -5,4 +5,7 @@ grocery = {}
 
 while True:
     try:
-        
+        item = input().lower()
+    except EOFError:
+        print()
+        break
