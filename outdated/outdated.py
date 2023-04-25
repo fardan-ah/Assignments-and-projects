@@ -22,5 +22,5 @@ except ValueError:
     month, date = month.split(" ")
     print(date, month, year)
 
-for i in months:
-    if i
+#for i in months:
+   # if i
