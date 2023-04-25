@@ -4,11 +4,14 @@
 def main():
     i = 0
     grocery = {
-        #dict.get(input().lower())
+        input().lower()
     }
     while True:
         try:
-            grocery = dict.get(input().lower())
+             grocery = {
+                input().lower()
+            }
+            #grocery[] = dict.get(input().lower())
         except EOFError:
             print("")
             break
