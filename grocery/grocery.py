@@ -3,11 +3,9 @@
 
 def main():
     grocery = {}
-    i = 0
-    while True:
+    for i in grocery:
         try:
             i["items"] = input().lower()
-            i += 1
         except EOFError:
             print("")
             break
