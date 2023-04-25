@@ -2,11 +2,13 @@
 # len(d) Return the number of items in the dictionary d.
 
 def main():
+    i = 0
     while True:
         try:
             grocery = {
-                "items" : set(input().lower())
+                [i] : set(input().lower())
             }
+            i += 1
         except EOFError:
             print("")
             break
