@@ -1,11 +1,9 @@
 def main():
-    row = 0
     while True:
         try:
             grocery = {
-                row['items'] : input().lower()
+                "items" : input().lower()
             }
-            row += 1
         except EOFError:
             print("")
             break
