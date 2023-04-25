@@ -13,6 +13,6 @@ while True:
         grocery[item] += 1
     else:
         #item and value
-        item = 1
+        grocery[item] = 1
 for i in grocery:
     print(grocery[i], i, sep= " ")
