@@ -15,10 +15,4 @@ while True:
         #item and value
         item = 1
 for i in grocery:
-    print(grocery[i])
-
-    list = {
-        number : 123, digits : 90
-    }
-    for i in list:
-        print(i)
+    print(grocery[i], i, sep= " ")
