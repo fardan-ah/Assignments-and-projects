@@ -3,9 +3,11 @@
 
 def main():
     grocery = {}
+    i = 0
     while True:
         try:
-            grocery["items"] = input().lower()
+            i["items"] = input().lower()
+            i += 1
         except EOFError:
             print("")
             break
