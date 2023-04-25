@@ -5,7 +5,7 @@ def main():
     i = 0
     while True:
         try:
-            grocery[i] = input().lower()
+            grocery{}.get(input().lower())
 
 
             i += 1
