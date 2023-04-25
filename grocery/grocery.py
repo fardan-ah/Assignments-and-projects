@@ -5,7 +5,7 @@ def main():
     i = 0
     while True:
         try:
-            grocery = {i["items"].input().lower()}
+            grocery[i] = {input().lower()}
             i += 1
         except EOFError:
             print("")
