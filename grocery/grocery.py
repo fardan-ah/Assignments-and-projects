@@ -8,5 +8,5 @@ def main():
             print("")
             break
     for i in grocery:
-        print(i["items"])
+        print(i)
 main()
