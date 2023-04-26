@@ -31,4 +31,4 @@ while True:
               pass
          else:
               break
-print(year, f"{int(month) + 1:02}", f"{int(date):02}", sep= "-")
+print(year, f"{int(month):02}", f"{int(date):02}", sep= "-")
