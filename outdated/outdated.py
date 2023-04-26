@@ -22,7 +22,7 @@ while True:
             month, year = tmp.split(",")
             month, date = month.split(" ")
             month = months.index(month)
-            print(year, f"{int(month):02}", f"{int(date):02}", sep= "-")
+            print(year, f"{int(month + 1):02}", f"{int(date):02}", sep= "-")
         break
     except ValueError:
         print()
