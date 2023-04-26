@@ -33,5 +33,5 @@ while True:
                 break
         else:
             pass
-    except NameError:
+    except (NameError, ValueError):
         pass
