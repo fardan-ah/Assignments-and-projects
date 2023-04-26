@@ -21,8 +21,8 @@ while True:
         elif "," in tmp:
             month, year = tmp.split(",")
             month, date = month.split(" ")
-            print(year, f"{month:-02}", f"{date:-02}", sep= "-")
-            print(f"{n:02}")
+            print(year, f"{month:02}", f"{date:02}", sep= "-")
+
         break
     except ValueError():
         print()
