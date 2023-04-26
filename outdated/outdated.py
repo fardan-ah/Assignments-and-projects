@@ -20,6 +20,7 @@ while True:
             if int(date) > 31 or int(month) > 12 or month in months:
                 pass
             else:
+                print(year, f"{int(month):02}", f"{int(date):02}", sep= "-")
                 break
         elif "," in tmp:
             month, year = tmp.split(",")
@@ -28,9 +29,9 @@ while True:
             if int(date) > 31 or int(month) > 12 or date in months:
                 pass
             else:
+                print(year, f"{int(month) + 1:02}", f"{int(date):02}", sep= "-")
                 break
         else:
             pass
     except NameError:
         pass
-print(year, f"{int(month):02}", f"{int(date):02}", sep= "-")
