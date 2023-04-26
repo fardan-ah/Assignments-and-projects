@@ -27,6 +27,3 @@ while True:
     except ValueError:
         print()
         pass
-
-#for i in months:
-   # if i
