@@ -21,8 +21,6 @@ while True:
             month, year = tmp.split(",")
             month, date = month.split(" ")
             month = months.index(month)
-
-        break
     except ValueError:
         print()
         pass
@@ -31,4 +29,6 @@ while True:
                 pass
          elif int(month) > 12:
               pass
-print(year, f"{int(month + 1):02}", f"{int(date):02}", sep= "-")
+         else:
+              break
+print(year, f"{int(month) + 1:02}", f"{int(date):02}", sep= "-")
