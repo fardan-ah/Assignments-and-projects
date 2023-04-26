@@ -18,7 +18,7 @@ while True:
         month, date, year = tmp.split("/")
         print(date, month, year)
         break
-    except ValueError:
+    except ValueError():
         month, year = tmp.split(",")
         month, date = month.split(" ")
         print(date, month, year)
