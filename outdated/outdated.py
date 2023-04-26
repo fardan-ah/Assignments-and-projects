@@ -21,7 +21,7 @@ while True:
             month, year = tmp.split(",")
             month, date = month.split(" ")
             month = months.index(month)
-    except ValueError:
+    except NameError:
         print()
         pass
     else:
