@@ -14,7 +14,7 @@ months = [
 ]
 while True:
     try:
-        tmp = input().title()
+        tmp = input("Date: ")
         if "/" in tmp:
             month, date, year = tmp.split("/")
             print(year, f"{int(month):02}", f"{int(date):02}", sep= "-")
