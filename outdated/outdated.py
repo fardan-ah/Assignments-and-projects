@@ -17,14 +17,18 @@ while True:
         tmp = input("Date: ").strip()
         if "/" in tmp:
             month, date, year = tmp.split("/")
-            break
+            if int(date) > 31 or int(month) > 12:
+                pass
+            else:
+                break
         elif "," in tmp:
             month, year = tmp.split(",")
             month, date = month.split(" ")
             month = months.index(month)
-            break
-        if int(date) > 31 or int(month) > 12:
-            pass
+            if int(date) > 31 or int(month) > 12:
+                pass
+            else:
+                break
         else:
             pass
     except NameError:
