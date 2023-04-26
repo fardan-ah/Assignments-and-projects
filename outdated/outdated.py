@@ -15,9 +15,9 @@ months = [
 while True:
     try:
         tmp = input()
-        if "-" in tmp:
+        if "/" in tmp:
             month, date, year = tmp.split("/")
-            print(date, month, year)
+            print(date, month, year, sep= "-")
         elif "," in tmp:
             month, year = tmp.split(",")
             month, date = month.split(" ")
