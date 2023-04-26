@@ -25,7 +25,6 @@ while True:
         else:
              pass
     except NameError:
-        print()
         pass
     else:
         break
