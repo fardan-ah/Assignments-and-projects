@@ -23,9 +23,8 @@ while True:
             month, date = month.split(" ")
             month = months.index(month)
             print(year, f"{int(month):02}", f"{int(date):02}", sep= "-")
-
         break
-    except ValueError():
+    except ValueError:
         print()
         pass
 
