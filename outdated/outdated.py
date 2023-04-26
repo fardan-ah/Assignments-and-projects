@@ -15,15 +15,16 @@ months = [
 while True:
     try:
         tmp = input()
-        month, date, year = tmp.split("/")
-        print(date, month, year)
+        if "-" in tmp:
+            month, date, year = tmp.split("/")
+            print(date, month, year)
+        elif "," in tmp:
+            month, year = tmp.split(",")
+            month, date = month.split(" ")
+            print(date, month, year)
         break
     except ValueError():
-        month, year = tmp.split(",")
-        month, date = month.split(" ")
-        print(date, month, year)
-        break
-    else:
+        print()
         pass
 
 #for i in months:
