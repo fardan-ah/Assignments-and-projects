@@ -17,7 +17,7 @@ while True:
         tmp = input("Date: ").strip()
         if "/" in tmp:
             month, date, year = tmp.split("/")
-            if int(date) > 31 or int(month) > 12:
+            if int(date) > 31 or int(month) > 12 or month in months:
                 pass
             else:
                 break
@@ -25,7 +25,7 @@ while True:
             month, year = tmp.split(",")
             month, date = month.split(" ")
             month = months.index(month)
-            if int(date) > 31 or int(month) > 12:
+            if int(date) > 31 or int(month) > 12 or date in months:
                 pass
             else:
                 break
@@ -33,4 +33,4 @@ while True:
             pass
     except NameError:
         pass
-print(year, f"{int(month) + 1:02}", f"{int(date):02}", sep= "-")
+print(year, f"{int(month):02}", f"{int(date):02}", sep= "-")
