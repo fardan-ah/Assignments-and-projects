@@ -22,9 +22,9 @@ while True:
             month, date = month.split(" ")
             month = months.index(month)
             if int(date) <= 31 and int(month) <= 12:
+                break
+            else:
                 pass
-        else:
-             break
     except NameError:
         pass
 print(year, f"{int(month):02}", f"{int(date):02}", sep= "-")
