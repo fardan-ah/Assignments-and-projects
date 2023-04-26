@@ -20,7 +20,7 @@ while True:
             print(year, f"{int(month):02}", f"{int(date):02}", sep= "-")
         elif "," in tmp:
             month, year = tmp.split(",")
-            month, date = month.split(" ")
+            month, date = month.split(" ").title()
             month = months.index(month)
             print(year, f"{int(month):02}", f"{int(date):02}", sep= "-")
         break
