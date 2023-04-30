@@ -11,6 +11,3 @@ while True:
     except EOFError:
         break
 
-if len(names) == 1:
-
-elif len(names) == 
