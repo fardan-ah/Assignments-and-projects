@@ -1,3 +1,15 @@
-name = input("name: ")
-name2 = input("name2: ")
-print("Adieu, Adieu, to", name, "and", name2)
+import inflect
+
+names = []
+row = 0
+ez = inflect.engine()
+
+# Names list
+while True:
+    try:
+        names.insert(row, input("Name: "))
+    except EOFError:
+        break
+if len(names) == 3:
+    names = ez.join(names[0], names[1], names[2])
+print(names)
