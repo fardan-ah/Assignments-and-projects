@@ -9,6 +9,7 @@ while True:
     try:
         names.insert(row, input("Name: "))
     except EOFError:
+        print("")
         break
 
 max = len(names) - 1
