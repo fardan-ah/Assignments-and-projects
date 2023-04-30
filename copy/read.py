@@ -10,6 +10,7 @@ while True:
         names.insert(row, input("Name: "))
     except EOFError:
         break
+max = len(names) - 1
 print("Adieu, Adieu, to ", end="")
 if len(names) == 1:
     print(names)
