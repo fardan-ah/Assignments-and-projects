@@ -14,7 +14,7 @@ while True:
         break
 
 max = len(names) - 1
-print("Adieu, Adieu, to ", end="")
+print("Adieu, adieu, to ", end="")
 
 if len(names) == 1:
     print(names[0])
