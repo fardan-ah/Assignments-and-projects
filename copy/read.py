@@ -10,5 +10,7 @@ while True:
         names.insert(row, input("Name: "))
     except EOFError:
         break
-names = ez.join(f"{names[0]}", f"{names[1]}", f"{names[2]}")
-print(names)
+
+if len(names) == 1:
+
+elif len(names) == 
