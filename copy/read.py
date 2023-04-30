@@ -1,10 +1,3 @@
-names = []
-i = 0
-while True:
-    if i < 5:
-        names.insert(i, input("name: "))
-        i += 1
-    else:
-        break
-for j in names:
-    print(j)
+name = input("name: ")
+name2 = input("name2: ")
+print("Adieu, Adieu, to", name, "and", name2)
