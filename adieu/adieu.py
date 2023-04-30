@@ -8,6 +8,7 @@ ez = inflect.engine()
 while True:
     try:
         names.insert(row, input("Name: "))
+        row += 1
     except EOFError:
         print("")
         break
