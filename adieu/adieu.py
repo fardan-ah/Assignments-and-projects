@@ -1,3 +1,5 @@
+from inflect import join
+
 names = []
 row = 0
 
