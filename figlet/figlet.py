@@ -17,4 +17,4 @@ elif len(sys.argv) == 3 and sys.argv[2] in fonts and sys.argv[1] in ['-f', '--fo
     print(figlet.renderText(text))
 else:
     print("Invalid usage")
-    sys.exit()
+    sys.exit(0)
