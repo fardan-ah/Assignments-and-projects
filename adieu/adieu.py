@@ -1,7 +1,8 @@
-from inflect import join
+import inflect
 
 names = []
 row = 0
+ez = inflict.engine()
 
 # Names list
 while True:
