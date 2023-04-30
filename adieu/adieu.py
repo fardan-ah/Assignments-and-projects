@@ -10,12 +10,17 @@ while True:
         names.insert(row, input("Name: "))
     except EOFError:
         break
-print("Adieu, Adieu, to", end="")
+
+max = len(names) - 1
+print("Adieu, Adieu, to ", end="")
+
 if len(names) == 1:
-    print(names)
+    print(names[0])
 else:
-    for i in names:
-        if i != len(names):
-            print(i, end="")
+    for i in range(len(names)):
+        if i == max:
+            print("and", names[i])
+
         else:
-            print("and", i)
+            print(names[i], end="")
+            print(", ", end="")
