@@ -2,7 +2,7 @@ names = []
 i = 0
 while True:
     if i < 2:
-        names = input("name: ")
+        names.insert(i) = input("name: ")
         i += 1
     else:
         break
