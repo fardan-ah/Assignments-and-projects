@@ -14,7 +14,7 @@ while True:
 max = len(names) - 1
 print("Adieu, Adieu, to ", end="")
 if len(names) == 1:
-    print(names)
+    print(names[0])
 else:
     for i in range(len(names)):
         if i == max:
