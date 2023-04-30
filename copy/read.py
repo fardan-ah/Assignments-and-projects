@@ -16,7 +16,7 @@ if len(names) == 1:
     print(names)
 else:
     for i in names:
-        if i == max:
+        if str(i) == max:
             print("and", i)
 
         else:
