@@ -25,7 +25,6 @@ elif len(names) == 2:
 
         else:
             print(names[i], end="")
-            print(", ", end="")
 else:
     for i in range(len(names)):
         if i == max:
