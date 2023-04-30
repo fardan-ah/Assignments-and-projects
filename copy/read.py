@@ -10,6 +10,7 @@ while True:
         names.insert(row, input("Name: "))
     except EOFError:
         break
-if len(names) == 3:
-    names = ez.join(names[0], names[1], names[2])
+for i in names:
+    if len(names) == 3:
+        names = ez.join(i, i+1, i+2)
 print(names)
