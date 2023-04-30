@@ -15,10 +15,10 @@ print("Adieu, Adieu, to ", end="")
 if len(names) == 1:
     print(names)
 else:
-    for i in names:
-        if str(i) == max:
-            print("and", i)
+    for i in range(max):
+        if i == max:
+            print("and", names[i])
 
         else:
-            print(i, end="")
+            print(names[i], end="")
             print(", ", end="")
