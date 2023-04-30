@@ -12,5 +12,5 @@ while True:
         break
 for i in names:
     if len(names) == 3:
-        names = ez.join(i, i+1, i+2)
+        names = ez.join(f"{i}", f"{i + 1}", f"{i + 2}")
 print(names)
