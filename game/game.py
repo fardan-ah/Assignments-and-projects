@@ -35,7 +35,7 @@ def guessispos():
             pass
 
 # Print the output
-def print(tmp, choice):
+def print(choice, rand):
     if choice < tmp:
         print("Too small!")
         return 1
