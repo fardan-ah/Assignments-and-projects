@@ -36,10 +36,10 @@ def guessispos():
 
 # Print the output
 def prints(choice, rand):
-    if choice < rand:
+    if choice > rand:
         print("Too small!")
         return 1
-    elif choice > rand:
+    elif choice < rand:
         print("Too large!")
         return 1
     else:
