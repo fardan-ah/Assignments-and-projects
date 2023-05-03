@@ -41,7 +41,7 @@ def prints(choice, rand):
     elif choice < rand:
         print("Too large!")
         return 1
-    else:
+    elif choice == rand:
         print("Just right!")
         return 0
 
