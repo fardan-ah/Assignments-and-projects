@@ -19,7 +19,7 @@ def levelispos():
     while True:
         try:
             level = int(input("Level: "))
-            if abs(level):
+            if level.isdigit() and level > 0:
                 return level
         except ValueError:
             pass
@@ -30,7 +30,7 @@ def guessispos():
     while True:
         try:
             guess = int(input("Guess: "))
-            if abs(guess):
+            if guess.isdigit() and guess > 0:
                 return guess
         except ValueError:
             pass
