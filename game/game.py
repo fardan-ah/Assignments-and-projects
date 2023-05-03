@@ -3,9 +3,8 @@ from random import randint
 
 def main():
     level = levelispos()
-    rand_num = randint(1, level)
-
     while True:
+        rand_num = randint(1, level)
         guess = guessispos()
         if prints(rand_num, guess) == 1:
             pass
