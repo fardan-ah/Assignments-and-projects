@@ -1,8 +1,9 @@
 from random import randint
 
+level = levelispos()
+rand_num = randint(1, level)
 
 def main():
-    level = levelispos()
     while True:
         guess = guess()
         print(guess)
@@ -35,7 +36,6 @@ def guess():
 
 # Print the output
 def print(tmp):
-    rand_num = randint(1, level)
     if tmp < rand_num:
         print("Too small!")
         return 1
