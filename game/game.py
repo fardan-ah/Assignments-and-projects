@@ -7,7 +7,6 @@ def main():
 
     while True:
         guess = guessispos()
-        print(rand_num, guess)
         if print(rand_num, guess) == 1:
             pass
         else:
