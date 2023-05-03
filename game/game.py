@@ -2,12 +2,18 @@ from random import randint
 
 # Level should be positive
 def main():
+    level = level()
+    while True:
+        guess = guess()
+        
+
+
+def level():
     while True:
         try:
             level = int(input("Level: "))
-            if is_abs(level) == False:
-                pass
-            guess = guess()
+            if abs(level):
+                return level
         except ValueError:
             pass
 
