@@ -5,7 +5,12 @@ def main():
     level = level()
     while True:
         guess = guess()
-        
+        print()
+        if print() == 1:
+            pass
+        else:
+            break
+
 
 
 def level():
@@ -33,10 +38,13 @@ def guess():
 def print():
     if guess < rand_num:
         print("Too small!")
+        return 1
     elif guess > rand_num:
         print("Too large!")
+        return 1
     else:
         print("Just right!")
+        return 0
 
 # Is a positive integer
 def is_abs(string):
