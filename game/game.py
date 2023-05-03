@@ -5,7 +5,6 @@ def main():
     while True:
         try:
             level = int(input("Level: "))
-            
             if abs(level):
                 break
         except ValueError:
