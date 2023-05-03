@@ -1,6 +1,6 @@
 from random import randint
 
-# Level should be positive
+
 def main():
     level = level()
     while True:
@@ -12,7 +12,7 @@ def main():
             break
 
 
-
+# Level should be positive
 def level():
     while True:
         try:
