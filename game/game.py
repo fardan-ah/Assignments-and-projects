@@ -7,8 +7,8 @@ def main():
 
     while True:
         guess = guessispos()
-        print(rand_num)
-        if print(rand_num) == 1:
+        print(rand_num, guess)
+        if print(rand_num, guess) == 1:
             pass
         else:
             break
@@ -36,11 +36,11 @@ def guessispos():
             pass
 
 # Print the output
-def print(tmp):
-    if guess < tmp:
+def print(tmp, choice):
+    if choice < tmp:
         print("Too small!")
         return 1
-    elif guess > tmp:
+    elif choice > tmp:
         print("Too large!")
         return 1
     else:
