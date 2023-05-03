@@ -2,10 +2,10 @@ from random import randint
 
 
 def main():
-    level = level()
+    level = levelispos()
     while True:
         guess = guess()
-        print()
+        print(guess)
         if print() == 1:
             pass
         else:
@@ -13,7 +13,7 @@ def main():
 
 
 # Level should be positive
-def level():
+def levelispos():
     while True:
         try:
             level = int(input("Level: "))
@@ -22,7 +22,6 @@ def level():
         except ValueError:
             pass
 
-rand_num = randint(1, level)
 
 # Guess should be positive
 def guess():
@@ -35,20 +34,16 @@ def guess():
             pass
 
 # Print the output
-def print():
-    if guess < rand_num:
+def print(tmp):
+    rand_num = randint(1, level)
+    if tmp < rand_num:
         print("Too small!")
         return 1
-    elif guess > rand_num:
+    elif tmp > rand_num:
         print("Too large!")
         return 1
     else:
         print("Just right!")
         return 0
 
-# Is a positive integer
-def is_abs(string):
-    if abs(string):
-        True
-    else:
-        False
+main()
