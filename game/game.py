@@ -23,8 +23,6 @@ def levelispos():
                 return level
         except ValueError:
             pass
-        else:
-            pass
 
 
 # Guess should be positive
