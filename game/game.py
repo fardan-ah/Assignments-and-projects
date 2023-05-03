@@ -1,4 +1,5 @@
 from random import randint
+import sys
 
 
 def main():
@@ -9,7 +10,7 @@ def main():
         if prints(rand_num, guess) == 1:
             pass
         else:
-            break
+            sys.exit()
 
 
 # Level should be positive
