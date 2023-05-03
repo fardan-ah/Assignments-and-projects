@@ -5,20 +5,21 @@ def main():
     while True:
         try:
             level = int(input("Level: "))
-            if abs(level):
-                break
+            if is_abs(level) == False:
+                pass
+            guess = guess()
         except ValueError:
             pass
 
 rand_num = randint(1, level)
 
 # Guess should be positive
-def guess(str):
+def guess():
     while True:
         try:
             guess = int(input("Guess: "))
             if abs(guess):
-                break
+                return guess
         except ValueError:
             pass
 
@@ -30,3 +31,10 @@ def print():
         print("Too large!")
     else:
         print("Just right!")
+
+# Is a positive integer
+def is_abs(string):
+    if abs(string):
+        True
+    else:
+        False
