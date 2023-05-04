@@ -9,7 +9,7 @@ def main():
     score = 0
     error = 0
     level = get_level()
-    for _ in range(11):
+    for _ in range(10):
         try:
             x, y = generate_integer(level)
 
