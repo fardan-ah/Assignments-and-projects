@@ -26,6 +26,7 @@ def main():
                 if error == 3:
                     error = error - error
                     print(f"{x} + {y} = {x + y}")
+                    break
         except ValueError:
             pass
     print(f"Score: {score}")
