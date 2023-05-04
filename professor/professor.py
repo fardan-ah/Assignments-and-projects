@@ -10,14 +10,17 @@ def main():
     error = 0
     level = get_level()
     for _ in range(10):
-        x, y = generate_integer(level)
-        answer = int(input(f"{x} + {y} = "))
-        if answer == x + y:
-            score += 1
-            error = error - error
-        else:
-            error += 1
-            print("EEE")
+        try:
+            x, y = generate_integer(level)
+            answer = int(input(f"{x} + {y} = "))
+            if answer == x + y:
+                score += 1
+                error = error - error
+            else:
+                error += 1
+                print("EEE")
+        except ValueError:
+            pass
     print(score)
 
 
