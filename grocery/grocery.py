@@ -9,10 +9,11 @@ while True:
     except EOFError:
         print()
         break
+    # Iterate value for already existing item
     if item in grocery:
         grocery[item] += 1
     else:
-        #item and value
+        #item and value for new items
         grocery[item] = 1
 for i in sorted(grocery):
     print(grocery[i], i, sep= " ")
