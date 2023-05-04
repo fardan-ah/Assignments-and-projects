@@ -23,7 +23,7 @@ def main():
                     print("EEE")
                 if error == 3:
                     error = error - error
-                    print(x + y)
+                    print(f"{x} + {y} = {x + y}")
         except ValueError:
             pass
     print(f"Score: {score}")
