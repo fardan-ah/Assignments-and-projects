@@ -8,10 +8,10 @@ from random import randint
 def main():
     score = 0
     error = 0
+    level = get_level()
     for _ in range(10):
-        level = get_level()
         x, y = generate_integer(level)
-        answer = input(f"{x} + {y} = ")
+        answer = int(input(f"{x} + {y} = "))
         if answer == x + y:
             score += 1
             error = error - error
