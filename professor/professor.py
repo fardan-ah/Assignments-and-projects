@@ -9,9 +9,11 @@ def main():
     score = 0
     error = 0
     level = get_level()
-    for _ in range(10):
+    for _ in range(11):
         try:
             x, y = generate_integer(level)
+
+            # Prompt same question for incorrect answer
             while True:
                 answer = int(input(f"{x} + {y} = "))
                 if answer == x + y:
