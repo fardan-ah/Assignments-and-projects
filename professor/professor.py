@@ -6,9 +6,15 @@ from random import randint
 
 
 def main():
-    level = get_level()
-    x, y = generate_integer(level)
-    answer = input(f"{x} + {y} = ")
+    score = 0
+    for _ in range(10):
+        level = get_level()
+        x, y = generate_integer(level)
+        answer = input(f"{x} + {y} = ")
+        if answer == x + y:
+            score += 1
+        else:
+            print("EEE")
 
 
 def get_level():
@@ -26,9 +32,9 @@ def generate_integer(level):
     if level == 1:
         return randint(0, 9), randint(0, 9)
     elif level == 2:
-        return  = randint(10, 99), randint(10, 99)
+        return randint(10, 99), randint(10, 99)
     elif level == 3:
-        return  = randint(100, 999), randint(100, 999)
+        return randint(100, 999), randint(100, 999)
 
 
 if __name__ == "__main__":
