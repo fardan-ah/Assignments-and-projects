@@ -10,8 +10,7 @@ def main():
     error = 0
     for _ in range(10):
         level = get_level()
-        x = generate_integer(level)
-        y = generate_integer(level)
+        x, y = generate_integer(level)
         answer = input(f"{x} + {y} = ")
         if answer == x + y:
             score += 1
@@ -27,7 +26,7 @@ def get_level():
         try:
             l = int(input("Level: "))
             if l in [1, 2, 3]:
-                break
+                return l
             else:
                 pass
         except ValueError:
@@ -35,11 +34,11 @@ def get_level():
 
 def generate_integer(level):
     if level == 1:
-        return randint(0, 9)
+        return randint(0, 9), randint(0, 9)
     elif level == 2:
-        return randint(10, 99)
+        return randint(10, 99), randint(10, 99)
     elif level == 3:
-        return randint(100, 999)
+        return randint(100, 999), randint(100, 999)
 
 
 if __name__ == "__main__":
