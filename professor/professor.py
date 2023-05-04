@@ -16,9 +16,12 @@ def main():
             if answer == x + y:
                 score += 1
                 error = error - error
-            else:
+            elif answer != x + y:
                 error += 1
                 print("EEE")
+            if error == 3:
+                error = error - error
+                print(answer)
         except ValueError:
             pass
     print(f"Score: {score}")
