@@ -21,7 +21,7 @@ def main():
                 print("EEE")
         except ValueError:
             pass
-    print(score)
+    print(f"Score: {score}")
 
 
 def get_level():
