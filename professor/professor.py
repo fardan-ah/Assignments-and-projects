@@ -12,16 +12,18 @@ def main():
     for _ in range(10):
         try:
             x, y = generate_integer(level)
-            answer = int(input(f"{x} + {y} = "))
-            if answer == x + y:
-                score += 1
-                error = error - error
-            elif answer != x + y:
-                error += 1
-                print("EEE")
-            if error == 3:
-                error = error - error
-                print(answer)
+            while True:
+                answer = int(input(f"{x} + {y} = "))
+                if answer == x + y:
+                    score += 1
+                    error = error - error
+                    break
+                elif answer != x + y:
+                    error += 1
+                    print("EEE")
+                if error == 3:
+                    error = error - error
+                    print(answer)
         except ValueError:
             pass
     print(f"Score: {score}")
