@@ -8,7 +8,7 @@ from random import randint
 def main():
     level = get_level()
     x, y = generate_integer(level)
-    
+    answer = input(f"{x} + {y} = ")
 
 
 def get_level():
