@@ -1,8 +1,7 @@
-import sys
 def main():
      text = shorten(input("Input: "))
      print(*text, sep="")
-     sys.exit(0)
+
 
 def shorten(word):
     shorten = []
