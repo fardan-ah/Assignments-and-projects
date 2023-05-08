@@ -7,7 +7,7 @@ def shorten(word):
     for i in word:
         if (i.lower() or i.upper()) not in ["a", "e", "i", "o", "u"]:
                 shorten += i
-    return shorten
+    return join(shorten)
 
 
 if __name__ == "__main__":
