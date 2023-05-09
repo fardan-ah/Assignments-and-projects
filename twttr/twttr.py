@@ -1,14 +1,15 @@
 def main():
      text = shorten(input("Input: "))
-     print(*text, sep="")
+     print(text)
 
 
 def shorten(word):
-    shorten = []
+    list = []
+    shorten = " "
     for i in word:
         if (i.lower() or i.upper()) not in ["a", "e", "i", "o", "u"]:
-                shorten += i
-    return shorten
+                list += i
+    return shorten.join(list)
 
 
 if __name__ == "__main__":
