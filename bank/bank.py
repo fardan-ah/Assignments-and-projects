@@ -1,9 +1,10 @@
 def main():
-    greet = input("Greeting: ").lower().strip()
+    greet = input("Greeting: ")
     print(value(greet))
 
 
 def value(greeting):
+    greeting = greeting.lower().strip()
     if "hello" in greeting:
         return "$0"
     elif "h" in greeting[0]:
