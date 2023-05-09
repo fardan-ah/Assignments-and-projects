@@ -12,10 +12,10 @@ def test_novowels():
 
 
 def test_uppercase():
-    assert shorten("Bnk") == ['B', 'n','k']
-    assert shorten("cS50") == ['c', 'S','5','0']
+    assert shorten("Bnk") == "Bnk"
+    assert shorten("cS50") == "cS50"
 
 
 def test_lowercase():
-    assert shorten("KNIght") == ['K', 'N','I', 'g', 'h', 't']
-    assert shorten("fooTBALL") == ['f', 'o','o','T', 'B'. 'A', 'L', 'L']
+    assert shorten("KNIght") == "KNght"
+    assert shorten("fooTBALL") == "fTBLL"
