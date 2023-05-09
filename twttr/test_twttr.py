@@ -22,4 +22,4 @@ def test_lowercase():
 
 
 def test_punctuation():
-    assert shorten("hello world!") == "hll wrld"
+    assert shorten("hello world!") == "hll wrld!"
