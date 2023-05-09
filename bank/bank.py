@@ -4,7 +4,7 @@ def main():
 
 
 def value(greeting):
-    greeting = greeting.lower().strip()
+    greeting = greeting.lower()
     if "hello" in greeting:
         return "$0"
     elif "h" in greeting[0]:
