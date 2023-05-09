@@ -5,7 +5,7 @@ def main():
 
 def shorten(word):
     list = []
-    shorten = " "
+    shorten = ""
     for i in word:
         if (i.lower() or i.upper()) not in ["a", "e", "i", "o", "u"]:
                 list += i
