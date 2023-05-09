@@ -19,3 +19,7 @@ def test_uppercase():
 def test_lowercase():
     assert shorten("KNIght") == "KNght"
     assert shorten("fooTBALL") == "fTBLL"
+
+
+def test_punctuation():
+    assert shorten("hello world!") == "hll wrld"
