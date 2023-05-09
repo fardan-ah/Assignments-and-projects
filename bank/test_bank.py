@@ -9,7 +9,7 @@ def test_bank():
 
 def test_cases():
     assert value("Wassup") == "$100"
-    assert value("waZZa") == "$100"
+    assert value("WaZZa") == "$100"
 
 
 def test_phrase():
