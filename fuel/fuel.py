@@ -14,7 +14,10 @@ def convert(fraction):
     while True:
         try:
             x, y = fraction.split("/")
-            return round((int(x)/int(y)) * 100)
+            if int(x) > int(y):
+                pass
+            else:
+                return round((int(x)/int(y)) * 100)
         except(ValueError, ZeroDivisionError, NameError):
             pass
 
