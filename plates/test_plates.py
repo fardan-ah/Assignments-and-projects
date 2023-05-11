@@ -6,6 +6,7 @@ def test_alphanumerics():
 
 def test_isvalid():
     assert is_valid("H") == False
+    assert is_valid("PI3.14") == False
 
 
 def test_length():
