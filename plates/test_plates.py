@@ -4,7 +4,8 @@ from plates import is_valid
 def test_alphanumerics():
     assert is_valid("CS50!") == False
 
-#
+def test_isvalid():
+    assert is_valid("H") == False
 
 
 def test_length():
