@@ -2,7 +2,7 @@ from plates import is_valid
 
 
 def test_first_letter():
-    is_valid("1S50") == True
+    is_valid("1S50") == False
     is_valid("3nglish") == True
 
 
