@@ -14,7 +14,7 @@ def test_length():
 
 
 def test_digits():
-    assert is_valid("hell0w0rld") == False
+    assert is_valid("CS50p") == False
 
 
 def test_zero():
