@@ -9,6 +9,7 @@ def test_alphanumerics():
     assert is_valid("CS50!") == False
 
 def test_isvalid():
+    assert is_valid("ECTO88") == True
     assert is_valid("H") == False
     assert is_valid("PI3.14") == False
 
