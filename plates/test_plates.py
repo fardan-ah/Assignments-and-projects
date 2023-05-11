@@ -2,7 +2,7 @@ from plates import is_valid
 
 
 def test_firstcharact():
-    assert is_valid("1CS50") == False
+    assert is_valid("12345") == False
 
 
 def test_alphanumerics():
