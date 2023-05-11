@@ -9,9 +9,9 @@ def test_bank():
 
 def test_cases():
     assert value("Wassup") == 100
-    assert value("WaZZa") == "$100
+    assert value("WaZZa") == 100
 
 
 def test_phrase():
-    assert value("Hi my name is cs50") == "$20
-    assert value("Welcome to our house") == "$100
+    assert value("Hi my name is cs50") == 20
+    assert value("Welcome to our house") == 100
