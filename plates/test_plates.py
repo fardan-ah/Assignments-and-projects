@@ -2,9 +2,9 @@ from plates import is_valid
 
 
 def test_firstcharact():
-    assert is_valid("1mash") == False
+    assert is_valid("1CS50") == False
 
-    
+
 def test_alphanumerics():
     assert is_valid("CS50!") == False
 
