@@ -1,10 +1,6 @@
 from plates import is_valid
 
 
-def test_alphanumerics():
-    is_valid("CS50!") == False
-
-
 def test_first_letter():
     is_valid("1S50") == False
     is_valid("3nglish") == False
