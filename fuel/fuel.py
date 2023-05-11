@@ -11,16 +11,16 @@ def main():
 
 # Converts the given string into a fraction
 def convert(fraction):
-while True:
-    try:
-        x, y = fraction.split("/")
-        if int(x) > int(y):
-            tmp += 1
-        return round((int(x)/int(y)) * 100)
-    except(ValueError, ZeroDivisionError, NameError):
-        pass
-    else:
-        break
+    while True:
+        try:
+            x, y = fraction.split("/")
+            if int(x) > int(y):
+                tmp += 1
+            return round((int(x)/int(y)) * 100)
+        except(ValueError, ZeroDivisionError, NameError):
+            pass
+        else:
+            break
 
 
 # Gives the result for the provided percentage
