@@ -16,7 +16,7 @@ while True:
         x, y = fraction.split("/")
         if int(x) > int(y):
             tmp += 1
-        percentage = round((int(x)/int(y)) * 100)
+        return round((int(x)/int(y)) * 100)
     except(ValueError, ZeroDivisionError, NameError):
         pass
     else:
@@ -30,7 +30,7 @@ def gauge(percentage):
     elif percentage == 99 or percentage == 100:
         return "F"
     else:
-        return f"{percentage}%"
+        return f"{percentage}"
 
 
 if __name__ == "__main__":
