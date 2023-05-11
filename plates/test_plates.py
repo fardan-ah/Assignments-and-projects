@@ -2,7 +2,7 @@ from plates import is_valid, is_valid_alpha, is_valid_nums
 
 
 def test_alphanumerics():
-    is valid("CS50!") == False
+    is_valid("CS50!") == False
 
 
 def test_first_letter():
