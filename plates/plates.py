@@ -52,5 +52,5 @@ def is_valid_nums(str):
 
 
 
-
-main()
+if __name__ == "__main__":
+    main()
