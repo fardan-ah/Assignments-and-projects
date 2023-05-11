@@ -1,13 +1,13 @@
-from plates import is_valid, is_valid_alpha, is_valid_nums
+from plates import is_valid
 
 
-#def test_alphanumerics():
-  #  is_valid("CS50!") == False
+def test_alphanumerics():
+    is_valid("CS50!") == False
 
 
 def test_first_letter():
-    is_valid_alpha("1S50") == False
-    is_valid_alpha("3nglish") == False
+    is_valid("1S50") == False
+    is_valid("3nglish") == False
 
 
 def test_length():
@@ -15,8 +15,8 @@ def test_length():
 
 
 def test_digits():
-    is_valid_nums("hell0w0rld") == False
+    is_valid("hell0w0rld") == False
 
 
 def test_zero():
-    is_valid_nums("CS05") == False
+    is_valid("CS05") == False
