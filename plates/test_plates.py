@@ -2,17 +2,17 @@ from plates import is_valid
 
 
 def test_first_letter():
-    is_valid("1S50") == False
-    is_valid("3nglish") == True
+    assert is_valid("1S50") == False
+    assert is_valid("3nglish") == True
 
 
 def test_length():
-    is_valid("helloworld") == True
+    assert is_valid("helloworld") == True
 
 
 def test_digits():
-    is_valid("hell0w0rld") == True
+    assert is_valid("hell0w0rld") == True
 
 
 def test_zero():
-    is_valid("CS05") == True
+    assert is_valid("CS05") == True
