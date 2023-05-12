@@ -4,9 +4,9 @@ import pytest
 
 def test_exceptions():
     with pytest.raises(ValueError):
-        1 / 0
+        convert("cat/dog")
     with pytest.raises(ZeroDivisionError):
-        1 / 0
+        convert("1/0")
 
 
 def test_empty():
