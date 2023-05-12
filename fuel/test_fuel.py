@@ -3,7 +3,9 @@ import pytest
 
 
 def test_exceptions():
-    with pytest.raises(ValueError) or pytest.raises(ZeroDivisionError):
+    with pytest.raises(ValueError):
+        1 / 0
+    with pytest.raises(ZeroDivisionError):
         1 / 0
 
 
