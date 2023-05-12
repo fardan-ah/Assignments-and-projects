@@ -3,10 +3,12 @@ import pytest
 
 
 def test_exceptions():
+    convert("cat/dog")
+    convert("1/0")
     with pytest.raises(ValueError):
         1/0
     with pytest.raises(ZeroDivisionError):
-        "1/0"
+        1/0
 
 
 def test_empty():
