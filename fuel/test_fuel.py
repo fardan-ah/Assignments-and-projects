@@ -4,7 +4,7 @@ import pytest
 
 def test_exceptions():
     with pytest.raises(ValueError):
-        "cat/dog"
+        1/0
     with pytest.raises(ZeroDivisionError):
         "1/0"
 
