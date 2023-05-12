@@ -4,7 +4,7 @@ import pytest
 
 def test_exceptions():
     with pytest.raises(ValueError) or pytest.raises(ZeroDivisionError):
-        1/0
+        1 / 0
 
 
 def test_empty():
