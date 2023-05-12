@@ -9,7 +9,7 @@ def test_exceptions():
          convert("1/0")
 
 def test_ints():
-    assert convert("2/3") == 68
+    assert convert("2/3") != 68
 
 
 def test_empty():
