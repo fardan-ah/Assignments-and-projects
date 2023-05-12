@@ -1,5 +1,19 @@
 from fuel import convert, gauge
+import pytest
 
 
 def test_exceptions():
-    assert
+    with pytest.raises(ValueError) or pytest.raises(ZeroDivisionError):
+        1/0
+
+
+def test_empty():
+    assert gauge(1) == "E"
+
+
+def test_print_mistakes():
+    assert gauge(67) == "67%"
+
+
+def test_full():
+    assert gauge(99) == "F"
