@@ -4,11 +4,12 @@ import pytest
 
 def test_exceptions():
     with pytest.raises(ValueError):
-         assert convert("cat/dog")
+         convert("cat/dog")
     with pytest.raises(ZeroDivisionError):
-         assert convert("1/0")
+         convert("1/0")
 
-
+def test_ints():
+    assert convert("2/3") == 68
 
 
 def test_empty():
