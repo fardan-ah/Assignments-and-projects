@@ -1,0 +1,11 @@
+def check_commands():
+    # checks for the command lines
+    if len(sys.argv) == 1:
+        print("Too few command-line arguments")
+        return False
+    elif len(sys.argv) > 2:
+        print("Too many command-line arguments")
+        return False
+    elif not (sys.argv[1].endswith(".csv")):
+        print("Not a Python file")
+        return False
