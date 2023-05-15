@@ -8,13 +8,13 @@ def main():
 
 def check_commands():
     #checks for the command lines
-    if len(sys.argv()) == 1:
+    if len(sys.argv) == 1:
         print("Too few command-line arguments")
         return False
-    elif len(sys.argv()) > 2:
+    elif len(sys.argv) > 2:
         print("Too many command-line arguments")
         return False
-    elif len(sys.argv()) == 2 and sys.argv().endswith(".py"):
+    elif len(sys.argv) == 2 and sys.argv().endswith(".py"):
         return True
 
 main()
