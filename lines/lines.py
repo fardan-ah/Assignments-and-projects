@@ -1,9 +1,10 @@
 import sys
 def main():
     if check_commands() == True:
-        sys.exit(1)
-    elif check_commands() == False:
         sys.exit(0)
+    elif check_commands() == False:
+        print("HI")
+        sys.exit(1)
 
 
 def check_commands():
