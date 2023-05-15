@@ -25,7 +25,8 @@ def check_commands():
     elif len(sys.argv) > 2:
         print("Too many command-line arguments")
         return False
-    elif 
+    elif not(sys.argv[1].endswith(".py")):
+        return False
 
 
 main()
