@@ -9,8 +9,6 @@ def main():
         for i in file:
             i = i.lstrip()
             if i != "" and i != "#":
-                pass
-            else:
                 line_count += 1
 
     print(line_count)
