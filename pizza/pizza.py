@@ -1,3 +1,13 @@
+import sys
+
+
+def main():
+    if check_commands() == False:
+        sys.exit(1)
+
+    
+
+
 def check_commands():
     # checks for the command lines
     if len(sys.argv) == 1:
