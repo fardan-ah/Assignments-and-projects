@@ -1,4 +1,5 @@
-#Checks for even and odd
+# Checks for even and odd
+
 
 def main():
     x = int(input("Number: "))
