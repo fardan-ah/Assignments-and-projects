@@ -26,6 +26,7 @@ def check_commands():
         print("Too many command-line arguments")
         return False
     elif not(sys.argv[1].endswith(".py")):
+        print("Not a Python file")
         return False
 
 
