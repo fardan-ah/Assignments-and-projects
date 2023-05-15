@@ -1,6 +1,7 @@
 import sys
 def main():
     if check_commands() == True:
+        print("Hello")
         sys.exit(0)
     elif check_commands() == False:
         print("HI")
@@ -15,7 +16,7 @@ def check_commands():
     elif len(sys.argv) > 2:
         print("Too many command-line arguments")
         return False
-    elif len(sys.argv) == 2 and sys.argv().endswith(".py"):
+    elif len(sys.argv) == 2 and sys.argv[1].endswith(".py"):
         return True
 
 main()
