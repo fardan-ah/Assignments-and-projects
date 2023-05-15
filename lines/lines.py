@@ -8,7 +8,7 @@ def main():
     with open(sys.argv[1], "r") as file:
         for i in file:
             i = i.lstrip()
-            if i != "" and i != "#":
+            if i != "" and i[0] not in ["#"]:
                 line_count += 1
 
     print(line_count)
