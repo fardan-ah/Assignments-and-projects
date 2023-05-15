@@ -3,7 +3,7 @@ import sys
 
 def main():
     if check_commands() == False:
-            sys.exit
+            sys.exit(1)
     line_count = 0
     try:
         with open(sys.argv[1], "r") as file:
@@ -14,7 +14,7 @@ def main():
         print(line_count)
     except FileNotFoundError:
         print("File does not exist")
-        sys.exit
+        sys.exit(1)
 
 
 def check_commands():
