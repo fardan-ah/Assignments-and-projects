@@ -7,7 +7,7 @@ def main():
     line_count = 0
     with open(sys.argv[1], "r") as file:
         for i in file:
-            if i[0] not in ["#"]:
+            if i[0] not in ["#"] and i != " ":
                 line_count += 1
     print(line_count)
 
