@@ -1,11 +1,16 @@
+from tabulate import tabulate
 import sys
 
 
 def main():
     if check_commands() == False:
         sys.exit(1)
-
-    
+    try:
+        with open(sys.argv[1]) as file:
+            print(tabulate[file])
+    except FileNotFoundError:
+        print("File does not exist")
+        sys.exit(1)
 
 
 def check_commands():
