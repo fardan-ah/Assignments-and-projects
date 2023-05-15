@@ -1,5 +1,6 @@
 from tabulate import tabulate
 import sys
+import csv
 
 
 def main():
@@ -7,6 +8,7 @@ def main():
         sys.exit(1)
     try:
         with open(sys.argv[1], "r") as file:
+            reader = csv.reader(file)
             print(tabulate[file])
     except FileNotFoundError:
         print("File does not exist")
@@ -24,3 +26,5 @@ def check_commands():
     elif not (sys.argv[1].endswith(".csv")):
         print("Not a Python file")
         return False
+
+main()
