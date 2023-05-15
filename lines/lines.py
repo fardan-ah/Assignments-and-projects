@@ -2,16 +2,18 @@ import sys
 
 
 def main():
-    if check_commands() == False:
-        sys.exit(0)
-    line_count = 0
-    with open(sys.argv[1], "r") as file:
-        for i in file:
-            i = i.lstrip()
-            if i != "" and i[0] not in ["#"]:
-                line_count += 1
-
-    print(line_count)
+    try:
+        if check_commands() == False:
+            sys.exit(0)
+        line_count = 0
+        with open(sys.argv[1], "r") as file:
+            for i in file:
+                i = i.lstrip()
+                if i != "" and i[0] not in ["#"]:
+                    line_count += 1
+        print(line_count)
+    except FileNotFoundError:
+        print("File does not exist")
 
 
 def check_commands():
