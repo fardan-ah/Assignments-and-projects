@@ -3,7 +3,7 @@ import sys
 
 def main():
     if check_commands() == False:
-            sys.exit(1)
+        sys.exit(1)
     line_count = 0
     try:
         with open(sys.argv[1], "r") as file:
@@ -25,7 +25,7 @@ def check_commands():
     elif len(sys.argv) > 2:
         print("Too many command-line arguments")
         return False
-    elif not(sys.argv[1].endswith(".py")):
+    elif not (sys.argv[1].endswith(".py")):
         print("Not a Python file")
         return False
 
