@@ -4,6 +4,8 @@ import sys
 def main():
     if check_commands() == True:
         sys.exit(0)
+    with open(sys.argv[1], "r") as file:
+        
 
 
 def check_commands():
