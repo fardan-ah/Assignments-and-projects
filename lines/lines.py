@@ -29,6 +29,7 @@ def check_commands():
         return True
     else:
         print("Not a Python file")
+        return False
 
 
 main()
