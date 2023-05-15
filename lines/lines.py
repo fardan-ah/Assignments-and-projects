@@ -2,10 +2,10 @@ import sys
 
 
 def main():
-    try:
-        if check_commands() == False:
+    if check_commands() == False:
             sys.exit
         line_count = 0
+    try:
         with open(sys.argv[1], "r") as file:
             for i in file:
                 i = i.lstrip()
