@@ -2,10 +2,14 @@ import sys
 
 
 def main():
-    if check_commands() == True:
+    if check_commands() == False:
         sys.exit(0)
+    line_count = 0
     with open(sys.argv[1], "r") as file:
-        
+        for i in file:
+            if i[0] != " " and i[0] != "#":
+                line_count += 1
+    print(line_count)
 
 
 def check_commands():
