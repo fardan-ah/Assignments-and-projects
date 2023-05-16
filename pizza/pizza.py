@@ -7,9 +7,10 @@ def main():
     if check_commands() == False:
         sys.exit(1)
     try:
+        menu = []
         with open(sys.argv[1], "r") as file:
-            reader = csv.reader(file)
-            print(tabulate[file])
+            menu = menu.append(csv.reader(file))
+            print(tabulate[menu])
     except FileNotFoundError:
         print("File does not exist")
         sys.exit(1)
