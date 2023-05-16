@@ -11,7 +11,7 @@ def main():
         with open(sys.argv[1], "r") as file:
             reader = csv.reader(file)
             for row in reader:
-                print(tabulate[row])
+                print(tabulate(row))
 
     except FileNotFoundError:
         print("File does not exist")
