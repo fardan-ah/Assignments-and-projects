@@ -12,7 +12,7 @@ def main():
             reader = csv.reader(file)
             for row in reader:
                 menu.append[{row[0], row[1], row[2]}]
-            print(tabulate[menu])
+            print(menu)
     except FileNotFoundError:
         print("File does not exist")
         sys.exit(1)
