@@ -10,6 +10,7 @@ def main():
         with open(sys.argv[1], "r") as file:
             reader = csv.reader(file)
             print(tabulate(reader, tablefmt = "grid"))
+            print()
 
     except FileNotFoundError:
         print("File does not exist")
