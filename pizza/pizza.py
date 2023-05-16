@@ -17,7 +17,7 @@ def main():
 
 
 def check_commands():
-    # checks for the command lines
+    # checks for the command line
     if len(sys.argv) == 1:
         print("Too few command-line arguments")
         return False
