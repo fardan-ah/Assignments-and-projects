@@ -13,6 +13,7 @@ def main():
             for row in reader:
                 menu.append["Regular Pizza": row["Regular Pizza"], "Small": row["Small"], "Large": row["Large"]]
             print(menu)
+            
     except FileNotFoundError:
         print("File does not exist")
         sys.exit(1)
