@@ -7,10 +7,11 @@ def main():
         sys.exit(1)
     tmp_list = []
     try:
-        with open(sys.argv[1], r) as file
-        reader = csv.DictReader(sys.argv[1])
-        for row in reader:
-            tmp_list.append({"name": row["name"], "house": row["house"]})
+        with open(sys.argv[1], "r") as file:
+            reader = csv.DictReader(sys.argv[1])
+            for row in reader:
+                tmp_list.append({"name": row["name"], "house": row["house"]})
+                print(tmp_list)
 
     except FileNotFoundError:
         print("Could not read invalid_file.csv")
@@ -27,3 +28,5 @@ def check_commands():
     elif len(sys.argv) > 2:
         print("Too many command-line arguments")
         return False
+
+main()
