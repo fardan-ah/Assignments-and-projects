@@ -9,7 +9,7 @@ def main():
     try:
         with open(sys.argv[1], "r") as file:
             reader = csv.reader(file)
-            print(tabulate(reader, tablefmt = "outline"))
+            print(tabulate(reader, headers = "firstrow", tablefmt = "grid"))
 
     except FileNotFoundError:
         print("File does not exist")
