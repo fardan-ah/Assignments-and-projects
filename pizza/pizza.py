@@ -9,7 +9,7 @@ def main():
     try:
         menu = []
         with open(sys.argv[1], "r") as file:
-            menu = menu.append(csv.reader(file))
+            reader = csv.reader(file)
             print(tabulate[menu])
     except FileNotFoundError:
         print("File does not exist")
