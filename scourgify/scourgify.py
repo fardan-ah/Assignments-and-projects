@@ -11,7 +11,7 @@ def main():
             reader = csv.DictReader(file)
             for row in reader:
                 last , first = row["name"].split(",")
-                row.append(row["name"]: first)
+                row.append("name": first)
                 tmp_list.append(row)
 
     except FileNotFoundError:
