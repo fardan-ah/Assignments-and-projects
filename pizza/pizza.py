@@ -7,11 +7,9 @@ def main():
     if check_commands() == False:
         sys.exit(1)
     try:
-        menu = []
         with open(sys.argv[1], "r") as file:
-            reader = csv.DictReader(file)
-            for row in reader:
-                print(tabulate.tabulate(row, tablefmt = "grid"))
+            reader = csv.reader(file)
+            print(tabulate.tabulate(reader, tablefmt = "grid"))
 
     except FileNotFoundError:
         print("File does not exist")
