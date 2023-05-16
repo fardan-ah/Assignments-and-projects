@@ -10,7 +10,8 @@ def main():
         with open(sys.argv[1], "r") as file:
             reader = csv.DictReader(file)
             for row in reader:
-                row.append("last", "first" = row["name"].split(","))
+                last , first = row["name"].split(",")
+                row.append("name": first)
                 tmp_list.append(row)
 
     except FileNotFoundError:
