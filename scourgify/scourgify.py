@@ -8,6 +8,8 @@ def main():
     try:
         with open(sys.argv[1], r) as file
         reader = csv.DictReader(sys.argv[1])
+        for row in reader:
+            
     except FileNotFoundError:
         print("Could not read invalid_file.csv")
         sys.exit(1)
