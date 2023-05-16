@@ -8,7 +8,7 @@ def main():
     tmp_list = []
     try:
         with open(sys.argv[1], "r") as file:
-            reader = csv.reader(sys.argv[1])
+            reader = csv.DictReader(file)
             for row in reader:
                 tmp_list.append(row)
 
