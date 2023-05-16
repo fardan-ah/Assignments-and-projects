@@ -1,4 +1,4 @@
-from tabulate import tabulate
+import tabulate
 import sys
 import csv
 
@@ -11,7 +11,7 @@ def main():
         with open(sys.argv[1], "r") as file:
             reader = csv.reader(file)
             for row in reader:
-                print(tabulate(row))
+                print(tabulate.grid(row))
 
     except FileNotFoundError:
         print("File does not exist")
