@@ -9,11 +9,10 @@ def main():
     try:
         menu = []
         with open(sys.argv[1], "r") as file:
-            reader = csv.DictReader(file)
+            reader = csv.reader(file)
             for row in reader:
-                menu.append["Regular Pizza": row["Regular Pizza"], "Small": row["Small"], "Large": row["Large"]]
-            print(menu)
-            
+                print(tabulate[row])
+
     except FileNotFoundError:
         print("File does not exist")
         sys.exit(1)
