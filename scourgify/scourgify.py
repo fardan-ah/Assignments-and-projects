@@ -11,7 +11,6 @@ def main():
             reader = csv.DictReader(sys.argv[1])
             for row in reader:
                 tmp_list.append(row)
-                print(tmp_list)
 
     except FileNotFoundError:
         print("Could not read invalid_file.csv")
