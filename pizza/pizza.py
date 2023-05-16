@@ -9,9 +9,9 @@ def main():
     try:
         menu = []
         with open(sys.argv[1], "r") as file:
-            reader = csv.reader(file)
+            reader = csv.DictReader(file)
             for row in reader:
-                menu.append[{row[0], row[1], row[2]}]
+                menu.append[{""row[0], row[1], row[2]}]
             print(menu)
     except FileNotFoundError:
         print("File does not exist")
