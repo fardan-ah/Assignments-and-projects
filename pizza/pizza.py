@@ -11,7 +11,7 @@ def main():
         with open(sys.argv[1], "r") as file:
             reader = csv.reader(file)
             for row in reader:
-                menu.append[{"pizza": row[0], "small": row[1], "large": row[2]}]
+                menu.append["pizza": row[0], "small": row[1], "large": row[2]]
             print(menu)
     except FileNotFoundError:
         print("File does not exist")
