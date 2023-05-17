@@ -16,6 +16,7 @@ def main():
                     writer = csv.DictWriter(file, fieldnames=["first", "last", "house"], doublequote=True)
                     tmp_dict = {"first": first, "last": last, "house": row["house"]}
                     writer.writerow(tmp_dict)
+        
         sys.exit(0)
 
     except FileNotFoundError:
