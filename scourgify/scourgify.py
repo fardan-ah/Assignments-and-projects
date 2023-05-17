@@ -16,9 +16,7 @@ def main():
                     writer = csv.DictWriter(file, fieldnames=["first", "last", "house"])
                     tmp_dict = {"first": first, "last": last, "house": row["house"]}
                     writer.writerow(tmp_dict)
-
-
-                #tmp_list.append(tmp_dict)
+        sys.exit(0)
 
     except FileNotFoundError:
         print("Could not read invalid_file.csv")
@@ -29,10 +27,10 @@ def main():
 
 def check_commands():
     # checks for the command line
-    if len(sys.argv) == 1:
+    if len(sys.argv) < 3:
         print("Too few command-line arguments")
         return False
-    elif len(sys.argv) > 2:
+    elif len(sys.argv) > 3:
         print("Too many command-line arguments")
         return False
 
