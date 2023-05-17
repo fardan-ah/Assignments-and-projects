@@ -14,7 +14,7 @@ def main():
                 last, first = row["name"].split(",")
                 with open("after.csv", "a") as file:
                     writer = csv.DictWriter(
-                        file, fieldnames=["first", "last", "house"], doublequote=True
+                        file, fieldnames=["first", "last", "house"], quotechar="'"
                     )
                     tmp_dict = {"first": first, "last": last, "house": row["house"]}
                     # Print headers
