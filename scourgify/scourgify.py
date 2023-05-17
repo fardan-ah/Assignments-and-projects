@@ -13,9 +13,9 @@ def main():
             for row in reader:
                 last, first = row["name"].split(",")
                 with open("after.csv", "a") as file:
-                    writer = csv.DictWriter(file,fieldnames="first", "last", "house")
+                    writer = csv.DictWriter(file, fieldnames=["first", "last", "house"])
                     writer.writerow("first": first, "last": last, house: row["house"])
-                    
+
                 #tmp_dict = {"first": first, "last": last, "house": row["house"]}
                 #tmp_list.append(tmp_dict)
 
