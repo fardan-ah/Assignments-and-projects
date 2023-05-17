@@ -12,7 +12,7 @@ def main():
             reader = csv.DictReader(file)
             for row in reader:
                 last, first = row["name"].split(",")
-                with open("after.csv", "a") as file:
+                with open(sys.argv[2], "a") as file:
                     writer = csv.DictWriter(
                         file, fieldnames=["first", "last", "house"], quotechar="'"
                     )
@@ -32,10 +32,10 @@ def main():
 
 def check_commands():
     # checks for the command line
-    if len(sys.argv) < 2:
+    if len(sys.argv) < 3:
         print("Too few command-line arguments")
         return False
-    elif len(sys.argv) > 2:
+    elif len(sys.argv) > 3:
         print("Too many command-line arguments")
         return False
 
