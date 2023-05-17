@@ -5,14 +5,14 @@ import csv
 def main():
     if check_commands() == False:
         sys.exit(1)
+        
     tmp_list = []
     try:
         with open(sys.argv[1], "r") as file:
             reader = csv.DictReader(file)
             for row in reader:
                 last , first = row["name"].split(",")
-                row.append("name": first)
-                tmp_list.append(row)
+                tmp_list.append("first" = first, "last" = last, house = row["house"])
 
     except FileNotFoundError:
         print("Could not read invalid_file.csv")
