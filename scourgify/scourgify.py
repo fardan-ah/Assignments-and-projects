@@ -14,9 +14,10 @@ def main():
                 last, first = row["name"].split(",")
                 with open("after.csv", "a") as file:
                     writer = csv.DictWriter(file, fieldnames=["first", "last", "house"])
-                    writer.writerow("first": first, "last": last, house: row["house"])
+                    tmp_dict = {"first": first, "last": last, "house": row["house"]}
+                    writer.writerow(tmp_dict)
 
-                #tmp_dict = {"first": first, "last": last, "house": row["house"]}
+
                 #tmp_list.append(tmp_dict)
 
     except FileNotFoundError:
