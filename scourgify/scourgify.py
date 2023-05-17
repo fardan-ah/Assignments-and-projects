@@ -12,7 +12,7 @@ def main():
             reader = csv.DictReader(file)
             for row in reader:
                 last, first = row["name"].split(",")
-                tmp_dict = {"first": first, "last": last, "house": row["house"]}
+                tmp_dict = {"first": first, "last": last, "house": row[1]}
                 tmp_list.append(tmp_dict)
 
     except FileNotFoundError:
