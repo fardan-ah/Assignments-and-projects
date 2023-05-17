@@ -12,8 +12,12 @@ def main():
             reader = csv.DictReader(file)
             for row in reader:
                 last, first = row["name"].split(",")
-                tmp_dict = {"first": first, "last": last, "house": row["house"]}
-                tmp_list.append(tmp_dict)
+                with open("after.csv", "a") as file:
+                    writer = csv.DictWriter(file,fieldnames="first", "last", "house")
+                    writer.writerow("first": first, "last": last, house: row["house"])
+                    
+                #tmp_dict = {"first": first, "last": last, "house": row["house"]}
+                #tmp_list.append(tmp_dict)
 
     except FileNotFoundError:
         print("Could not read invalid_file.csv")
