@@ -17,6 +17,7 @@ def main():
                         file, fieldnames=["first", "last", "house"]
                     )
                     tmp_dict = {"first": first.lstrip() , "last": last, "house": row["house"]}
+                    tmp_dict
                     # Print headers
                     if tmp == 1:
                         writer.writeheader()
