@@ -13,9 +13,9 @@ def main():
             for row in reader:
                 last, first = row["name"].split(",")
                 with open(sys.argv[2], "a") as file:
-                    writer = csv.DictWriter(file, fieldnames=["name", "house"])
+                    writer = csv.DictWriter(file, fieldnames=["first", "last", "house"])
                     tmp_dict = {
-                        "name": first.lstrip() + "," + " " + last,
+                        "first" and "last": first.lstrip().removeprefix(",") + "," + " " + last,
                         "house": row["house"],
                     }
                     # Print headers
