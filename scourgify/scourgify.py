@@ -13,7 +13,8 @@ def main():
             # Append correct form of names in the tmp list
             for row in reader:
                 last, first = row["name"].split(",")
-                tmp_list.append({"first": first, "last": last, "house":row["house"]})
+                tmp_list.append({"first" and "last": first.lstrip() + "," + " " + last, "house":row["house"]})
+                print(tmp_list)
 
         # Make new file
         with open(sys.argv[2], "w") as n_file:
