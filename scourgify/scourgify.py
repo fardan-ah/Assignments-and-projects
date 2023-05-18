@@ -15,11 +15,9 @@ def main():
                 with open(sys.argv[2], "w") as file:
                     writer = csv.DictWriter(file, fieldnames=["first", "last", "house"])
                     tmp_dict = {
-                        "first": first.lstrip() ,
-                        "last": last,
+                        "first".lstrip(",") and "last": first + "," + " " + last,
                         "house": row["house"]
                     }
-                    
                     # Print headers
                     if tmp == 1:
                         writer.writeheader()
