@@ -13,10 +13,11 @@ def main():
             for row in reader:
                 last, first = row["name"].split(",")
                 with open(sys.argv[2], "a") as file:
-                    writer = csv.DictWriter(
-                        file, fieldnames=["name", "house"]
-                    )
-                    tmp_dict = {"name": first.lstrip() + last, "house": row["house"]}
+                    writer = csv.DictWriter(file, fieldnames=["name", "house"])
+                    tmp_dict = {
+                        "name": first.lstrip() + "," + " " + last,
+                        "house": row["house"],
+                    }
                     # Print headers
                     if tmp == 1:
                         writer.writeheader()
