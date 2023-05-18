@@ -20,8 +20,9 @@ def main():
                 writer = csv.DictWriter(n_file, fieldnames=["first", "last", "house"])
                 # Write headers and tmp_list
                 writer.writeheader()
-                writer.writerow(tmp_list)
-                sys.exit(0)
+                for rows in tmp_list:
+                    writer.writerow(rows)
+                    sys.exit(0)
     except FileNotFoundError:
         print("Could not read invalid_file.csv")
         sys.exit(1)
