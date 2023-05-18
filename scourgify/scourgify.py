@@ -13,23 +13,15 @@ def main():
             # Append correct form of names in the tmp list
             for row in reader:
                 last, first = row["name"].split(",")
-                tmp_list.append({"first": first, "last": last, row["house"]})
+                tmp_list.append({"first": first, "last": last, "house":row["house"]})
 
         # Make new file
-    with open(sys.argv[2], "w") as n_file:
-            writer = csv.DictWriter(n_file, fieldnames=["first", "last", "house"])
-                    tmp_dict = {
-                        "first" and "last": first.lstrip() + "," + " " + last,
-                        "house": row["house"]
-                    }
-                    # Print headers
-                    if tmp == 1:
-                        writer.writeheader()
-                        tmp += 1
-                    writer.writerow(tmp_dict)
-
-        sys.exit(0)
-
+        with open(sys.argv[2], "w") as n_file:
+                writer = csv.DictWriter(n_file, fieldnames=["first", "last", "house"])
+                # Write headers and tmp_list
+                writer.writeheader()
+                writer.writerow(tmp_list)
+                sys.exit(0)
     except FileNotFoundError:
         print("Could not read invalid_file.csv")
         sys.exit(1)
