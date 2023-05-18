@@ -15,7 +15,7 @@ def main():
                 last, first = row["name"].split(",")
                 tmp_list.append({'first' : first.lstrip(), "last": last, "house":row["house"]})
                 print(tmp_list)
-
+        # 
         # Make new file
         with open(sys.argv[2], "w") as n_file:
                 writer = csv.DictWriter(n_file, fieldnames=["first", "last", "house"])
