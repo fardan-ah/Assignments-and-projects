@@ -6,14 +6,18 @@ def main():
     if check_commands() == False:
         sys.exit(1)
 
-    tmp = 1
+    tmp_list = []
     try:
         with open(sys.argv[1], "r") as file:
             reader = csv.DictReader(file)
+            # Append correct form of names in the tmp list
             for row in reader:
                 last, first = row["name"].split(",")
-                with open(sys.argv[2], "a") as file:
-                    writer = csv.DictWriter(file, fieldnames=["first", "last", "house"])
+                tmp_list.append({"first": first, "last": last, row["house"]})
+
+        # Make new file
+    with open(sys.argv[2], "w") as n_file:
+            writer = csv.DictWriter(n_file, fieldnames=["first", "last", "house"])
                     tmp_dict = {
                         "first" and "last": first.lstrip() + "," + " " + last,
                         "house": row["house"]
