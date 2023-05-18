@@ -22,7 +22,7 @@ def main():
                 writer.writeheader()
                 for rows in tmp_list:
                     writer.writerow(rows)
-                    sys.exit(0)
+                sys.exit(0)
     except FileNotFoundError:
         print("Could not read invalid_file.csv")
         sys.exit(1)
