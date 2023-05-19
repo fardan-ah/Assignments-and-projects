@@ -9,7 +9,6 @@ def main():
         shirt = Image.open("shirt.png")
         size = shirt.size
         input = Image.open(sys.argv[1])
-        PIL.ImageOps.fit(input, size)
     except FileNotFoundError:
         print("Input does not exist")
         sys.exit(1)
