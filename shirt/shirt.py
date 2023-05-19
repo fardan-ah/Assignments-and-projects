@@ -1,5 +1,8 @@
 import sys
 
+def main():
+    check_commands()
+
 def check_commands():
     if len(sys.argv) > 3:
         print("Too many command-line arguments")
@@ -7,5 +10,7 @@ def check_commands():
     elif len(sys.argv) < 3:
         print("Too few command-line arguments")
         return False
-    elif not(sys.argv[1].endswith([".jpg", ".jpeg", ".png"])):
+    elif not(sys.argv[1].endswith((".jpg", ".jpeg", ".png"))) or not(sys.argv[2].endswith((".jpg", ".jpeg", ".png"))):
         print("Invalid output")
+
+main()
