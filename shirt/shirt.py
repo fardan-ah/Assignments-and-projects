@@ -9,8 +9,10 @@ def main():
     try:
         shirt = Image.open("shirt.png")
         input = Image.open(sys.argv[1])
-        size = input.size
-        shirt = ImageOps.fit(shirt, size)
+        size = shirt.size
+        img_size = input.size
+        input = ImageOps.fit(input, size)
+        shirt = ImageOps.fit(shirt, img_size)
         input.paste(shirt, shirt)
         input.save(sys.argv[2])
     except FileNotFoundError:
