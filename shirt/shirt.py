@@ -12,6 +12,12 @@ def check_commands():
         return False
     elif not(sys.argv[1].endswith((".jpg", ".jpeg", ".png"))) or not(sys.argv[2].endswith((".jpg", ".jpeg", ".png"))):
         print("Invalid output")
-    elif sys.argv[1].endswith((".jpg",".jpeg")) and sys.argv[2].endswith("png")
+        return False
+    elif sys.argv[1].endswith((".jpg",".jpeg")) and sys.argv[2].endswith("png"):
+        print("Input and output have different extensions")
+        return False
+    elif sys.argv[2].endswith((".jpg",".jpeg")) and sys.argv[1].endswith("png"):
+        print("Input and output have different extensions")
+        return False
 
 main()
