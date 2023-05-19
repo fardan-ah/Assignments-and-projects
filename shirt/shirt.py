@@ -11,7 +11,6 @@ def main():
         input = Image.open(sys.argv[1])
         size = input.size
         shirt = ImageOps.fit(shirt, size)
-        
         input.paste(shirt, shirt)
         input.save(sys.argv[2])
     except FileNotFoundError:
