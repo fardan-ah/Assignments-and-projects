@@ -1,5 +1,6 @@
 import sys
 from PIL import Image
+from PIL import ImageOps
 
 def main():
     if check_commands() == False:
@@ -9,7 +10,7 @@ def main():
         shirt = Image.open("shirt.png")
         size = shirt.size
         input = Image.open(sys.argv[1])
-        PIL.ImageOps
+        ImageOps.fit(input, size)
         input.paste(shirt, shirt)
         input.save(sys.argv[2])
     except FileNotFoundError:
