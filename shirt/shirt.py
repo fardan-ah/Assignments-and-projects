@@ -6,7 +6,8 @@ def main():
         sys.exit(1)
 
     try:
-        
+        shirt = Image.open("shirt.png")
+        input = Image.open(sys.argv[1])
     except FileNotFoundError:
         print("Input does not exist")
         sys.exit(1)
