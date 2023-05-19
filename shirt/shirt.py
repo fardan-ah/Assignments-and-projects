@@ -7,12 +7,15 @@ def main():
         sys.exit(1)
 
     try:
+        # Open shirt png file and given input image
         shirt = Image.open("shirt.png")
         input = Image.open(sys.argv[1])
+
+        # Input size (width, length) of the png image
         size = shirt.size
-        img_size = input.size
+
+        # Resize/Crop the given input
         input = ImageOps.fit(input, size)
-        shirt = ImageOps.fit(shirt, img_size)
         input.paste(shirt, shirt)
         input.save(sys.argv[2])
     except FileNotFoundError:
