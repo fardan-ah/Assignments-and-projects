@@ -1,7 +1,14 @@
 import sys
 
 def main():
-    check_commands()
+    if check_commands() == False:
+        sys.exit(1)
+
+    try:
+
+    except FileNotFoundError:
+        print("Input does not exist")
+        sys.exit(1)
 
 def check_commands():
     if len(sys.argv) > 3:
