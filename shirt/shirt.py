@@ -1,11 +1,12 @@
 import sys
+from PIL import Image
 
 def main():
     if check_commands() == False:
         sys.exit(1)
 
     try:
-
+        
     except FileNotFoundError:
         print("Input does not exist")
         sys.exit(1)
