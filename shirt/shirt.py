@@ -34,7 +34,7 @@ def check_commands():
         print("Too few command-line arguments")
         return False
 
-    # Given files should be of jpeg or png extension
+    # Given files should be with jpeg or png extension
     elif not(sys.argv[1].endswith((".jpg", ".jpeg", ".png"))) or not(sys.argv[2].endswith((".jpg", ".jpeg", ".png"))):
         print("Invalid output")
         return False
