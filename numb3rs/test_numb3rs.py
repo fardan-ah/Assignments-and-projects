@@ -8,4 +8,5 @@ def test_format():
     assert validate("255.255.255.255.255") == False
 
 def first_para():
-    assert validate("275") == False
+    assert validate("2.275.312.467") == False
+
