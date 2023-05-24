@@ -6,7 +6,8 @@ def test_exceptions():
 
 def test_format():
     assert validate("255.255.255.255.255") == False
+    assert validate("2.275.1.3") == False
 
-def first_para():
-    assert validate("2.275.312.467") == False
+#def first_para():
+
 
