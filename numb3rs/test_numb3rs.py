@@ -6,3 +6,6 @@ def test_exceptions():
 
 def test_format():
     assert validate("255.255.255.255.255") == False
+
+def first_para():
+    assert validate("275") == False
