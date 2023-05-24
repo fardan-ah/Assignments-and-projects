@@ -10,7 +10,8 @@ def main():
 
 
 def parse(s):
-    matches = re.search("https?")
+    matches = re.search(r"(https?://(?:www\.)?youtube\.com/embed/(.+))", s)
+    print(matches.group(1))
 
 
 if __name__ == "__main__":
