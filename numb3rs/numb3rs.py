@@ -3,10 +3,7 @@ import sys
 
 
 def main():
-    if validate(input("IPv4 Address: ")) == True:
-        print("True")
-    else:
-        print("False")
+    print(validate(input("IPv4 Address: ")))
 
 
 
@@ -22,9 +19,8 @@ def validate(ip):
     # Loop through the group to verify the condition (# <= 255)
     for i in range(4):
         if int(matches.group(i+1)) > 255:
-            print("False")
-            raise(SystemExit)
-
+            return False
+        
     return True
 
 
