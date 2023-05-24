@@ -1,11 +1,8 @@
 from numb3rs import validate
-import pytest
+
 
 def test_exceptions():
-    with pytest.raises(SystemExit):
-        validate("375.1.2.3")
+        assert validate("375.1.2.3") == False
 
 def test_format():
     assert validate("255.255.255.255.255") == False
-
-def
