@@ -10,8 +10,9 @@ def main():
 
 
 def parse(s):
-    matches = re.search(r"https?://(?:www\.)?youtube\.com/embed/(.+)", s)
-    print(f"It is: {matches.group(1)}")
+    matches = re.search(r"https?://(?:www\.)?youtube\.com/embed/(.+)(?:[a-z></']+)", s)
+    url = re.sub(r'"></iframe>', '', matches.group(1))
+    print(f"It is: {url}")
 
 
 if __name__ == "__main__":
