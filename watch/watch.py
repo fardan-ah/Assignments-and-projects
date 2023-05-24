@@ -12,7 +12,7 @@ def main():
 def parse(s):
     matches = re.search(r"https?://(?:www\.)?youtube\.com/embed/(.+)(?:[a-z></']+)", s)
     url = re.sub(r'"></iframe>', '', matches.group(1))
-    print(f"It is: {url}")
+    print(f"https://youtu.be/{url}")
 
 
 if __name__ == "__main__":
