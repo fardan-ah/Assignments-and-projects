@@ -1,6 +1,4 @@
-#<iframe src="https://www.youtube.com/embed/xvFZjo5PgG0"></iframe>
-#https://www.youtube.com/embed/xvFZjo5PgG0
-#https://youtu.be/xvFZjo5PgG0
+
 import re
 import sys
 
@@ -10,8 +8,10 @@ def main():
 
 
 def parse(s):
-    matches = re.search(r"https?://(?:www\.)?youtube\.com/embed/(.{11})", s)
-    return f"https://youtu.be/{matches.group(1)}"
+    if not(matches := re.search(r"https?://(?:www\.)?youtube\.com/embed/(.{11})", s)):
+        return None
+    else:
+        return f"https://youtu.be/{matches.group(1)}"
 
 
 if __name__ == "__main__":
