@@ -1,4 +1,3 @@
-
 import re
 import sys
 
@@ -8,7 +7,9 @@ def main():
 
 
 def parse(s):
-    if not(matches := re.search(r"https?://(?:www\.)?youtube\.com/embed/(.{11})", s)):
+
+    # User should provide a valid HTML link which contains a yt link
+    if not(matches := re.search(r"https?://(?:www\.)?youtube\.com/embed/(.{11})><", s)):
         return None
     else:
         return f"https://youtu.be/{matches.group(1)}"
