@@ -10,7 +10,7 @@ def main():
 
 
 def parse(s):
-    matches = re.search(r"https?://(?:www\.)?youtube\.com/embed/(.+)(?:[a-z></']+)", s)
+    matches = re.search(r"src='https?://(?:www\.)?youtube\.com/embed/(.+)", s)
     url = matches.group(1).removesuffix('"></iframe>')
     return f"https://youtu.be/{url}"
 
