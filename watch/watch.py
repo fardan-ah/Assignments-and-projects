@@ -10,7 +10,7 @@ def main():
 
 
 def parse(s):
-    matches = re.search(r"src='https?://(?:www\.)?youtube\.com/embed/(.+?)", s)
+    matches = re.search(r"https?://(?:www\.)?youtube\.com/embed/(.{11})", s)
     return f"https://youtu.be/{matches.group(1)}"
 
 
