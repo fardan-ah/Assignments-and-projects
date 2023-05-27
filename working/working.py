@@ -7,7 +7,7 @@ def main():
 
 
 def convert(s):
-    matches = re.search(r"^\d{2}(\:\d{2})?(\s+\w+\s+)to\d+(?:\:\d+)?(\s+\w+\s+)$", s)
+    matches = re.search(r"^\d{1,2}(\:\d{1,2})?\s{1}[to\s{1}\d{1,2}(\:\d{1,2})?\s{1}$", s)
     print(matches.group(1))
 
 
