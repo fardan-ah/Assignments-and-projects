@@ -8,7 +8,6 @@ def main():
 
 def convert(s):
     if not(matches := re.search(r"^\d+(\:\d+)?(\s+\w+\s+)to\d+(?:\:\d+)?(\s+\w+\s+)$", s)):
-        print(matches.group(1))
         return None
 
 
