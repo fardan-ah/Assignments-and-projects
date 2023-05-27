@@ -7,7 +7,7 @@ def main():
 
 
 def convert(s):
-    matches = re.search(r"")
+    matches = re.search(r"\d+(?:\:\d+)?")
 
 
 if __name__ == "__main__":
