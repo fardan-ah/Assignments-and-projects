@@ -7,7 +7,8 @@ def main():
 
 
 def convert(s):
-    matches = re.search(r"\d+(?:\:\d+)? \w+ to \d+(?:\:\d+)?")
+    if not(matches := re.search(r"^\d+(?:\:\d+)? \w+ to \d+(?:\:\d+)? \w+$")):
+        return None
 
 
 if __name__ == "__main__":
