@@ -21,10 +21,7 @@ def convert(s):
                 fir_hour = "00"
             if "AM" in matches.group(6):
                 sec_hour = "00"
-
-
-
-        #return f"{matches.group(1)}:{matches.group(2)} {matches.group(4)}:{matches.group(5)}"
+        return f"{fir_hour}:{matches.group(2)} {sec_hour}:{matches.group(5)}"
 
 
 
