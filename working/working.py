@@ -11,6 +11,10 @@ def convert(s):
     if not(matches := re.search(r"([0]?\d){1}(?:\:([0-5][0-9]){1})?\s{1}(\w{2})\s{1}to\s{1}([0]?\d){1}(?:\:([0-5][0-9]){1})?\s{1}(\w{2})", s)):
         raise ValueError
     else:
+        if matches.group(2) == None:
+            fir_min = "00"
+        if matches.group(5) == None:
+            matches.group(5) = "00"
         if "PM" in matches.group(3):
             fir_hour = int(matches.group(1)) + 12
         if "PM" in matches.group(6):
