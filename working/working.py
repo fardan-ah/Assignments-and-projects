@@ -13,7 +13,8 @@ def convert(s):
     else:
         if "PM" in matches.groups(1):
             if "PM" in matches.group(3):
-                print(f"{int(matches.group(1)) + 12}:{matches.group(2)}")
+                fir_hour = int(matches.group(1)) + 12
+                print(fir_hour)
 
 
         #return f"{matches.group(1)}:{matches.group(2)} {matches.group(4)}:{matches.group(5)}"
