@@ -13,9 +13,11 @@ def convert(s):
     else:
         # For afternoon:
         if "PM" in matches.group(1):
-            hours = int(matches.group(1) + 12)
+            fir_hours = int(matches.group(1) + 12)
         if "PM" in matches.group(4):
-            hours = int(matches.group(4) + 12)
+            sec_hours = int(matches.group(4) + 12)
+        if ["AM","12"] in (matches.group(1) or matches.group(4)) :
+
         return matches.group(1),  matches.group(2),  matches.group(3),  matches.group(4),
 
 
