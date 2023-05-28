@@ -9,7 +9,7 @@ def main():
 def convert(s):
     #                             (09         :       59)     AM       to      (05        :        00)     PM
     if not(matches := re.search(r"(([0]?\d){1}(?:\:(?:[0-5][0-9]){1})?)\s{1}\w{2}\s{1}to\s{1}(([0]?\d){1}(?:\:([0-5][0-9]){1})?)\s{1}\w{2}", s)):
-        return None
+        raise ValueError
     else:
         return matches.group(1)
 
