@@ -16,14 +16,16 @@ def convert(s):
                 fir_hour = int(matches.group(1)) + 12
             if "PM" in matches.group(6):
                 sec_hour = int(matches.group(4)) + 12
+            else:
+                fir_hour = matches.group(1)
+                sec_hour = matches.group(4)
         if "AM" in matches.groups(1):
             if "AM" in matches.group(3) and "12" in matches.group(1):
                 fir_hour = "00"
             if "AM" in matches.group(6) and "12" in matches.group(4):
                 sec_hour = "00"
             else:
-                fir_hour = matches.group(1)
-                sec_hour = matches.group(4)
+
         return f"{fir_hour}:{matches.group(2)} {sec_hour}:{matches.group(5)}"
 
 
