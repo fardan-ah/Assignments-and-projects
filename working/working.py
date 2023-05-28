@@ -13,9 +13,9 @@ def convert(s):
     else:
         # For afternoon:
         if "PM" in matches.group(3):
-            matches.group(1) == int(matches.group(1) + 12)
+            matches.group(1) == int(matches.group(1)) + 12
         if "PM" in matches.group(6):
-            matches.group(4) == int(matches.group(4) + 12)
+            matches.group(4) == int(matches.group(4)) + 12
         if "AM" in matches.group(3) and "12" in matches.group(1):
             matches.group(1) == "00"
             matches.group(2) == "00"
