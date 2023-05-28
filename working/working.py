@@ -17,8 +17,10 @@ def convert(s):
             if "PM" in matches.group(6):
                 sec_hour = int(matches.group(4)) + 12
         if "AM" in matches.groups(1):
-            if "AM" in macthes.group(3):
-                fir_hour = 
+            if "AM" in matches.group(3):
+                fir_hour = "00"
+            if "AM" in matches.group(6):
+                sec_hour = "00"
 
 
 
