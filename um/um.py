@@ -7,7 +7,7 @@ def main():
 
 
 def count(s):
-    list = re.findall(r"\b(um)+", s)
+    list = re.findall(r"\b(um)+", s, re.IGNORECASE)
     return len(list)
 
 
