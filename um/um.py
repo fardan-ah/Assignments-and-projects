@@ -7,9 +7,8 @@ def main():
 
 
 def count(s):
-    list = re.findall(r"\b(um)*", s)
-    print(list)
-
+    list = re.findall(r"\b(um)+", s)
+    return len(list)
 
 
 if __name__ == "__main__":
