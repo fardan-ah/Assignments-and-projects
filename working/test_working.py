@@ -14,7 +14,4 @@ def test_exception():
 
 def test_error():
     with pytest.raises(ValueError):
-        convert(" to ")
-
-def incorrect():
-    assert convert("12 AM to 12 PM") != "1"
+        convert("12 am to 12 pm")
