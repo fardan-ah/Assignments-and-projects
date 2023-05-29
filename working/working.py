@@ -8,7 +8,7 @@ def main():
 
 def convert(s):
     # In matches.group list, 1: fir_hour, 2: fir_min, 3: AM/PM, 4: sec_hour, 5: sec_min, 6: AM/PM
-    if not(matches := re.search(r"([0]?\d){1,2}(?:\:([0-5][0-9]){1})?\s{1}(\w{2})\s{1}to\s{1}([0]?\d){1,2}(?:\:([0-5][0-9]){1})?\s{1}(\w{2})", s)):
+    if not(matches := re.search(r"([0]?\d{1,2})(?:\:([0-5][0-9]){1})?\s{1}(\w{2})\s{1}to\s{1}([0]?\d{1,2})(?:\:([0-5][0-9]){1})?\s{1}(\w{2})", s)):
         raise ValueError
     else:
 
