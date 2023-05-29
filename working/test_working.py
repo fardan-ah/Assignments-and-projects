@@ -11,5 +11,7 @@ def test_exception():
         convert("13:30 PM to 12:54 AM")
     with pytest.raises(ValueError):
         convert("11:20PM to 12:52AM")
+
+def test_error():
     with pytest.raises(ValueError):
         convert(" to ")
