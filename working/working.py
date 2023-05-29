@@ -19,7 +19,10 @@ def convert(s):
             else:
                 fir_hour = "00"
         if "PM" in matches.group(3):
-            fir_hour = int(matches.group(1)) + 12
+            if "12" not in matches.group(1):
+                fir_hour = matches.group(1)
+            else:
+                fir_hour = int(matches.group(1)) + 12
 
         # Formatting latter time provided by the user with condition AM/PM
         if "AM" in matches.group(6):
@@ -28,7 +31,10 @@ def convert(s):
             else:
                 sec_hour = "00"
         if "PM" in matches.group(6):
-            sec_hour = int(matches.group(4)) + 12
+            if "12" not in matches.group(4):
+                fir_hour = matches.group(4)
+            else:
+                sec_hour = int(matches.group(4)) + 12
 
         # Prefix with '0'
         if int(fir_hour) < 10 and int(sec_hour) < 10:
