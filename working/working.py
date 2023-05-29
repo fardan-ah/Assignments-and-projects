@@ -32,7 +32,7 @@ def convert(s):
                 sec_hour = "00"
         if "PM" in matches.group(6):
             if "12" not in matches.group(4):
-                fir_hour = matches.group(4)
+                sec_hour = matches.group(4)
             else:
                 sec_hour = int(matches.group(4)) + 12
 
