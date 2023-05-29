@@ -39,7 +39,7 @@ def convert(s):
             elif matches.group(2) == None and matches.group(5) != None:
                 return f"{int(fir_hour):02}:00 to {int(sec_hour):02}:{matches.group(5)}"
             else:
-                return f"{int(fir_hour):02}:{matches.group(2)} to {int(sec_hour):02}:{matches.group(5)}
+                return f"{int(fir_hour):02}:{matches.group(2)} to {int(sec_hour):02}:{matches.group(5)}"
         if int(fir_hour) < 10:
             if matches.group(2) == None and matches.group(5) == None:
                 return f"{int(fir_hour):02}:00 to {sec_hour}:00"
@@ -48,7 +48,7 @@ def convert(s):
             elif matches.group(2) == None and matches.group(5) != None:
                 return f"{int(fir_hour):02}:00 to {sec_hour}:{matches.group(5)}"
             else:
-                return f"{int(fir_hour):02}:{matches.group(2)} to {int(sec_hour):02}:{matches.group(5)}
+                return f"{int(fir_hour):02}:{matches.group(2)} to {int(sec_hour):02}:{matches.group(5)}"
         if int(sec_hour) < 10:
             if matches.group(2) == None and matches.group(5) == None:
                 return f"{fir_hour}:00 to {int(sec_hour):02}:00"
@@ -57,7 +57,7 @@ def convert(s):
             elif matches.group(2) == None and matches.group(5) != None:
                 return f"{fir_hour}:00 to {int(sec_hour):02}:{matches.group(5)}"
             else:
-                return f"{int(fir_hour):02}:{matches.group(2)} to {int(sec_hour):02}:{matches.group(5)}
+                return f"{int(fir_hour):02}:{matches.group(2)} to {int(sec_hour):02}:{matches.group(5)}"
 
         else:
             if matches.group(2) == None and matches.group(5) == None:
@@ -67,7 +67,7 @@ def convert(s):
             elif matches.group(2) == None and matches.group(5) != None:
                 return f"{int(fir_hour):02}:00 to {sec_hour}:{matches.group(5)}"
             else:
-                return f"{int(fir_hour):02}:{matches.group(2)} to {int(sec_hour):02}:{matches.group(5)}
+                return f"{int(fir_hour):02}:{matches.group(2)} to {int(sec_hour):02}:{matches.group(5)}"
 
 
 
