@@ -7,7 +7,7 @@ def main():
 
 
 def count(s):
-    list = re.findall(r"\bum{1}{^m}", s, re.IGNORECASE)
+    list = re.findall(r"\bum{1}\s+?", s, re.IGNORECASE)
     return len(list)
 
 
