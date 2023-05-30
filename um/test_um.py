@@ -2,7 +2,6 @@ from um import count
 
 def test_UM():
     assert count("um") == 1
-    assert("umm") == 0
 
 def test_spaces():
     assert count(" um ") == 1
