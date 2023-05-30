@@ -7,7 +7,7 @@ def main():
 
 
 def count(s):
-    list = re.findall(r"\bu[m]{1}[^a-z]*\w*", s, re.IGNORECASE)
+    list = re.findall(r"\bu[m]{1}[^a-z]*\s*\w*", s, re.IGNORECASE)
     return len(list)
 
 
