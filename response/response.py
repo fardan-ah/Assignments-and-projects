@@ -4,12 +4,18 @@ def main():
     print(response(input("What's your email address? ")))
 
 
-def response(email):
-    if validators.email(email):
-        return "Valid"
+def response(e):
+    try:
+        # e passed as an argument in email function
+        validators.email(e)
 
-    else:
+    # Email function from validators return Value error if it is not valid
+    except ValueError:
         return "Invalid"
+
+    # Absence of Value error means the email is valid
+    else:
+        return "Valid"
 
 
 if __name__ == "__main__":
