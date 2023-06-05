@@ -12,7 +12,9 @@ def main():
         year, month, date = valid_date.group(1), valid_date.group(2), valid_date.group(3)
         print(year, month, date)
 
-    c_year, c_month, c_
+    # Age of the person
+    # Convert that age into English words
+    # Print out the age (in minuites)
 
 
 
