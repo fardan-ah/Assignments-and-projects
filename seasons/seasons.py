@@ -1,6 +1,6 @@
 import re
 import sys
-import datetime
+from datetime import date
 
 
 def main():
@@ -12,7 +12,7 @@ def main():
         year, month, date = valid_date.group(1), valid_date.group(2), valid_date.group(3)
         print(year, month, date)
 
-    current_date = 
+    c_year, c_month, c_
 
 
 
