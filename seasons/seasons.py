@@ -18,8 +18,7 @@ def main():
         user_birth = date(int(u_year), int(u_month), int(u_date))
 
     # Age of the person
-    today = date.today()
-    #age = date.__sub__(today - user_birth)
+    age = date.__sub__(date.today() - user_birth)
     print(type(today))
     print(type(user_birth))
     #print(time.time())
