@@ -5,8 +5,11 @@ import datetime
 
 def main():
 
+    # User's date of birth
+    user = input("Date of Birth: ")
+
     # Date should follow this fromat: YYYY-MM-DD
-    if not (valid_date := re.search(r"^(\d{4})\-(\d{2})\-(\d{2})$", input("Date of Birth: "))):
+    if not (valid_date := re.search(r"^(\d{4})\-(\d{2})\-(\d{2})$", user)):
         sys.exit("Invalid date")
     else:
         # User's date of birth
@@ -15,7 +18,7 @@ def main():
     # Age of the person
     today = datetime.date.today()
     #age = date.today.year() - u_year
-    print(datetime.date.__sub__(today - ({int(u_year)}-{int(u_month)}-{int(u_date)})))
+    print(datetime.date.__sub__(today - datetime.date(user)))
     #print(time.time())
 
     # Convert that age into English words
