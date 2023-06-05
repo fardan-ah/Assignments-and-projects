@@ -1,6 +1,6 @@
 import re
 import sys
-import datetime
+from datetime import date
 
 
 def main():
@@ -15,11 +15,11 @@ def main():
         u_year, u_month, u_date = valid_date.group(1), valid_date.group(2), valid_date.group(3)
 
         # Convert User's birth date in 'datetime.date' type
-        user_birth = datetime.date(int(u_year), int(u_month), int(u_date))
+        user_birth = date(int(u_year), int(u_month), int(u_date))
 
     # Age of the person
-    today = datetime.date.today()
-   # age = datetime.date.__sub__(today - user_birth)
+    today = date.today()
+    age = date.__sub__(today - user_birth)
     print(type(today))
     #print(time.time())
 
