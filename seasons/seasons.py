@@ -8,11 +8,10 @@ def main():
     # User's date of birth
     user = input("Date of Birth: ")
 
-    # Date should follow this fromat: YYYY-MM-DD
+    # Date should follow the format "YYYY-MM-DD"
     if not (valid_date := re.search(r"^(\d{4})\-(\d{2})\-(\d{2})$", user)):
         sys.exit("Invalid date")
     else:
-        # User's date of birth
         u_year, u_month, u_date = valid_date.group(1), valid_date.group(2), valid_date.group(3)
 
     # Age of the person
