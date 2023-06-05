@@ -18,13 +18,13 @@ def main():
         # Convert User's birth date in 'datetime.date' type
         user_birth = date(int(u_year), int(u_month), int(u_date))
 
-    # Age of the person
+    # Age of the person in days
+    #__sub__ function returns the subtraction between two dates in "datetime.timedelta" type
     age = date.__sub__(date.today(), user_birth)
+
+    # Convert the days into minutes by multiplying it with minutes present per day ()
     minutes = int(age.days) * 1440
-    """
-    i = timedelta(days=age)
-    print(i.minutes)
-    """
+
     words = inflect.engine()
     english = words.number_to_words(minutes)
     print(english)
