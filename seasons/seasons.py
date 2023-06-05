@@ -14,7 +14,7 @@ def main():
     else:
         u_year, u_month, u_date = valid_date.group(1), valid_date.group(2), valid_date.group(3)
 
-        # User's birth in 'datetime type'
+        # Convert User's birth date in 'datetime.date' type
         user_birth = datetime.date(int(u_year), int(u_month), int(u_date))
 
     # Age of the person
