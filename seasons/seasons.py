@@ -20,13 +20,13 @@ def main():
 
     # Age of the person
     age = date.__sub__(date.today(), user_birth)
-    print(age)
+    minutes = int(age.days) * 1440
     """
     i = timedelta(days=age)
     print(i.minutes)
     """
     words = inflect.engine()
-    english = words.number_to_words(age.minutes)
+    english = words.number_to_words(minutes)
     print(english)
 
 
