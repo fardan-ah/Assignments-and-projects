@@ -13,11 +13,10 @@ def main():
         u_year, u_month, u_date = valid_date.group(1), valid_date.group(2), valid_date.group(3)
 
     # Age of the person
-    #today = date.today()
+    today = datetime.date.today()
     #age = date.today.year() - u_year
-    
-
-    print(time.time())
+    print(datetime.date.__sub__(today - (f"{u_year}-{u_month}-{u_date}")))
+    #print(time.time())
 
     # Convert that age into English words
     # Print out the age (in minutes)
