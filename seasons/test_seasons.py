@@ -7,5 +7,5 @@ def test_IsValid():
 
 
 def test_IsNotValid():
-    with pytest.raises(ValueError):
+    with pytest.raises(SystemExit):
         convert_to_minutes("20222-12-12")
