@@ -13,8 +13,10 @@ def main():
         print(year, month, date)
 
     # Age of the person
+    c_year = date.today().remove
+
     # Convert that age into English words
-    # Print out the age (in minuites)
+    # Print out the age (in minutes)
 
 
 
