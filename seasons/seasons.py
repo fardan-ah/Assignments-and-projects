@@ -15,7 +15,7 @@ def main():
     # Age of the person
     today = datetime.date.today()
     #age = date.today.year() - u_year
-    print(datetime.date.__sub__(today - (f"{u_year}-{u_month}-{u_date}")))
+    print(datetime.date.__sub__(today - ({int(u_year)}-{int(u_month)}-{int(u_date)})))
     #print(time.time())
 
     # Convert that age into English words
