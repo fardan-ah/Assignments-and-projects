@@ -28,7 +28,7 @@ def main():
     # Convert minutes (integers) into English words using lib inflect
     words = inflect.engine()
     english = words.number_to_words(minutes)
-    print(english)
+    print(f"{english.title()} minutes")
 
 
 
