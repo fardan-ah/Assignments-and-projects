@@ -22,16 +22,14 @@ def main():
     #__sub__ function returns the subtraction between two dates in "datetime.timedelta" type
     age = date.__sub__(date.today(), user_birth)
 
-    # Convert the days into minutes by multiplying it with minutes present per day ()
+    # Convert the days into minutes by multiplying it with minutes present per day (1 x 24 x 60 = 1,440 min)
     minutes = int(age.days) * 1440
 
+    # Convert minutes (integers) into English words using lib inflect
     words = inflect.engine()
     english = words.number_to_words(minutes)
     print(english)
 
-
-    # Convert that age into English words
-    # Print out the age (in minutes)
 
 
 
