@@ -5,7 +5,7 @@ import datetime
 
 def main():
 
-    if not (valid_date := (r"(\d)+\-(\d)+\-(\d)+", input("Date of Birth: "))):
+    if not (valid_date := re.search(r"^(\d){4}\-(\d){2}\-(\d){2}$", input("Date of Birth: "))):
         sys.exit(1)
     else:
         #year, month, date = valid_date.group(1), valid_date.group(2), valid_date.group(3)
