@@ -1,6 +1,6 @@
 import re
 import sys
-from datetime import date
+import datetime
 
 
 def main():
@@ -14,9 +14,9 @@ def main():
 
     # Age of the person
     #today = date.today()
-    age = date.today.year() - u_year
+    #age = date.today.year() - u_year
 
-    print(type(date.today()))
+    print(datetime.date.year())
 
     # Convert that age into English words
     # Print out the age (in minutes)
