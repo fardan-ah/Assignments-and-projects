@@ -34,7 +34,5 @@ def convert_to_minutes(user):
     return f"{english.capitalize().replace(' and', '')} minutes"
 
 
-
-
 if __name__ == "__main__":
     main()
