@@ -1,6 +1,7 @@
 import re
 import sys
 from datetime import date, timedelta
+import inflect
 
 
 def main():
@@ -23,6 +24,9 @@ def main():
     #i = timedelta(days=age)
     #print(i.minutes)
     #print(time.time())
+    words = inflect.engine()
+    english = words.number_to_words(age)
+    print(english)
 
     # Convert that age into English words
     # Print out the age (in minutes)
