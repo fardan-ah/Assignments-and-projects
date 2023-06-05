@@ -5,7 +5,7 @@ from datetime import date
 
 def main():
 
-    # Date should follow this pattern: YYYY-MM-DD
+    # Date should follow this fromat: YYYY-MM-DD
     if not (valid_date := re.search(r"^(\d{4})\-(\d{2})\-(\d{2})$", input("Date of Birth: "))):
         sys.exit("Invalid date")
     else:
