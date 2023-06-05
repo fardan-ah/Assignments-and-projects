@@ -1,6 +1,6 @@
 import re
 import sys
-from datetime import date import timedelta
+from datetime import date, timedelta
 
 
 def main():
@@ -19,7 +19,8 @@ def main():
 
     # Age of the person
     age = date.__sub__(date.today(), user_birth)
-    print(age)
+    i = timedelta(days= age)
+    print(i.minutes)
     #print(time.time())
 
     # Convert that age into English words
