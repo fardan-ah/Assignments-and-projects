@@ -16,7 +16,7 @@ def main():
     #today = date.today()
     #age = date.today.year() - u_year
 
-    print(datetime.date.year())
+    print(time.time())
 
     # Convert that age into English words
     # Print out the age (in minutes)
