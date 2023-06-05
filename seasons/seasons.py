@@ -18,9 +18,8 @@ def main():
         user_birth = date(int(u_year), int(u_month), int(u_date))
 
     # Age of the person
-    age = date.__sub__(date.today() - user_birth)
-    print(type(today))
-    print(type(user_birth))
+    age = date.__sub__(date.today(), user_birth)
+    print(age)
     #print(time.time())
 
     # Convert that age into English words
