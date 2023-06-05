@@ -14,10 +14,13 @@ def main():
     else:
         u_year, u_month, u_date = valid_date.group(1), valid_date.group(2), valid_date.group(3)
 
+        # User's birth in 'datetime type'
+        user_birth = datetime.date(int(u_year), int(u_month), int(u_date))
+
     # Age of the person
     today = datetime.date.today()
-    #age = date.today.year() - u_year
-    print(datetime.date.__sub__(today - datetime.date(user)))
+    age = datetime.date.__sub__(today - user_birth)
+    #print()
     #print(time.time())
 
     # Convert that age into English words
