@@ -19,16 +19,16 @@ def main():
         user_birth = date(int(u_year), int(u_month), int(u_date))
 
     # Age of the person
-    age = date(date.__sub__(date.today(), user_birth))
+    age = date.__sub__(date.today(), user_birth)
     print(age)
     """
     i = timedelta(days=age)
     print(i.minutes)
-    print(time.time())
+    print(time.time())"""
     words = inflect.engine()
-    english = words.number_to_words(age)
+    english = words.number_to_words(int(age))
     print(english)
-    """
+
 
     # Convert that age into English words
     # Print out the age (in minutes)
