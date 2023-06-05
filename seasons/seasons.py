@@ -19,6 +19,7 @@ def main():
 
     # Age of the person
     age = date.__sub__(date.today(), user_birth)
+    age_in_days = age.remove("s")
     print(type(age))
     #i = timedelta(days=age)
     #print(i.minutes)
