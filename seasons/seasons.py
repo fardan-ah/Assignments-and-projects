@@ -24,9 +24,9 @@ def main():
     """
     i = timedelta(days=age)
     print(i.minutes)
-    print(time.time())"""
+    """
     words = inflect.engine()
-    english = words.number_to_words(int(age))
+    english = words.number_to_words(age.minutes)
     print(english)
 
 
