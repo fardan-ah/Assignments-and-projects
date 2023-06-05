@@ -5,9 +5,10 @@ import inflect
 
 
 def main():
+    print(convert_to_minutes(input("Date of Birth: ")))
 
-    # User's date of birth
-    user = input("Date of Birth: ")
+
+def convert_to_minutes(user):
 
     # Date should follow the format "YYYY-MM-DD"
     if not (valid_date := re.search(r"^(\d{4})\-(\d{2})\-(\d{2})$", user)):
