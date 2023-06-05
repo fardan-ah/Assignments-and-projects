@@ -29,7 +29,9 @@ def convert_to_minutes(user):
     # Convert minutes (integers) into English words using lib inflect
     words = inflect.engine()
     english = words.number_to_words(minutes)
-    print(f"{english.capitalize().replace(' and', '')} minutes")
+
+    # return with first letter capitalized, 'and' word removed and minutes suffix added
+    return f"{english.capitalize().replace(' and', '')} minutes"
 
 
 
