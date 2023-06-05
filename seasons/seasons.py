@@ -13,8 +13,10 @@ def main():
         print(year, month, date)
     """
     # Age of the person
-    c_year = str(date.today())
-    print(c_year.removesuffix("-"))
+    
+    today = re.sub(r"^(/d{4})\-/d{2}\-\d{2}", "", date.today())
+
+    print(today.group(1))
 
     # Convert that age into English words
     # Print out the age (in minutes)
