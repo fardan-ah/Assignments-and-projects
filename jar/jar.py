@@ -10,4 +10,6 @@ class Jar:
     def __str__(self)
 
         while True:
-            if 
+            if "🍪" in cookies_jar:
+                
+                return 🍪
