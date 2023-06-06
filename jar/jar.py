@@ -5,4 +5,9 @@ class Jar:
         if capacity < 0:
             raise ValueError
         else:
-            cookie_jar = []
+            self.cookie_jar = []
+
+    def __str__(self)
+
+        while True:
+            if 
