@@ -5,4 +5,4 @@ class Jar:
         if capacity < 0:
             raise ValueError
         else:
-            
+            cookie_jar = []
