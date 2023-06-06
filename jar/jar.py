@@ -1,3 +1,8 @@
 class Jar:
     def __init__(self, capacity=12):
-        if capacity is not(is.positive())
+
+        # Capacity should be a non-nagetive integer
+        if capacity < 0:
+            raise ValueError
+        else:
+            
