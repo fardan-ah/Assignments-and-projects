@@ -15,5 +15,4 @@ class Jar:
         if n > self.cookies_jar:
             raise ValueError()
         else:
-            for i in self.cookies_jar in range(n):
-                i.append("🍪")
+             self.cookies_jar.append("🍪")
