@@ -16,13 +16,13 @@ class Jar:
 
     """ Add cookies to the jar """
     def deposit(self, n):
-
+        
         # Number of cookies (to be added) should not exceed the capacity of the jar
         if n > self.capacity:
             raise ValueError("Exceeds the capacity of jar")
         else:
-
              self.cookies_jar.append("🍪" * n)
+
     """ Remove a specified number of cookies from the jar """
     def withdraw(self, n):
         if n > self.cookies:
