@@ -3,7 +3,8 @@ class Jar:
 
         # Capacity should be a non-nagetive integer
         self.capacity = capacity
-        if capacity < 0:
+        self.cookies_jar = []
+        if capacity < 0 or len(self.cookies_jar) > self.capacity:
             raise ValueError
         else:
             self.cookies_jar = []
