@@ -1,4 +1,4 @@
 va = []
 for i in va:
-    i.join(":")
+    va.append(":")
 print(va)
