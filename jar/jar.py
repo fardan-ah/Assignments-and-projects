@@ -4,15 +4,17 @@ class Jar:
         # Capacity should be a non-nagetive integer
         self.capacity = capacity
         self.cookies_jar = []
-        if capacity < 0 or len(self.cookies_jar) > self.capacity:
-            raise ValueError
+        if capacity < 0:
+            raise ValueError("capacity should be a non-negative integer")
 
     # Return number of cookies present inside the cookie jar
     def __str__(self):
         return "🍪" * len(self.cookies_jar)
 
     def deposit(self, n):
-        if n > self.cookies_jar:
-            raise ValueError()
+
+        # Number of cookies (to be added) should not exceed the capacity of the jar
+        if n > self.capacity:
+            raise ValueError("Exceeds the capacity of jar")
         else:
              self.cookies_jar.append("🍪")
