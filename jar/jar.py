@@ -17,4 +17,8 @@ class Jar:
         if n > self.capacity:
             raise ValueError("Exceeds the capacity of jar")
         else:
-             self.cookies_jar.append("🍪")
+             # Append 'n' cookies to the jar
+             self.cookies_jar.append("🍪" * n)
+
+    def withdraw(self, n):
+        if n 
