@@ -28,4 +28,4 @@ class Jar:
         if n > self.cookies:
             return ValueError("Number of cookies have to be removed is more than the cookies present!")
         else:
-            
+            self.cookies_jar.remove("🍪" * n)
