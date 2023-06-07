@@ -9,6 +9,7 @@ class Jar:
 
     # Return number of cookies present inside the cookie jar
     def __str__(self):
+        if 
         return "🍪" * len(self.cookies_jar)
 
     def deposit(self, n):
@@ -21,4 +22,4 @@ class Jar:
              self.cookies_jar.append("🍪" * n)
 
     def withdraw(self, n):
-        if n 
+        if n
