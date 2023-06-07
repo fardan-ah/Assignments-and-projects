@@ -6,10 +6,10 @@ class Jar:
         if capacity < 0:
             raise ValueError
         else:
-            len(self.cookies_jar) = capacity
+            self.cookies_jar = "" * capacity
 
     # Return number of cookies present inside the cookie jar
-    def __str__(self)
+    def __str__(self):
         return "🍪" * len(self.cookies_jar)
 
     def deposit(self, n):
