@@ -1,2 +1,2 @@
 va = ''
-print(va += "k")
+print(va.join(";: k"))
