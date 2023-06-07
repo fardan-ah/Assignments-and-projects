@@ -1,6 +1,6 @@
 class Jar:
 
-    # Initialize a cookie jar
+    """ Initialize a cookie jar """
     def __init__(self, capacity=12):
 
         # Capacity should be a non-nagetive integer
@@ -9,12 +9,12 @@ class Jar:
         if capacity < 0:
             raise ValueError("capacity should be a non-negative integer")
 
-    # Return number of cookies present inside the cookie jar
+    """ Return number of cookies present inside the cookie jar """
     def __str__(self):
         self.cookies = self.cookies_jar.count("🍪")
         return "🍪" * self.cookies
 
-    # Append 'n' cookies to the jar
+    """ Add cookies to the jar """
     def deposit(self, n):
 
         # Number of cookies (to be added) should not exceed the capacity of the jar
@@ -23,7 +23,7 @@ class Jar:
         else:
 
              self.cookies_jar.append("🍪" * n)
-
+    """ Remove a specified number of cookies from the jar """
     def withdraw(self, n):
         if n > self.cookies:
             return ValueError("Number of cookies have to be removed is more than the cookies present!")
