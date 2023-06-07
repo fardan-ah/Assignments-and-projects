@@ -1,4 +1,4 @@
-va = []
+va = {}
 for i in va:
-    va.append(":")
+    i = "::"
     print(va)
