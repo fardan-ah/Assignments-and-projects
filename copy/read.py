@@ -1,2 +1,4 @@
-va = queue["name"][:5]
-print(va.join(";: kkk"))
+va = [5]
+for i in va:
+    i.join(":")
+print(va)
