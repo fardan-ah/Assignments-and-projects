@@ -9,8 +9,8 @@ class Jar:
 
     # Return number of cookies present inside the cookie jar
     def __str__(self):
-        if 
-        return "🍪" * len(self.cookies_jar)
+        self_cookies = self.cookies_jar.count("🍪")
+        return "🍪" * self_cookies
 
     def deposit(self, n):
 
