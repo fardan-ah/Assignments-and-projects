@@ -6,8 +6,6 @@ class Jar:
         self.cookies_jar = []
         if capacity < 0 or len(self.cookies_jar) > self.capacity:
             raise ValueError
-        else:
-            self.cookies_jar = []
 
     # Return number of cookies present inside the cookie jar
     def __str__(self):
