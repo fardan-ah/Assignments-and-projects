@@ -1,2 +1,2 @@
-va = ''
+va = []
 print(va.join(";: k"))
