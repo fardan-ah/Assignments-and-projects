@@ -4,21 +4,11 @@ from fpdf import FPDF
 class PDF(FPDF):
     def header(self):
         # Add the shirt
-        self.image("shirtificate.png", )
-
-
-
-
-
-
-
-
-
-
+        self.image("shirtificate.png", 10, 8, 33)
 
 
 name = input("Name: ")
-pdf = FPDF()
+pdf = PDF()
 pdf.add_page()
 pdf.set_font("helvetica", 20)
 pdf.cell(40, 10, name)
