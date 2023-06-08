@@ -3,7 +3,8 @@ from fpdf import FPDF
 """ A class which makes the background (shirt, title) """
 class PDF(FPDF):
     def header(self):
-        
+        # Add the shirt
+        self.image("shirtificate.png", )
 
 
 
