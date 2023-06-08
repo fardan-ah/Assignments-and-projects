@@ -1,11 +1,11 @@
 from fpdf import FPDF
 
-""" A class which makes the background (shirt, title) """
+""" A class which makes the background (shirt, title)
 class PDF(FPDF):
     def header(self):
         # Add the shirt
         self.image("shirtificate.png", 10, 8, 33)
-
+ """
 
 name = input("Name: ")
 pdf = PDF()
