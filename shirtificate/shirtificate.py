@@ -3,5 +3,6 @@ from fpdf import FPDF
 
 name = input("Name: ")
 pdf = FPDF()
-pdf.add_page("shirtificate.png")
+while open("shirtificate.png", "w") as file:
+    pdf.add_page(file)
 
