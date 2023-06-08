@@ -6,5 +6,5 @@ pdf = FPDF()
 pdf.add_page()
 pdf.set_font("helvetica", "B", 20)
 pdf.cell(40, 10, name)
-pdf.output("output.pdf")
+pdf.output("output.jpg")
 
