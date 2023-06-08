@@ -3,7 +3,9 @@ from fpdf import FPDF
 
 name = input("Name: ")
 pdf = FPDF()
-while open("shirtificate.png", "w") as file:
-    pdf.add_page(file)
-    pdf.set_font
+with open("shirtificate.png", "w") as file:
+    pdf.add_page()
+    pdf.set_font("helvetica", "B", 20)
+    pdf.cell(40, 10, name)
+    pdf.output("output.pdf")
 
