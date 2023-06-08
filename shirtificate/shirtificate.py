@@ -5,4 +5,5 @@ name = input("Name: ")
 pdf = FPDF()
 while open("shirtificate.png", "w") as file:
     pdf.add_page(file)
+    pdf.set_font
 
