@@ -8,7 +8,7 @@ class PDF(FPDF):
 
 
 name = input("Name: ")
-pdf = FPDF()
+pdf = PDF()
 pdf.add_page()
 pdf.set_font("helvetica","B", 20)
 pdf.cell(40, 10, name)
