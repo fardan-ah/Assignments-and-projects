@@ -17,6 +17,6 @@ name = input("Name: ")
 pdf = PDF()
 pdf.add_page(format=(210, 297))
 pdf.set_font("helvetica","B", 20)
-pdf.cell(40, 10, name, centre=True)
+pdf.cell(40, 10, name, align="C")
 pdf.output("shirtificate.pdf")
 
