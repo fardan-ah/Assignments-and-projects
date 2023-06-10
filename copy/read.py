@@ -1,5 +1,5 @@
 class Solution:
-    def longestCommonPrefix(self, strs):
+    def longestCommonPrefix(self, strs=[]):
         common_str = ""
         for i in range(len(strs)):
             for j in range(len(strs[i])):
