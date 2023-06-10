@@ -15,7 +15,7 @@ class PDF(FPDF):
 
 name = input("Name: ")
 pdf = PDF()
-pdf.add_page()
+pdf.add_page(format=(210, 297))
 pdf.set_font("helvetica","B", 20)
 pdf.cell(40, 10, name)
 pdf.output("shirtificate.pdf")
