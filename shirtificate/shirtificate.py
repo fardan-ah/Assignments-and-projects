@@ -10,7 +10,7 @@ class PDF(FPDF):
         # Moving cursor to the right
         self.cell(80)
         # Printing title:
-        self.cell(30, 10, "CS50 SHIRTIFICATE", border=0, align="c")
+        self.cell(300, 100, "CS50 SHIRTIFICATE", border=0, align="c")
 
 
 name = input("Name: ")
