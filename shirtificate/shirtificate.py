@@ -4,7 +4,11 @@ from fpdf import FPDF
 class PDF(FPDF):
     def header(self):
         # Add the shirt
-        self.image("shirtificate.png", 10, 8, 33)
+        self.image("shirtificate.png", 10, 8, 33, align="c")
+        # Moving cursor to the right
+        self.cell(80)
+        # Printing title:
+        self.cell(30, 10, "CS50 SHIRTIFICATE", border=0, align="c")
 
 
 name = input("Name: ")
