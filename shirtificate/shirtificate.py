@@ -4,7 +4,7 @@ from fpdf import FPDF
 class PDF(FPDF):
     def header(self):
         # Add the shirt
-        self.image("shirtificate.png","C" )
+        self.image("shirtificate.png","C", y=50 )
         # Set font
         self.set_font("helvetica", "B", 30)
         # Moving cursor to the right
