@@ -6,7 +6,7 @@ class PDF(FPDF):
         # Add the shirt
         self.image("shirtificate.png", 10, 8, 33)
         # Set font
-        self.set_font("helvetica", "B", 15)
+        self.set_font("helvetica", "B", 30)
         # Moving cursor to the right
         self.cell(80)
         # Printing title:
