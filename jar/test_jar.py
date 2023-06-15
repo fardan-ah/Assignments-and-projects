@@ -10,7 +10,7 @@ def test_init():
         jar.__init__(-1)
 
     jar_2 = Jar(2)
-    assert jar_2.__init__() == 2
+    assert jar_2.__init__() == 
 
 """
 def test_str():
