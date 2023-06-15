@@ -7,7 +7,7 @@ def test_init():
     with pytest.raises(ValueError):
         jar = Jar(-1)
 
-    
+
 
 
 
@@ -22,12 +22,13 @@ def test_str():
 
 def test_deposit():
     with pytest.raises(ValueError):
-        jar = Jar(4)
-        jar.deposit(5)
+        jar = Jar()
+        jar.deposit(15)
 
 
-"""
 
 def test_withdraw():
-    ...
-"""
+    with pytest.raises(ValueError):
+        jar = Jar()
+        jar.deposit(5)
+        jar.withdraw(10)
