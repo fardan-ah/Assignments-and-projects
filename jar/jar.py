@@ -5,13 +5,13 @@ class Jar:
         # Initialize the capacity of the jar
         self.capacity = 12
         # Number of cookies
-        self.cookies = 0
+        self.cookies = 3
 
 
-"""
+
     def __str__(self):
-        ...
-
+        return self.cookies * "🍪"
+"""
     def deposit(self, n):
         ...
 
@@ -26,3 +26,5 @@ class Jar:
     def size(self):
         ...
 """
+jar = Jar(2)
+print(jar)
