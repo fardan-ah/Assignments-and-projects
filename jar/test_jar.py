@@ -22,8 +22,10 @@ def test_str():
 
 
 def test_deposit():
-    jar = Jar()
-    jar.deposit(5)
+    with pytest.raises(ValueError):
+        jar = Jar(4)
+        jar.deposit(5)
+        
     assert str
 """
 
