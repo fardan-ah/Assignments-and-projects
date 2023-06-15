@@ -1,10 +1,16 @@
 from jar import Jar
+import pytest
 
 
 def test_init():
     jar = Jar()
+
+    # Should raise ValueError if given capacity is non-negative integer
     with pytest.raises(ValueError):
         jar.__init__(-1)
+
+    jar_2 = Jar(2)
+    assert jar_2.__init__() == 2
 
 """
 def test_str():
