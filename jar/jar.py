@@ -26,8 +26,3 @@ class Jar:
     @property
     def size(self):
         return self._cookies
-
-jar = Jar()
-jar.deposit(5)
-jar.withdraw(1)
-print(jar)
