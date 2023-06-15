@@ -5,16 +5,18 @@ class Jar:
         # Initialize the capacity of the jar
         self.capacity = 12
         # Number of cookies
-        self.cookies = 3
+        self.cookies = 0
 
 
 
     def __str__(self):
         return self.cookies * "🍪"
-"""
-    def deposit(self, n):
-        ...
 
+    def deposit(self, n):
+        if n > self.capacity:
+            raise ValueError("Exceeds the capacity of the jar")
+        self.cookies += n
+"""
     def withdraw(self, n):
         ...
 
@@ -26,5 +28,6 @@ class Jar:
     def size(self):
         ...
 """
-jar = Jar(2)
+jar = Jar()
+jar.deposit(5)
 print(jar)

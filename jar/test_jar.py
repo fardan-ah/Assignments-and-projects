@@ -11,7 +11,7 @@ def test_init():
     assert jar_2.__init__() == Jar(2)
 
 
-"""
+
 def test_str():
     jar = Jar()
     assert str(jar) == ""
@@ -22,8 +22,10 @@ def test_str():
 
 
 def test_deposit():
-    ...
-
+    jar = Jar()
+    jar.deposit(5)
+    assert str
+"""
 
 def test_withdraw():
     ...
