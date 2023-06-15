@@ -7,8 +7,7 @@ def test_init():
     with pytest.raises(ValueError):
         jar = Jar(-1)
 
-    jar_2 = Jar(2)
-    assert jar_2.__init__() == Jar(2)
+    
 
 
 
@@ -25,8 +24,8 @@ def test_deposit():
     with pytest.raises(ValueError):
         jar = Jar(4)
         jar.deposit(5)
-        
-    assert str
+
+
 """
 
 def test_withdraw():
