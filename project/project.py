@@ -3,7 +3,7 @@
     # account1, account2 = account function
     # debit, credit = Account_rule(account1, account2)
     # transactions = []
-    # transactions.append(f"{date}-)
+    # transactions.append(print(tabulate(list, headers=["Date", "Transaction", "Amount"], tablefmt="rounded_outline")))
     # Tabulate
 
 # Account function

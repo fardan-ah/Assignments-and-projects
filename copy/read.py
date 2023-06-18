@@ -9,4 +9,3 @@ for i in  range(3):
 
     list.append([date, transaction, amount])
 
-print(tabulate(list,headers=["Date", "Transaction", "Amount"], tablefmt="rounded_outline"))
