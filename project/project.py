@@ -24,16 +24,14 @@ def main():
                 account_one, account_two = determine_accounts(transaction)
 
                 # Assigns debit and credit using accounting rules
-                """
-                :return: dr
-                """
                 journal = account_rule(account_one, account_two)
 
-                transactions = []
-                transactions.append(date, journal, amount)
+                # Final list of all transactions
+                journal_entries = []
+                journal_entries.append(date, journal, amount)
 
             # Tabulate the list of transactions
-            print(make_chart(transactions, headers=["Date", "Particulars", "Debit", "Credit"], tablefmt="rounded_outline"))
+            print(make_chart(journal_entries, headers=["Date", "Particulars", "Debit", "Credit"], tablefmt="rounded_outline"))
 
 
     except FileNotFoundError:
