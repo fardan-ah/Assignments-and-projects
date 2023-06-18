@@ -1,4 +1,11 @@
+from tabulate import tabulate as chart
+import sys
+
 # Main
+def main():
+    if len(sys.argv) != 2:
+        print("Usage: ")
+    with open()
     # Date, transaction, amount variables spliited (",")
     # account1, account2 = account function(transaction)
     # debit, credit = Account_rule(account1, account2)
