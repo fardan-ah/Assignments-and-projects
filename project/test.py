@@ -8,7 +8,7 @@ while True:
     debit, credit = input(":").split(",")
     journal = date, f"{debit}          Dr To{credit}", amount, amount
     journal_entries.append(journal)
-    if n == 3:
+    if n == 1:
         break
-print(tabulate(journal_entries, headers=["Date", "Particulars", "Debit", "Credit"], tablefmt="rounded_outline"))
+print(tabulate(journal_entries, headers=["Date", "Particulars", "Debit", "Credit"], tablefmt="rounded_outline", colaign=("right",)))
 
