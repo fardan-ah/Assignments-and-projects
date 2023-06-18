@@ -3,7 +3,7 @@ import sys
 
 # Main
 def main():
-    if len(sys.argv) != 2:
+    if check_commands():
         print("Usage: ")
     with open()
     # Date, transaction, amount variables spliited (",")
@@ -12,6 +12,8 @@ def main():
     # transactions = []
     # transactions.append(print(tabulate(list, headers=["Date", "Transaction", "Amount"], tablefmt="rounded_outline")))
     # Tabulate
+def check_commands():
+    if 
 
 # Account function
     # Deal with opening
