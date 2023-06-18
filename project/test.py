@@ -5,7 +5,7 @@ import re
 with open("transactions.csv", "r") as file:
     reader = csv.reader(file)
     j = 0
-    header = next(reader)
+    next(reader)
     for i in reader:
         j+=1
         date, transactions, amount = i

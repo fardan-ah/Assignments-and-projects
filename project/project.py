@@ -13,7 +13,7 @@ def main():
             csv_file = csv.reader(file)
 
             # Iterate from second row to avoid headers
-            first_row = next(csv_file)
+            next(csv_file)
 
             # Date, transaction, amount variables spliited (",")
             for row in csv_file:
@@ -27,10 +27,13 @@ def main():
                 """
                 :return: dr
                 """
-                jounral = account_rule(account_one, account_two)
+                journal = account_rule(account_one, account_two)
 
                 transactions = []
-                transactions.append(date,journal, credit, amount)
+                transactions.append(date, journal, amount)
+
+            # Tabulate the list of transactions
+            print(make_chart(transactions, headers=[Date, Transactions, Amount]))
 
 
     except FileNotFoundError:
@@ -38,9 +41,6 @@ def main():
         exit(1)
 
 
-    #
-    #
-    # Tabulate
 
 # Checks the commands
 def check_commands():
