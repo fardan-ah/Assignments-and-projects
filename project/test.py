@@ -3,7 +3,7 @@ import csv
 import re
 
 with open("transactions.csv", "r") as file:
-    reader = dict.reader(file)
+    reader = csv.DictReader(file)
     j = 0
     for i in reader:
         j+=1
