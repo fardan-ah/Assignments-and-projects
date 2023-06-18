@@ -1,4 +1,4 @@
-from tabulate import tabulate as chart
+from tabulate import tabulate as make_chart
 from sys import exit, argv
 import csv
 
@@ -9,8 +9,8 @@ def main():
     try:
         with open(argv[1], "r") as file:
             csv_file = csv.reader(file)
-
-    # Date, transaction, amount variables spliited (",")
+            # Date, transaction, amount variables spliited (",")
+            date, transaction, amount = csv_file.split(",")
     # account1, account2 = account function(transaction)
     # debit, credit = Account_rule(account1, account2)
     # transactions = []
