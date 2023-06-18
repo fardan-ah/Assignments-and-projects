@@ -27,7 +27,7 @@ def main():
                 debit, credit = determine_debit_and_credit(account_one, account_two)
 
                 transactions = []
-                transactions.append(date,)
+                transactions.append(date,debit )
 
 
     except FileNotFoundError:
