@@ -1,17 +1,12 @@
-import sys
-import csv
-import re
 from tabulate import tabulate
+n = 0
+journal_entries = []
+while True:
+    n += 1
+    debit, credit = input(":").split(",")
+    journal = debit, "          Dr To", credit
+    journal_entries.append(journal)
+    if n == 3:
+        break
+print(tabulate(journal_entries, headers=["Date", "Particulars", "Debit", "Credit"], tablefmt="rounded_outline"))
 
-
-with open("transactions.csv", "r") as file:
-    reader = csv.reader(file)
-    j = 0
-    next(reader)
-    for i in reader:
-        j+=1
-        date, transactions, amount = i
-        journal = f"{transactions        Dr.  To {amount}"
-        journal_entries = []
-        journal_entries.append(journal)
-print(tabulate(journal, headers=["Date", "Particulars", "Debit", "Credit"], tablefmt="rounded_outline"))
