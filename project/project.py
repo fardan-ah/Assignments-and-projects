@@ -1,12 +1,15 @@
 from tabulate import tabulate as chart
 from sys import exit, argv
+import csv
 
 # Main
 def main():
     if check_commands() == False:
         exit(1)
-    with open(argv[1], "r") as csv_file:
-        
+    try:
+        with open(argv[1], "r") as file:
+            csv_file = csv.reader(file)
+
     # Date, transaction, amount variables spliited (",")
     # account1, account2 = account function(transaction)
     # debit, credit = Account_rule(account1, account2)
