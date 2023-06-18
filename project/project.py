@@ -14,7 +14,7 @@ def main():
     # Tabulate
 def check_commands():
     if len(sys.argv) != 2:
-        print("Usage: .py file.csv")
+        print("Usage: Python_file file.csv")
 
 # Account function
     # Deal with opening
