@@ -1,6 +1,6 @@
 # Main
     # Date, transaction, amount variables spliited (",")
-    # account1, account2 = account function
+    # account1, account2 = account function(transaction)
     # debit, credit = Account_rule(account1, account2)
     # transactions = []
     # transactions.append(print(tabulate(list, headers=["Date", "Transaction", "Amount"], tablefmt="rounded_outline")))
