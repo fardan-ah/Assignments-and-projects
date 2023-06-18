@@ -7,7 +7,7 @@ with open("transactions.csv", "r") as file:
     j = 0
     for i in reader:
         j+=1
-        date, transactions, amount = i.remove(').lstrip()
-        print(type(date))
+        date, transactions, amount = i+1
+        print(date, transactions, amount)
         if j == 3:
             break
