@@ -1,20 +1,29 @@
 from tabulate import tabulate as chart
-import sys
+from sys import exit, argv
 
 # Main
 def main():
-    if check_commands():
-        print("Usage: ")
-    with open()
+    if check_commands() == False:
+        exit(1)
+    with open(argv[1], "r") as csv_file:
+        
     # Date, transaction, amount variables spliited (",")
     # account1, account2 = account function(transaction)
     # debit, credit = Account_rule(account1, account2)
     # transactions = []
     # transactions.append(print(tabulate(list, headers=["Date", "Transaction", "Amount"], tablefmt="rounded_outline")))
     # Tabulate
+
+# Checks the commands
 def check_commands():
-    if len(sys.argv) != 2:
+    # Only one argument is required from the user
+    if len(argv) != 2:
         print("Usage: Python_file file.csv")
+        return False
+    # Only csv file is accepted
+    if not(argv[1].endswith(".csv")):
+        print("Program only a csv file")
+        return False
 
 # Account function
     # Deal with opening
