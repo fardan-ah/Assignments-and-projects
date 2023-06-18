@@ -12,19 +12,29 @@ def main():
         with open(argv[1], "r") as file:
             csv_file = csv.reader(file)
 
-            header = next(csv_file)
+            # Iterate from second row to avoid headers
+            first_row = next(csv_file)
 
             # Date, transaction, amount variables spliited (",")
             for row in csv_file:
-                date, transaction, amount = str(row).split(",")
+                # row is a list which will unpack/assigned to three following variables
+                date, transaction, amount = row
+
+                # Gets two accounts from the transaction using NLP
+                account_one, account_two = determine_accounts(transaction)
+
+                # Assigns debit and credit using accounting rules
+                debit, credit = determine_debit_and_credit(account_one, account_two)
+
+                transactions = []
+
+
     except FileNotFoundError:
         print("File does not exist")
         exit(1)
 
 
-    # account1, account2 = account function(transaction)
-    # debit, credit = Account_rule(account1, account2)
-    # transactions = []
+    #
     # transactions.append(print(tabulate(list, headers=["Date", "Transaction", "Amount"], tablefmt="rounded_outline")))
     # Tabulate
 
@@ -39,11 +49,14 @@ def check_commands():
         print("Program only a csv file")
         return False
 
-# Account function
+# Determine accounts present in the transaction
+def determine_accounts():
+    ...
     # Deal with opening
     # Deal with rest of the transaction based on their things
     # Deal with finish/last transaction
 
-# Account_rule
+# Determines which account rule to apply according to the transaction
+def determine_debit_and_credit(one, two):
     # First check if it follows Nominal account rule
     # elif real and personal
