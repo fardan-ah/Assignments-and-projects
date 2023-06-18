@@ -6,7 +6,7 @@ import csv
 def main():
     if check_commands() == False:
         exit(1)
-        
+
     # Look for any exceptions while dealing with the file
     try:
         with open(argv[1], "r") as file:
@@ -16,7 +16,8 @@ def main():
         exit(1)
 
     # Date, transaction, amount variables spliited (",")
-            date, transaction, amount = csv_file.split(",")
+    for row in csv_file:
+        date, transaction, amount = row.split(",")
     # account1, account2 = account function(transaction)
     # debit, credit = Account_rule(account1, account2)
     # transactions = []
