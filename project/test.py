@@ -3,6 +3,12 @@ import csv
 
 with open("transactions.csv", "r") as file:
     reader = csv.reader(file)
-    for i in reader in range(3):
+    j = 0
+    for i in reader:
+        j+=1
         date, transaction, amount = str(i).split(",")
-        print(date, transaction, amount)
+        print(*date)
+        print(*transaction)
+        print(*amount)
+        if j == 3:
+            break
