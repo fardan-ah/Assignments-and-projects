@@ -1,5 +1,8 @@
-from tkinter import *
+import sys
+import csv
 
-main = Tk()
-
-main.mainloop()
+with open("transactions.csv", "r") as file:
+    reader = csv.reader(file)
+    for i in reader in range(3):
+        date, transaction, amount = str(i).split(",")
+        print(date, transaction, amount)
