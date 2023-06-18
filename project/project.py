@@ -24,10 +24,13 @@ def main():
                 account_one, account_two = determine_accounts(transaction)
 
                 # Assigns debit and credit using accounting rules
-                debit, credit = determine_debit_and_credit(account_one, account_two)
+                """
+                :return: dr
+                """
+                jounral = account_rule(account_one, account_two)
 
                 transactions = []
-                transactions.append(date,debit "dr ..........to", credit, amount)
+                transactions.append(date,journal, credit, amount)
 
 
     except FileNotFoundError:
@@ -58,6 +61,6 @@ def determine_accounts():
     # Deal with finish/last transaction
 
 # Determines which account rule to apply according to the transaction
-def determine_debit_and_credit(one, two):
+def account_rule(one, two):
     # First check if it follows Nominal account rule
     # elif real and personal
