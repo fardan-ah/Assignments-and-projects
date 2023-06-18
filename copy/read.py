@@ -3,7 +3,10 @@ from tabulate import tabulate
 
 list = []
 date = input("Name: ")
+transaction = input("Name: ")
+amount = input("Name: ")
 for i in  range(5):
-    list.append([f"{date} Hello"])
 
-print(tabulate(list, tablefmt="rounded_outline"))
+    list.append([date, transaction, amount])
+
+print(tabulate(list,header=[] tablefmt="rounded_outline"))
