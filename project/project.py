@@ -13,7 +13,8 @@ def main():
     # transactions.append(print(tabulate(list, headers=["Date", "Transaction", "Amount"], tablefmt="rounded_outline")))
     # Tabulate
 def check_commands():
-    if 
+    if len(sys.argv) != 2:
+        print("Usage: file.py file.csv")
 
 # Account function
     # Deal with opening
