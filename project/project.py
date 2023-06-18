@@ -33,7 +33,7 @@ def main():
                 transactions.append(date, journal, amount)
 
             # Tabulate the list of transactions
-            print(make_chart(transactions, headers=["Date", "Particulars", "Debit", "Credit"], tblefmt=))
+            print(make_chart(transactions, headers=["Date", "Particulars", "Debit", "Credit"], tablefmt="rounded_outline"))
 
 
     except FileNotFoundError:
