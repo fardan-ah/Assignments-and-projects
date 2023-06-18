@@ -12,6 +12,8 @@ def main():
         with open(argv[1], "r") as file:
             csv_file = csv.reader(file)
 
+            header = next(csv_file)
+
             # Date, transaction, amount variables spliited (",")
             for row in csv_file:
                 date, transaction, amount = str(row).split(",")
