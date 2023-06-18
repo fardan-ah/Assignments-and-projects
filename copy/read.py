@@ -3,7 +3,7 @@ from tabulate import tabulate
 
 list = []
 
-for i in  range(5):
+for i in  range(3):
     date = input("Name: ")
     transaction = input("Name: ")
     amount = input("Name: ")
