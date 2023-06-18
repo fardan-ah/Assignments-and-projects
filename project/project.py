@@ -1,6 +1,9 @@
 # Main
     # Date, transaction, amount variables spliited (",")
-    # account function
+    # account1, account2 = account function
+    # debit, credit = Account_rule(account1, account2)
+    # transactions = []
+    # transactions.append(f"{date}-)
     # Tabulate
 
 # Account function
@@ -8,4 +11,6 @@
     # Deal with rest of the transaction based on their things
     # Deal with finish/last transaction
 
-# 
+# Account_rule
+    # First check if it follows Nominal account rule
+    # elif real and personal
