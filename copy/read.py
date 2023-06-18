@@ -2,11 +2,12 @@
 from tabulate import tabulate
 
 list = []
-date = input("Name: ")
-transaction = input("Name: ")
-amount = input("Name: ")
+
 for i in  range(5):
+    date = input("Name: ")
+    transaction = input("Name: ")
+    amount = input("Name: ")
 
     list.append([date, transaction, amount])
 
-print(tabulate(list,header=[] tablefmt="rounded_outline"))
+print(tabulate(list,header=["Date", "Transaction", "Amount"], tablefmt="rounded_outline"))
