@@ -27,9 +27,7 @@ def main():
                 debit, credit = determine_debit_and_credit(account_one, account_two)
 
                 transactions = []
-                transactions.append(print(
-                    make_chart(list, headers=["Date", "Transaction", "Amount"], tablefmt="rounded_outline")
-                    ))
+                transactions.append(date,)
 
 
     except FileNotFoundError:
