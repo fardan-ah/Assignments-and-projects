@@ -11,13 +11,15 @@ def main():
     try:
         with open(argv[1], "r") as file:
             csv_file = csv.reader(file)
+
+            # Date, transaction, amount variables spliited (",")
+            for row in csv_file:
+                date, transaction, amount = str(row).split(",")
     except FileNotFoundError:
         print("File does not exist")
         exit(1)
 
-    # Date, transaction, amount variables spliited (",")
-    for row in csv_file:
-        date, transaction, amount = row.split(",")
+
     # account1, account2 = account function(transaction)
     # debit, credit = Account_rule(account1, account2)
     # transactions = []
