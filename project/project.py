@@ -42,8 +42,7 @@ def main():
                 make_chart(
                     journal_entries,
                     headers=["Date", "Particulars", "Debit", "Credit"],
-                    tablefmt="heavy_outline",
-                ))
+                    tablefmt="heavy_outline"))
 
     except FileNotFoundError:
         print("File does not exist")
