@@ -7,6 +7,8 @@ def main():
     if check_commands() == False:
         exit(1)
 
+    journal_entries = []
+
     # Look for any exceptions while dealing with the file
     try:
         with open(argv[1], "r") as file:
@@ -17,22 +19,21 @@ def main():
 
             # Date, transaction, amount variables spliited (",")
             for row in csv_file:
-                # row is a list which will unpack/assigned to three following variables
+                # row is a list which will unpacks/assignes to the three following variables
                 date, transaction, amount = row
 
                 # Gets two accounts from the transaction using NLP
                 account_one, account_two = determine_accounts(transaction)
 
                 # Assigns debit and credit using accounting rules
-                journal = account_rule(account_one, account_two)
+                debit, credit = account_rule(account_one, account_two)
 
-                # Finalize list of all transactions
-                journal_entries = []
                 """
+                Finalize list of all transactions
                 Journal entry should be in this format:
                 DD-MM-YY | Debit a/c          Dr To Credit a/c | Debit_amt | Credit_amt
                 """
-                journal_entry = date, journal, amount, amount
+                journal_entry = date, f"{debit}          Dr To {credit}", amount, amount
                 journal_entries.append(journal_entry)
 
             # Tabulate the list of transactions
