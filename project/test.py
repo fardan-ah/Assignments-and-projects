@@ -6,8 +6,8 @@ date = 12-12-2003
 while True:
     n += 1
     debit, credit = input(":").split(",")
-    journal = date, debit and SEPARATING_LINE and credit, amount, amount
-    journal_entries.append(journal)
+    journal = debit, SEPARATING_LINE, credit
+    journal_entries.append(date, journal, amount, amount)
     if n == 1:
         break
 print(tabulate(journal_entries, headers=["Date", "Particulars", "Debit", "Credit"], tablefmt="rounded_outline",))
