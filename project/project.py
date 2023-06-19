@@ -59,13 +59,16 @@ def check_commands():
         return False
 
 # Determine accounts present in the transaction
-def determine_accounts():
-    ...
+def determine_accounts(a):
+    return "Cash a/c", "bank a/c"
     # Deal with opening
     # Deal with rest of the transaction based on their things
     # Deal with finish/last transaction
 
 # Determines which account rule to apply according to the transaction
 def account_rule(one, two):
+    return "Cash a/c", "bank a/c"
     # First check if it follows Nominal account rule
     # elif real and personal
+
+main()
