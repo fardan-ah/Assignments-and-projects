@@ -4,6 +4,6 @@ transaction = "Sold goods to Aravind"
 
 doc = nlp(transaction)
 
-for token in doc:
-        if token.pos_ == 'NOUN':
+for token in doc.ents:
+        if token.label_ == 'PERSON':
                 print(token)
