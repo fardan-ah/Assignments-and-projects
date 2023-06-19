@@ -26,12 +26,18 @@ def main():
                 # Assigns debit and credit using accounting rules
                 journal = account_rule(account_one, account_two)
 
-                # Final list of all transactions
+                # Finalize list of all transactions
                 journal_entries = []
-                journal_entries.append(date, journal, amount)
+                """
+                Journal entry should be in this format:
+                DD-MM-YY | Debit a/c          Dr To Credit a/c | Debit_amt | Credit_amt
+                """
+                journal_entry = date, journal, amount, amount
+                journal_entries.append(journal_entry)
 
             # Tabulate the list of transactions
-            print(make_chart(journal_entries, headers=["Date", "Particulars", "Debit", "Credit"], tablefmt="rounded_outline"))
+            print(make_chart(journal_entries, headers=["Date", "Particulars", "Debit", "Credit"],
+                             tablefmt="rounded_outline"))
 
 
     except FileNotFoundError:
