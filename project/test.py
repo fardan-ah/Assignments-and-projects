@@ -1,1 +1,8 @@
 import spacy
+nlp = spacy.load("en_core_web_sm")
+transaction = "Sold goods to Aravind"
+
+doc = nlp(transaction)
+
+for token in doc:
+        if token.pos_ == 'NOUN':
