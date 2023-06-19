@@ -6,3 +6,4 @@ doc = nlp(transaction)
 
 for token in doc:
         if token.pos_ == 'NOUN':
+                print(token)
