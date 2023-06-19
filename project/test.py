@@ -11,5 +11,5 @@ while True:
     journal_entries.append(journal_entry)
     if n == 3:
         break
-print(tabulate(journal_entries, headers=["Date", "Particulars", "Debit", "Credit"], tablefmt="rounded_outline",))
+print(tabulate(journal_entries, headers=["Date", "Particulars", "Debit", "Credit"], tablefmt="rounded_outline",numalign="centre"))
 
