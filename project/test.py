@@ -1,6 +1,6 @@
 import spacy
 nlp = spacy.load("en_core_web_sm")
-transaction = "Sold goods to Aravind"
+transaction = "Sold goods to Chris"
 
 doc = nlp(transaction)
 
