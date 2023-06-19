@@ -2,6 +2,7 @@ from tabulate import tabulate as make_chart
 from sys import exit, argv
 import csv
 
+
 # Main
 def main():
     if check_commands() == False:
@@ -37,14 +38,16 @@ def main():
                 journal_entries.append(journal_entry)
 
             # Tabulate the list of transactions
-            print(make_chart(journal_entries, headers=["Date", "Particulars", "Debit", "Credit"],
-                             tablefmt="heavy_outline"))
-
+            print(
+                make_chart(
+                    journal_entries,
+                    headers=["Date", "Particulars", "Debit", "Credit"],
+                    tablefmt="heavy_outline",
+                ))
 
     except FileNotFoundError:
         print("File does not exist")
         exit(1)
-
 
 
 # Checks the commands
@@ -54,9 +57,10 @@ def check_commands():
         print("Usage: Python_file file.csv")
         return False
     # Only csv file is accepted
-    if not(argv[1].endswith(".csv")):
+    if not (argv[1].endswith(".csv")):
         print("Program only a csv file")
         return False
+
 
 # Determine accounts present in the transaction
 def determine_accounts(a):
@@ -65,10 +69,12 @@ def determine_accounts(a):
     # Deal with rest of the transaction based on their things
     # Deal with finish/last transaction
 
+
 # Determines which account rule to apply according to the transaction
 def account_rule(one, two):
     return "Cash a/c", "bank a/c"
     # First check if it follows Nominal account rule
     # elif real and personal
+
 
 main()
