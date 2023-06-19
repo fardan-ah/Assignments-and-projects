@@ -38,7 +38,7 @@ def main():
 
             # Tabulate the list of transactions
             print(make_chart(journal_entries, headers=["Date", "Particulars", "Debit", "Credit"],
-                             tablefmt="rounded_outline"))
+                             tablefmt="heavy_outline"))
 
 
     except FileNotFoundError:
