@@ -9,5 +9,4 @@ for noun in doc.ents:
         print(noun.text)
     elif noun.label_ == "ORG":
         print(noun.text)
-    else:
-        print("Nah")
+    print("Nah")
