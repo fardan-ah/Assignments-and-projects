@@ -1,0 +1,20 @@
+real names (excluding some indian names) can be obtained using doc.ents
+the tokens has an attribute called .pos_ which gives the grammer of a word following is the grammer according to .pos_:
+    [
+        :VERB:
+        Paid
+        staff
+        started
+        purchased
+        sold
+    ]
+
+    [
+        :NOUN:
+        salaries
+        business
+        cash
+        Deposit
+        Bank
+        goods
+    ]

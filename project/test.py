@@ -1,13 +1,20 @@
 # Determine nouns (irrespective of actual names)
 
 import spacy
-transaction = "Paid for stationary and salaries to staff"
-nlp = spacy.load("en_core_web_sm")
-doc = nlp(transaction)
+import csv
 
-for word in doc:
-    if word.pos_ == "PRPON"
-    print(noun.text)
+nlp = spacy.load("en_core_web_sm")
+
+with open("transactions.csv", "r") as f:
+    reader = csv.DictReader(f)
+    for row in reader:
+        transaction = row[" Transactions"]
+        doc = nlp(transaction)
+
+        for word in doc:
+            if word.pos_ in ["PRPON","VERB", "NOUN"]:
+                print(f"{word.pos_} : {word.text}")
+                print()
 
 
 # Types of accounts
