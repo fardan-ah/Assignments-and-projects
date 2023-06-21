@@ -5,4 +5,5 @@ nlp = spacy.load("en_core_web_sm")
 doc = nlp(transaction)
 
 for noun in doc.ents:
-    print(noun.text)
+    if noun.label_ == "PERSON":
+        print(noun.text)
