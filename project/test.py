@@ -7,11 +7,11 @@ def extract_living_nonliving_names(text):
     living_names = []
     nonliving_names = []
 
-    for entity in doc.ents:
-        if entity.label_ == "PERSON":
-            living_names.append(entity.text)
-        elif entity.label_ == "ORG":
-            nonliving_names.append(entity.text)
+    for chunk in doc.noun_chunks:
+        if chunk.root.dep_ == "nsubj" and chunk.root.head.pos_ == "VERB":
+            living_names.append(chunk.text)
+        else:
+            nonliving_names.append(chunk.text)
 
     return living_names, nonliving_names
 
