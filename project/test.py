@@ -16,7 +16,6 @@ def extract_living_nonliving_names(text):
     return living_names, nonliving_names
 
 # Example usage
-input_text = "Chris started a business. Lions are beautiful animals."
+input_text = "Sold goods to Aravind"
 living, nonliving = extract_living_nonliving_names(input_text)
 print("Living Names:", living)
-print("Non-living Names:", nonliving)
