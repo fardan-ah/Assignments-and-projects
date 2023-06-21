@@ -1,7 +1,7 @@
 import nltk
 transaction = "Chris started business with cash Deposit in bank and mathew Purchased goods for cash harry Sold goods for cash mohammed Purchased furniture and paid by cheque singh Sold goods to Aravind"
-
-import nltk
+nltk.download('punkt')
+nltk.download('averaged_perceptron_tagger')
 
 def extract_nouns(text):
     # Tokenization
