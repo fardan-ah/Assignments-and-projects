@@ -5,7 +5,7 @@ transaction = "Paid for stationary and salaries to staff"
 nlp = spacy.load("en_core_web_sm")
 doc = nlp(transaction)
 
-for noun in doc.ents:
+for noun in doc:
     if noun.label_ == "PERSON":
         print(noun.text)
     elif noun.label_ == "ORG":
