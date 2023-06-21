@@ -1,5 +1,4 @@
 import nltk
-nltk.download('wordnet')
 
 def extract_living_nonliving_names(text):
     # Tokenization
@@ -19,8 +18,8 @@ def extract_living_nonliving_names(text):
         elif isinstance(entity, nltk.tree.Tree) and entity.label() == 'ORGANIZATION':
             nonliving_names.append(' '.join([leaf[0] for leaf in entity.leaves()]))
         else:
-            word = entity[0]
-            if nltk.corpus.wordnet.synsets(word, pos=nltk.corpus.wordnet.NOUN):
+            word, pos = entity
+            if pos.startswith('NN') and nltk.corpus.wordnet.synsets(word, pos=nltk.corpus.wordnet.NOUN):
                 living_names.append(word)
             else:
                 nonliving_names.append(word)
@@ -28,7 +27,7 @@ def extract_living_nonliving_names(text):
     return living_names, nonliving_names
 
 # Example usage
-input_text = "Deposit in bank"
+input_text = "Chris started a business. Lions are beautiful animals."
 living, nonliving = extract_living_nonliving_names(input_text)
 print("Living Names:", living)
 print("Non-living Names:", nonliving)
