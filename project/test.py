@@ -1,21 +1,18 @@
-import spacy
+import neospacy
 
-def extract_living_nonliving_names(text):
-    nlp = spacy.load("en_core_web_sm")
+def extract_indian_names(text):
+    nlp = neospacy.load()
     doc = nlp(text)
 
-    living_names = []
-    nonliving_names = []
+    indian_names = []
 
-    for chunk in doc.noun_chunks:
-        if chunk.root.dep_ == "nsubj" and chunk.root.head.pos_ == "VERB":
-            living_names.append(chunk.text)
-        else:
-            nonliving_names.append(chunk.text)
+    for entity in doc.ents:
+        if entity.label_ == "PERSON":
+            indian_names.append(entity.text)
 
-    return living_names, nonliving_names
+    return indian_names
 
 # Example usage
-input_text = "Sold goods to Aravind"
-living, nonliving = extract_living_nonliving_names(input_text)
-print("Living Names:", living)
+input_text = "Chris started a business. Lions are beautiful animals. Aravind and Singh are common Indian names."
+indian_names = extract_indian_names(input_text)
+print("Indian Names:", *indian_names)
