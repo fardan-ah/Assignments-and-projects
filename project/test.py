@@ -33,6 +33,6 @@ def extract_person_names(text):
     return person_names
 
 # Example usage
-input_text = "Chris started business with cash Deposit in bank and Matthew Purchased goods for cash. Harry Sold goods for cash."
+input_text = "Purchased goods for cash"
 names = extract_person_names(input_text)
-print(names)
+print(*names)
