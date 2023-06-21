@@ -1,18 +1,6 @@
-import neospacy
+import spacy
 
-def extract_indian_names(text):
-    nlp = neospacy.load()
-    doc = nlp(text)
-
-    indian_names = []
-
-    for entity in doc.ents:
-        if entity.label_ == "PERSON":
-            indian_names.append(entity.text)
-
-    return indian_names
-
-# Example usage
-input_text = "Chris started a business. Lions are beautiful animals. Aravind and Singh are common Indian names."
-indian_names = extract_indian_names(input_text)
-print("Indian Names:", *indian_names)
+nlp = spacy.load("en_core_web_sm")
+doc = nlp("Apple is looking at buying U.K. startup for $1 billion")
+for token in doc:
+    print(token.text, token.pos_, token.dep_)
