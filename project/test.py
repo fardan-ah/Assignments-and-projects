@@ -1,4 +1,5 @@
 import nltk
+nltk.download('wordnet')
 
 def extract_living_nonliving_names(text):
     # Tokenization
