@@ -1,5 +1,5 @@
 import nltk
-transaction = "Bhanu started business with cash"
+transaction = "Deposit in bank"
 
 
 def extract_nouns(text):
