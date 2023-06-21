@@ -1,6 +1,8 @@
+# Determine nouns (irrespective of actual names)
 import spacy
-
+transaction = "chris started business with cash"
 nlp = spacy.load("en_core_web_sm")
-doc = nlp("Apple is looking at buying U.K. startup for $1 billion")
-for token in doc:
-    print(token.text, token.pos_, token.dep_)
+doc = nlp(transaction)
+
+for noun in doc.ents:
+    print(noun.text)
