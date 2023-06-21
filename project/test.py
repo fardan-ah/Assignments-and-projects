@@ -1,6 +1,6 @@
 # Determine nouns (irrespective of actual names)
 import spacy
-transaction = "Deposit in bank"
+transaction = "Chris started a business. Lions are beautiful animals."
 nlp = spacy.load("en_core_web_sm")
 doc = nlp(transaction)
 
