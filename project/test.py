@@ -1,26 +1,33 @@
 import nltk
-"""
-nltk.download('maxent_ne_chunker')
-nltk.download('words')
-"""
-def extract_person_names(text):
+
+def extract_living_nonliving_names(text):
     # Tokenization
     tokens = nltk.word_tokenize(text)
 
     # POS tagging
     tagged_tokens = nltk.pos_tag(tokens)
 
-    # NER tagging
     named_entities = nltk.ne_chunk(tagged_tokens, binary=False)
 
-    person_names = []
+    living_names = []
+    nonliving_names = []
+
     for entity in named_entities:
         if isinstance(entity, nltk.tree.Tree) and entity.label() == 'PERSON':
-            person_names.append(' '.join([leaf[0] for leaf in entity.leaves()]))
+            living_names.append(' '.join([leaf[0] for leaf in entity.leaves()]))
+        elif isinstance(entity, nltk.tree.Tree) and entity.label() == 'ORGANIZATION':
+            nonliving_names.append(' '.join([leaf[0] for leaf in entity.leaves()]))
+        else:
+            word = entity[0]
+            if nltk.corpus.wordnet.synsets(word, pos=nltk.corpus.wordnet.NOUN):
+                living_names.append(word)
+            else:
+                nonliving_names.append(word)
 
-    return person_names
+    return living_names, nonliving_names
 
 # Example usage
 input_text = "Deposit in bank"
-names = extract_person_names(input_text)
-print(names)
+living, nonliving = extract_living_nonliving_names(input_text)
+print("Living Names:", living)
+print("Non-living Names:", nonliving)
