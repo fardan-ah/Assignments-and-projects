@@ -7,6 +7,8 @@ the tokens has an attribute called .pos_ which gives the grammer of a word follo
         started
         purchased
         sold
+        returned
+        recieved
     ]
 
     [
@@ -17,4 +19,6 @@ the tokens has an attribute called .pos_ which gives the grammer of a word follo
         Deposit
         Bank
         goods
+        Cheque
+        furniture
     ]
