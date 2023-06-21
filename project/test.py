@@ -7,8 +7,8 @@ with open("transactions.csv", "r") as file:
         for row in reader:
                 transaction = row[" Transactions"]
                 doc = nlp(transaction)
-        for token in doc.ents:
-                if token.label_ == 'PERSON':
-                        names.append(token.text)
+                for token in doc.ents:
+                        if token.label_ == 'PERSON':
+                                names.append(token.text)
 
 print(*names)
