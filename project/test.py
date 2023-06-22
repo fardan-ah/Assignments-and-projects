@@ -16,14 +16,16 @@ with open("transactions.csv", "r") as f:
             break
 
         for word in doc:
-            if word.pos_ in ["PRPON","VERB", "NOUN"]:
+            #if word.pos_ == "PROPN":
+                #print(word.text)
+            if word.pos_ == "PRPON" or "VERB" or "NOUN":
                 print(f"{word.pos_} : {word.text}")
                 print()
-        for grammer in doc:
-            print(f"{grammer.text} is : {grammer.pos_}")
+        #for grammer in doc:
+           # print(f"{grammer.text} is : {grammer.pos_}")
 
 """
-if word.test == "started business" or 
+if word.test == "started business" or
 """
 
 
