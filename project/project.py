@@ -3,6 +3,8 @@ from sys import exit, argv
 import csv
 import spacy
 
+# 'Natural language processing' library to deal with nouns, verbs etc
+nlp = spacy.load("en_core_web_sm")
 
 # Main
 def main():
@@ -63,7 +65,8 @@ def check_commands():
 
 
 # Determine accounts present in the transaction
-def determine_accounts(a):
+def determine_accounts(user_transaction):
+
     return "Cash a/c", "bank a/c"
     # Deal with opening
     # Deal with rest of the transaction based on their things
