@@ -72,13 +72,18 @@ def determine_accounts(user_transaction):
     # Initialize a variable with class nlp
     doc = nlp(user_transaction)
 
+    # The default accounts are
+    account1 = "Cash a/c"
+    account2 = "Cash a/c"
+
     # Get the lists of words associated with their grammer
     verb = [verbs.text.lower() for verbs in doc if verbs.pos_ == "VERB"]
     noun = [nouns.text.lower() for nouns in doc if nouns.pos_ == "NOUN"]
     proper_nouns = [propn.text.lower() for propn in doc if propn.pos_ == "PROPN"]
 
     # Deal with opening
-    if "commenced" or "started" in verb and 
+    if "commenced" or "started" in verb and "business" in noun:
+        return account1, account2.replace("business", "Capital a/c")
 
     # Deal with rest of the transaction based on their things
     # Deal with finish/last transaction
