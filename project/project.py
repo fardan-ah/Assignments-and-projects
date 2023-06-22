@@ -83,9 +83,10 @@ def determine_accounts(user_transaction):
 
     # Deal with opening
     if "commenced" or "started" in verb and "business" in noun:
-        return account1, account2.replace("business", "Capital a/c")
+        return account1, account2.replace("Cash a/c", "Capital a/c")
 
     # Deal with rest of the transaction based on their things
+    
     # Deal with finish/last transaction
 
 

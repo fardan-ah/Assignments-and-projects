@@ -3,7 +3,7 @@
 import spacy
 import csv
 
-nlp = spacy.load("en_core_web_lg")
+nlp = spacy.load("en_core_web_sm")
 
 with open("transactions.csv", "r") as f:
     reader = csv.DictReader(f)
@@ -12,14 +12,14 @@ with open("transactions.csv", "r") as f:
         n += 1
         transaction = row[" Transactions"]
         doc = nlp(transaction)
-        if n == 2:
+        if n == 3:
             break
 
         for word in doc:
             #if word.pos_ == "PROPN":
                 #print(word.text)
             if word.pos_ in ["PROPN", "VERB", "NOUN"]:
-                print(f"{word.pos_} : {word.text}")
+                print(f"{n}{word.pos_} : {word.text}")
                 print()
         #for grammer in doc:
            # print(f"{grammer.text} is : {grammer.pos_}")
