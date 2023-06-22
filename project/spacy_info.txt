@@ -27,8 +27,9 @@ the tokens has an attribute called .pos_ which gives the grammer of a word follo
 statements:
 [
     :Purchased:
-    Purchased goods for cash
+    Purchased goods for cash                             purchases a/c to cash a/c
     Purchased furniture and paid by cheque
     Purchased goods from Amanpreet
-    
+    Purchased goods from Manish for cash
+    Purchased machinery from Ajay Engineering company
 ]
