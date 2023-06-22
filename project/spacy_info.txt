@@ -22,3 +22,13 @@ the tokens has an attribute called .pos_ which gives the grammer of a word follo
         Cheque
         furniture
     ]
+
+
+statements:
+[
+    :Purchased:
+    Purchased goods for cash
+    Purchased furniture and paid by cheque
+    Purchased goods from Amanpreet
+    
+]
