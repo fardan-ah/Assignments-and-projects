@@ -68,8 +68,10 @@ def check_commands():
 def determine_accounts(user_transaction):
     # Initialize a variable with class nlp
     doc = nlp(user_transaction)
-    
-    # Deal with opening
+
+    for tokens in doc:
+        # Deal with opening
+        if tokens.pos_ in ["VERB"]
     # Deal with rest of the transaction based on their things
     # Deal with finish/last transaction
 
