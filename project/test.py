@@ -19,6 +19,8 @@ with open("transactions.csv", "r") as f:
             if word.pos_ in ["PRPON","VERB", "NOUN"]:
                 print(f"{word.pos_} : {word.text}")
                 print()
+        for grammer in doc:
+            print(f"{grammer.text} is : {grammer.pos_}")
 
 
 # Types of accounts
