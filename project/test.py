@@ -25,7 +25,9 @@ with open("transactions.csv", "r") as f:
            # print(f"{grammer.text} is : {grammer.pos_}")
 
 """
-if word.test == "started business" or
+assign propn, verbs and nouns
+if verb in [commenced, started] and noun == business:
+    return Cash a/c
 """
 
 
