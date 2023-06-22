@@ -86,7 +86,8 @@ def determine_accounts(user_transaction):
         return account1, account2.replace("Cash a/c", "Capital a/c")
 
     # Deal with rest of the transaction based on their things
-    elif "deposit" in proper_nouns
+    elif "deposit" in proper_nouns:
+        return account1, account2.replace(account2, noun)
     # Deal with finish/last transaction
 
 

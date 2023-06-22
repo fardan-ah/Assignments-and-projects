@@ -6,6 +6,8 @@ import csv
 nlp = spacy.load("en_core_web_sm")
 
 with open("transactions.csv", "r") as f:
+    account1 = "cash a/c"
+    account2 = "cash a/c"
     reader = csv.DictReader(f)
     n = 0
     for row in reader:
@@ -21,6 +23,8 @@ with open("transactions.csv", "r") as f:
             if word.pos_ in ["PROPN", "VERB", "NOUN"]:
                 print(f"{n}{word.pos_} : {word.text}")
                 print()
+            elif word.text == "deposit":
+                print(account1, account2.replace(account2, noun))
         #for grammer in doc:
            # print(f"{grammer.text} is : {grammer.pos_}")
 
