@@ -30,6 +30,9 @@ def determine_accounts(transac):
         print(account1, account2.replace(account2, noun[0].title() + " a/c"))
         print()
     # Deal with finish/last transaction
+    else:
+         for word in doc:
+              print(f"{word.text} : {word.pos_}")
 
 def main():
     with open("transactions.csv", "r") as file:
@@ -48,7 +51,7 @@ def main():
                 # Gets two accounts from the transaction using NLP
                 determine_accounts(transaction)
 
-                if n == 2:
+                if n == 3:
                      break
 
 
