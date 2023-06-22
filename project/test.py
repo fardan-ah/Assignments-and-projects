@@ -60,7 +60,7 @@ def main():
                 # Gets two accounts from the transaction using NLP
                 determine_accounts(transaction)
 
-                if n == 3:
+                if n == 4:
                      break
 
 
