@@ -18,7 +18,7 @@ with open("transactions.csv", "r") as f:
         for word in doc:
             #if word.pos_ == "PROPN":
                 #print(word.text)
-            if word.pos_ in ["PRPN", "VERB", "NOUN"]:
+            if word.pos_ in ["PROPN", "VERB", "NOUN"]:
                 print(f"{word.pos_} : {word.text}")
                 print()
         #for grammer in doc:
