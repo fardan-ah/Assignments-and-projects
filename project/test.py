@@ -7,9 +7,13 @@ nlp = spacy.load("en_core_web_sm")
 
 with open("transactions.csv", "r") as f:
     reader = csv.DictReader(f)
+    n = 0
     for row in reader:
+        n += 1
         transaction = row[" Transactions"]
         doc = nlp(transaction)
+        if n == 2:
+            break
 
         for word in doc:
             if word.pos_ in ["PRPON","VERB", "NOUN"]:
