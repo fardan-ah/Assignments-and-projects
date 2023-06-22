@@ -3,7 +3,7 @@
 import spacy
 import csv
 
-nlp = spacy.load("en_core_web_sm")
+nlp = spacy.load("en_core_web_lg")
 
 with open("transactions.csv", "r") as f:
     reader = csv.DictReader(f)

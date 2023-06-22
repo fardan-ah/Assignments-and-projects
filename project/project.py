@@ -6,6 +6,7 @@ import spacy
 # 'Natural language processing' library to deal with nouns, verbs etc
 nlp = spacy.load("en_core_web_sm")
 
+
 # Main
 def main():
     if check_commands() == False:
@@ -45,7 +46,9 @@ def main():
                 make_chart(
                     journal_entries,
                     headers=["Date", "Particulars", "Debit", "Credit"],
-                    tablefmt="heavy_outline"))
+                    tablefmt="heavy_outline",
+                )
+            )
 
     except FileNotFoundError:
         print("File does not exist")
@@ -69,12 +72,16 @@ def determine_accounts(user_transaction):
     # Initialize a variable with class nlp
     doc = nlp(user_transaction)
 
-    for tokens in doc:
-        # Deal with opening
-        if tokens.pos_ in ["VERB"]
+    # Get the lists of words associated with their grammer
+    verb = [verbs.text.lower() for verbs in doc if verbs.pos_ == "VERB"]
+    noun = [nouns.text.lower() for nouns in doc if nouns.pos_ == "NOUN"]
+    proper_nouns = [propn.text.lower() for propn in doc if propn.pos_ == "PROPN"]
+
+    # Deal with opening
+    if "commenced" or "started" in verb and 
+
     # Deal with rest of the transaction based on their things
     # Deal with finish/last transaction
-
 
 
 # Determines which account rule to apply according to the transaction
