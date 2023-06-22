@@ -30,6 +30,7 @@ statements:
     Purchased goods for cash                             purchases a/c to cash a/c
     Purchased furniture and paid by cheque
     Purchased goods from Amanpreet
+    Purchased goods to krishna on credit
     Purchased goods from Manish for cash
     Purchased machinery from Ajay Engineering company
 ]
