@@ -66,7 +66,8 @@ def check_commands():
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
-
+    # Initialize of
+    doc = nlp(user_transaction)
     return "Cash a/c", "bank a/c"
     # Deal with opening
     # Deal with rest of the transaction based on their things
