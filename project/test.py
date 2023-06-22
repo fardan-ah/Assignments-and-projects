@@ -37,10 +37,11 @@ def determine_accounts(transac):
         print()
         """
     # Deal with finish/last transaction
-    for word in doc:
-            tmp += 1
-            print(tmp)
-            print(f"{word.text} : {word.pos_}")
+   # for word in doc:
+            #print(f"{word.text} : {word.pos_}")
+
+    if proper_nouns == None:
+          print("Success")
 
 def main():
     with open("transactions.csv", "r") as file:
