@@ -20,13 +20,15 @@ def determine_accounts(transac):
 
     # Deal with opening
     if "commenced" or "started" in verb and "business" in noun:
-        print("Frist condition:")
+        print("Firt condition: ")
         print(account1, account2.replace("Cash a/c", "Capital a/c"))
+        print()
 
     # Deal with rest of the transaction based on their things
     if "deposit" in proper_nouns:
         print("second condition:")
         print(account1, account2.replace(account2, noun[0].title() + " a/c"))
+        print()
     # Deal with finish/last transaction
 
 def main():
@@ -48,14 +50,6 @@ def main():
 
                 if n == 2:
                      break
-        #for grammer in doc:
-           # print(f"{grammer.text} is : {grammer.pos_}")
-
-"""
-assign propn, verbs and nouns
-if verb in [commenced, started] and noun == business:
-    return Cash a/c, Capital a/c
-"""
 
 
 # Types of accounts
