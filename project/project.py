@@ -60,15 +60,15 @@ def check_commands():
         return False
     # Only csv file is accepted
     if not (argv[1].endswith(".csv")):
-        print("Program only a csv file")
+        print("Program accepts only a csv file")
         return False
 
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
-    # Initialize of
+    # Initialize a variable with class nlp
     doc = nlp(user_transaction)
-    return "Cash a/c", "bank a/c"
+    
     # Deal with opening
     # Deal with rest of the transaction based on their things
     # Deal with finish/last transaction
