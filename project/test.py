@@ -22,6 +22,10 @@ with open("transactions.csv", "r") as f:
         for grammer in doc:
             print(f"{grammer.text} is : {grammer.pos_}")
 
+"""
+if word.test == "started business" or 
+"""
+
 
 # Types of accounts
 """
