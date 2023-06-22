@@ -87,7 +87,10 @@ def determine_accounts(user_transaction):
 
     # Money being deposited somewhere
     elif "deposit" in proper_nouns:
-        return account1, account2.replace(account2, noun)
+        return account1, account2.replace(account2, noun[0].title() + " a/c")
+
+    # Purchases:
+    elif
     # Deal with finish/last transaction
 
 
