@@ -27,7 +27,7 @@ with open("transactions.csv", "r") as f:
 """
 assign propn, verbs and nouns
 if verb in [commenced, started] and noun == business:
-    return Cash a/c
+    return Cash a/c, Capital a/c
 """
 
 

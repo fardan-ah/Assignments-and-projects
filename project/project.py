@@ -1,6 +1,7 @@
 from tabulate import tabulate as make_chart
 from sys import exit, argv
 import csv
+import spacy
 
 
 # Main
@@ -67,6 +68,8 @@ def determine_accounts(a):
     # Deal with opening
     # Deal with rest of the transaction based on their things
     # Deal with finish/last transaction
+
+def get_account_names()
 
 
 # Determines which account rule to apply according to the transaction
