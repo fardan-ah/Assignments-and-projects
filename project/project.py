@@ -77,12 +77,12 @@ def determine_accounts(user_transaction):
     account2 = "Cash a/c"
 
     # Get the lists of words associated with their grammer
-    verb = [verbs.text.lower() for verbs in doc if verbs.pos_ == "VERB"]
-    noun = [nouns.text.lower() for nouns in doc if nouns.pos_ == "NOUN"]
+    verbs = [verbs.text.lower() for verbs in doc if verbs.pos_ == "VERB"]
+    nouns = [nouns.text.lower() for nouns in doc if nouns.pos_ == "NOUN"]
     proper_nouns = [propn.text.lower() for propn in doc if propn.pos_ == "PROPN"]
 
     # Deal with opening
-    if "commenced" or "started" in verb and "business" in noun:
+    if "commenced" or "started" in verbs and "business" in nouns:
         return account1, account2.replace("Cash a/c", "Capital a/c")
 
     # Money being deposited somewhere
@@ -90,7 +90,8 @@ def determine_accounts(user_transaction):
         return account1, account2.replace(account2, noun[0].title() + " a/c")
 
     # Purchases:
-    elif
+    elif "purchased" in verbs:
+        
     # Deal with finish/last transaction
 
 
