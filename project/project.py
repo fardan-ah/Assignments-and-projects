@@ -69,7 +69,6 @@ def determine_accounts(a):
     # Deal with rest of the transaction based on their things
     # Deal with finish/last transaction
 
-def get_account_names()
 
 
 # Determines which account rule to apply according to the transaction
