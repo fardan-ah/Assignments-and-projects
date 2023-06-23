@@ -69,17 +69,7 @@ def check_commands():
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
-    # Initialize a variable with class nlp
-    doc = nlp(user_transaction)
-
-    # The default accounts are
-    account1 = "Cash a/c"
-    account2 = "Cash a/c"
-
-    # Get the lists of words associated with their grammer
-    verbs = [verbs.text.lower() for verbs in doc if verbs.pos_ == "VERB"]
-    nouns = [nouns.text.lower() for nouns in doc if nouns.pos_ == "NOUN"]
-    proper_nouns = [propn.text.lower() for propn in doc if propn.pos_ == "PROPN"]
+    
 
     # Deal with opening
     if "commenced" or "started" in verbs and "business" in nouns:
@@ -87,13 +77,19 @@ def determine_accounts(user_transaction):
 
     # Money being deposited somewhere
     elif "deposit" in proper_nouns:
-        return account1, account2.replace(account2, noun[0].title() + " a/c")
+        return account1, account2.replace(account2, nouns[0].title() + " a/c")
 
     # Purchases:
     elif "purchased" in verbs:
+    """
+    proper nouns are the sellers
+    nouns are products that are being purchased
+    """
         # The product and the seller is not mentioned
         if "goods" in nouns and len(proper_nouns) == 0:
             return account1.replace(account1, "Purchases a/c"), account2
+        # The product is mentioned, seller is not.
+        elif len(nouns) >= 1 and len(proper_nouns) == 0
     # Deal with finish/last transaction
 
 
