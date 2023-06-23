@@ -93,6 +93,7 @@ def determine_accounts(user_transaction):
     elif "purchased" in verbs:
         # The product and the seller is not mentioned
         if "goods" in nouns and len(proper_nouns) == 0:
+            return account1.replace(account1, "Purchases a/c"), account2
     # Deal with finish/last transaction
 
 
