@@ -69,7 +69,11 @@ def check_commands():
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
-    
+    # Default accounts
+    account1 = "Cash a/c"
+    account2 = "Cash a/c"
+
+    verbs, nouns, proper_nouns = get_grammer_words(user_transaction)
 
     # Deal with opening
     if "commenced" or "started" in verbs and "business" in nouns:
@@ -77,7 +81,7 @@ def determine_accounts(user_transaction):
 
     # Money being deposited somewhere
     elif "deposit" in proper_nouns:
-        return account1, account2.replace(account2, nouns[0].title() + " a/c")
+        return account1, account2.replace(account2, nouns[0].title()+" a/c")
 
     # Purchases:
     elif "purchased" in verbs:
@@ -85,11 +89,14 @@ def determine_accounts(user_transaction):
     proper nouns are the sellers
     nouns are products that are being purchased
     """
-        # The product and the seller is not mentioned
-        if "goods" in nouns and len(proper_nouns) == 0:
+        if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
             return account1.replace(account1, "Purchases a/c"), account2
-        # The product is mentioned, seller is not.
-        elif len(nouns) >= 1 and len(proper_nouns) == 0
+
+        elif len(nouns) >= 1 and len(proper_nouns) == 0: # The product is mentioned, seller is not.
+            return account1.replace(account1, nouns[0].title()+" a/c"), account2
+
+        elif len(nouns) <= 1 and len(proper_nouns) # The product is not mentioned but the seller is.
+
     # Deal with finish/last transaction
 
 
@@ -99,5 +106,13 @@ def account_rule(one, two):
     # First check if it follows Nominal account rule
     # elif real and personal
 
+def get_grammer_words(s):
+    # Initialize a variable with class nlp
+    doc = nlp(s)
 
+    # Get the lists of words associated with their grammer
+    vb = [vb.text.lower() for vb in doc if vb.pos_ == "VERB"]
+    nn = [nn.text.lower() for nn in doc if nn.pos_ == "NOUN"]
+    propn = [propn.text.lower() for propn in doc if propn.pos_ == "PROPN"]
+    return vb, nn, propn
 main()
