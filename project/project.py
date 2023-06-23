@@ -95,8 +95,8 @@ def determine_accounts(user_transaction):
         elif len(nouns) >= 1 and len(proper_nouns) == 0: # The product is mentioned, seller is not.
             return account1.replace(account1, nouns[0].title()+" a/c"), account2
 
-        elif len(nouns) <= 1 and len(proper_nouns) # The product is not mentioned but the seller is.
-
+        elif len(nouns) <= 1 and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
+            return account1.replace(account1, proper_nouns[0]).title()+" a/c", account2account1.replace(account1, "Purchases a/c")
     # Deal with finish/last transaction
 
 
