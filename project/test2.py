@@ -22,4 +22,4 @@ if "purchased" in verbs:
             print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, "Purchases a/c"))
 
         elif len(nouns) > 0 and len(proper_nouns) > 0: # The product and seller mentioned.
-            print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, "Purchases a/c"))
+            print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, nouns[0].title()+" a/c"))
