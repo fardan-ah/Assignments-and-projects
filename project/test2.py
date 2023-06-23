@@ -4,7 +4,7 @@ from project import get_grammer_words
 nlp = spacy.load("en_core_web_sm")
 doc = nlp("Purchased goods to chris on credit")
 
-verbs, nouns, proper_nouns = get_grammer_words("Purchased goods to chris on credit")
+verbs, nouns, proper_nouns = get_grammer_words("Purchased machinery from Ajay Engineering company")
 for word in doc:
     print(f"{word.text} : {word.pos_}")
 
@@ -18,7 +18,7 @@ if "purchased" in verbs:
         elif len(nouns) >= 1 and len(proper_nouns) == 0: # The product is mentioned, seller is not.
             print(account1.replace(account1, nouns[0].title()+" a/c"), account2)
 
-        elif len(nouns) <= 1 and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
+        elif "goods" in nouns and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
             print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, "Purchases a/c"))
 
         elif len(nouns) > 0 and len(proper_nouns) > 0: # The product and seller mentioned.

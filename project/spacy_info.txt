@@ -28,7 +28,7 @@ statements:
 [
     :Purchased:
     Purchased goods for cash                             purchases a/c to cash a/c
-    Purchased furniture and paid by cheque
+    c
     Purchased goods from Amanpreet
     Purchased goods to krishna on credit
     Purchased goods from Manish for cash
