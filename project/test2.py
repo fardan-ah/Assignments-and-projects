@@ -2,7 +2,7 @@ import spacy
 from project import get_grammer_words
 
 nlp = spacy.load("en_core_web_sm")
-doc = nlp("Purchased goods to krishna on credit")
+doc = nlp("Purchased goods to chris on credit")
 
 verbs, nouns, proper_nouns = get_grammer_words("Purchased goods to chris on credit")
 for word in doc:
