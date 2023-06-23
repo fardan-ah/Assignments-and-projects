@@ -1,5 +1,6 @@
 import spacy
 from project import get_grammer_words
+from small_functions import check_cheques
 
 nlp = spacy.load("en_core_web_sm")
 doc = nlp("Purchased goods to chris on credit")
@@ -19,7 +20,13 @@ if "purchased" in verbs:
             print(account1.replace(account1, nouns[0].title()+" a/c"), account2)
 
         elif "goods" in nouns and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
-            print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, "Purchases a/c"))
+            if check_cheques(nouns):
+                print(account1.replace(account1, "Bank a/c").title()+" a/c", account2.replace(account1, "Purchases a/c"))
+            else:
+                print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, "Purchases a/c"))
 
         elif len(nouns) > 0 and len(proper_nouns) > 0: # The product and seller mentioned.
-            print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, nouns[0].title()+" a/c"))
+            if check_cheques(nouns):
+                print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, nouns[0].title()+" a/c"))
+            else:
+                print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, nouns[0].title()+" a/c"))
