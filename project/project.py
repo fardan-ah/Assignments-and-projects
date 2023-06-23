@@ -118,4 +118,6 @@ def get_grammer_words(s):
     nn = [nn.text.lower() for nn in doc if nn.pos_ == "NOUN"]
     propn = [propn.text.lower() for propn in doc if propn.pos_ == "PROPN"]
     return vb, nn, propn
-main()
+
+if __name__ == "__main__":
+    main()
