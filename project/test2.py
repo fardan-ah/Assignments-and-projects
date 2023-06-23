@@ -4,7 +4,7 @@ from project import get_grammer_words
 nlp = spacy.load("en_core_web_sm")
 doc = nlp("Purchased goods for cash")
 
-verbs, nouns, proper_nouns = get_grammer_words("Purchased goods for cash")
+verbs, nouns, proper_nouns = get_grammer_words("Purchased furniture and paid")
 for word in doc:
     print(f"{word.text} : {word.pos_}")
 
