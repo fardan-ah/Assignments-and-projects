@@ -89,7 +89,7 @@ def determine_accounts(user_transaction):
         proper nouns are the sellers
         nouns are products that are being purchased
         """
-       if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
+        if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
             print(account1.replace(account1, "Purchases a/c"), account2)
 
         elif len(nouns) >= 1 and len(proper_nouns) == 0: # The product is mentioned, seller is not.
