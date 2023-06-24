@@ -4,18 +4,12 @@ from small_functions import check_commands
 import spacy
 
 nlp = spacy.load("en_core_web_sm")
-
+cmap = [
+    {"sold" : "sale"},
+    {"purchased" : "purchase"}
+]
 doc = nlp("sold goods")
 verbs = [verb for verb in doc if verb.pos_ == "VERB"]
-word = verbs[0]
-custom_mapping = {
-    "sold" : "sales",
-    "purchased" : "purchases",
-}
-if word in custom_mapping:
-    return custom_mapping[word]
-
-print(verbs[0].lemma_)
-
+print(str(verbs[0]).replace(cmap(verbs[0])))
 
 
