@@ -1,20 +1,26 @@
-
-from sys import argv
-from small_functions import check_commands
 import spacy
 
-nlp = spacy.load("en_core_web_sm")
+nlp = spacy.load("en_core_web_sm")  # Load English language model
 
-doc = nlp("Sold goods")
-verbs = [verb for verb in doc if verb.pos_ == "VERB"]
-custom_mapping = {
-    "sold" : "sales",
-    "purchased" : "purchases",
-}
-if verbs[0] in custom_mapping:
-    return custom_mapping[verbs[0]]
+def verb_to_noun(word):
+    custom_mapping = {
+        "sold": "sale"
+    }
 
-print(verbs[0].lemma_)
+    if word in custom_mapping:
+        return custom_mapping[word]
 
+    doc = nlp(word)
+    noun = None
 
+    for token in doc:
+        if token.pos_ == "VERB":
+            noun = token.lemma_
+            break
 
+    return noun
+
+# Example usage
+verb = "sold"
+noun = verb_to_noun(verb)
+print(noun)
