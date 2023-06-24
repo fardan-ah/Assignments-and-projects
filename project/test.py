@@ -5,7 +5,7 @@ import spacy
 
 nlp = spacy.load("en_core_web_sm")
 
-doc = nlp("Sold goods")
+doc = nlp("sold goods")
 verbs = [verb for verb in doc if verb.pos_ == "VERB"]
 custom_mapping = {
     "sold" : "sales",
