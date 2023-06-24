@@ -62,7 +62,7 @@ def check_commands():
         print("Usage: Python_file file.csv")
         return False
     # Only csv file is accepted
-    if not (argv[1].endswith(".csv")):
+    if not(argv[1].endswith(".csv")):
         print("Program accepts only a csv file")
         return False
 
