@@ -21,12 +21,12 @@ if "purchased" in verbs:
 
         elif "goods" in nouns and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
             if check_cheques(nouns):
-                print(account1.replace(account1, "Bank a/c").title()+" a/c", account2.replace(account1, "Purchases a/c"))
+                print(account1.replace(account1, "Bank a/c"), account2.replace(account1, "Purchases a/c"))
             else:
                 print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, "Purchases a/c"))
 
         elif len(nouns) > 0 and len(proper_nouns) > 0: # The product and seller mentioned.
             if check_cheques(nouns):
-                print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, nouns[0].title()+" a/c"))
+                print(account1.replace(account1, "Bank a/c"), account2.replace(account1, nouns[0].title()+" a/c"))
             else:
                 print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, nouns[0].title()+" a/c"))
