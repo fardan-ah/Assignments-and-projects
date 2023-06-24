@@ -12,7 +12,7 @@ custom_mapping = {
     "purchased" : "purchases",
 }
 if verbs[0] in custom_mapping:
-    verbs[0] = custom_mapping[verbs[0]]
+    return custom_mapping[verbs[0]]
 
 print(verbs[0].lemma_)
 
