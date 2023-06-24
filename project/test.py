@@ -7,8 +7,14 @@ nlp = spacy.load("en_core_web_sm")
 
 doc = nlp("Sold goods")
 verbs = [verb for verb in doc if verb.pos_ == "VERB"]
+custom_mapping = {
+    "sold" : "sales",
+    "purchased" : "purchases",
+}
+if verbs[0] in custom_mapping:
+    return custom_mapping[verbs[0]]
 
-print(verbs[0].lemma_[:-1])
+print(verbs[0].lemma_)
 
 
 
