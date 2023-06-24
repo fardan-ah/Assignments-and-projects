@@ -5,7 +5,7 @@ from small_functions import check_cheques
 nlp = spacy.load("en_core_web_sm")
 doc = nlp("Purchased goods to chris on credit")
 
-verbs, nouns, proper_nouns = get_grammer_words("Purchased goods to Krishna paid by cheque")
+verbs, nouns, proper_nouns = get_grammer_words("Purchased machinery from Ajay Engineering company Payment made by cheque")
 for word in doc:
     print(f"{word.text} : {word.pos_}")
 
