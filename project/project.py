@@ -89,17 +89,23 @@ def determine_accounts(user_transaction):
         proper nouns are the sellers
         nouns are products that are being purchased
         """
-        if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
-            return account1.replace(account1, "Purchases a/c"), account2
+       if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
+            print(account1.replace(account1, "Purchases a/c"), account2)
 
         elif len(nouns) >= 1 and len(proper_nouns) == 0: # The product is mentioned, seller is not.
-            return account1.replace(account1, nouns[0].title()+" a/c"), account2
+            print(account1.replace(account1, nouns[0].title()+" a/c"), account2)
 
-        elif len(nouns) <= 1 and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
-            return account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, "Purchases a/c")
+        elif "goods" in nouns and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
+            if check_cheques(nouns):
+                print(account1.replace(account1, "Bank a/c"), account2.replace(account1, "Purchases a/c"))
+            else:
+                print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, "Purchases a/c"))
 
         elif len(nouns) > 0 and len(proper_nouns) > 0: # The product and seller mentioned.
-            return account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, "Purchases a/c")
+            if check_cheques(nouns):
+                print(account1.replace(account1, "Bank a/c"), account2.replace(account1, nouns[0].title()+" a/c"))
+            else:
+                print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, nouns[0].title()+" a/c"))
     # Deal with finish/last transaction
 
 
