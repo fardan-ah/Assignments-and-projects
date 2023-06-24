@@ -1,5 +1,6 @@
 from tabulate import tabulate as make_chart
 from sys import exit, argv
+from small_functions import check_cheques, check_commands
 import csv
 import spacy
 
@@ -9,7 +10,7 @@ nlp = spacy.load("en_core_web_sm")
 
 # Main
 def main():
-    if check_commands() == False:
+    if check_commands(argv) == False:
         exit(1)
 
     journal_entries = []
@@ -55,20 +56,9 @@ def main():
         exit(1)
 
 
-# Checks the commands
-def check_commands():
-    # Only one argument is required from the user
-    if len(argv) != 2:
-        print("Usage: Python_file file.csv")
-        return False
-    # Only csv file is accepted
-    if not(argv[1].endswith(".csv")):
-        print("Program accepts only a csv file")
-        return False
-
-
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
+
     # Default accounts
     account1 = "Cash a/c"
     account2 = "Cash a/c"
@@ -79,7 +69,7 @@ def determine_accounts(user_transaction):
     if "commenced" or "started" in verbs and "business" in nouns:
         return account1, account2.replace("Cash a/c", "Capital a/c")
 
-    # Money being deposited somewhere
+    # Money being deposited
     elif "deposit" in proper_nouns:
         return account1, account2.replace(account2, nouns[0].title()+" a/c")
 
@@ -87,25 +77,32 @@ def determine_accounts(user_transaction):
     elif "purchased" in verbs:
         """
         proper nouns are the sellers
-        nouns are products that are being purchased
+        nouns are products
         """
         if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
-            print(account1.replace(account1, "Purchases a/c"), account2)
+            print(account1.replace(account1, "Purchases a/c"),account2)
 
         elif len(nouns) >= 1 and len(proper_nouns) == 0: # The product is mentioned, seller is not.
             print(account1.replace(account1, nouns[0].title()+" a/c"), account2)
 
         elif "goods" in nouns and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
             if check_cheques(nouns):
-                print(account1.replace(account1, "Bank a/c"), account2.replace(account1, "Purchases a/c"))
+                print(account1.replace(account1, "Bank a/c"),
+                      account2.replace(account1, "Purchases a/c"))
             else:
-                print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, "Purchases a/c"))
+                print(account1.replace(account1, proper_nouns[0]).title()+" a/c",
+                      account2.replace(account1, "Purchases a/c"))
 
         elif len(nouns) > 0 and len(proper_nouns) > 0: # The product and seller mentioned.
             if check_cheques(nouns):
-                print(account1.replace(account1, "Bank a/c"), account2.replace(account1, nouns[0].title()+" a/c"))
+                print(account1.replace(account1, "Bank a/c"),
+                account2.replace(account1, nouns[0].title()+" a/c"))
             else:
-                print(account1.replace(account1, proper_nouns[0]).title()+" a/c", account2.replace(account1, nouns[0].title()+" a/c"))
+                print(account1.replace(account1, proper_nouns[0]).title()+" a/c",
+                account2.replace(account1, nouns[0].title()+" a/c"))
+    # Sales
+    elif "sold" in verbs:
+
     # Deal with finish/last transaction
 
 
