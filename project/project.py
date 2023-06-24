@@ -74,7 +74,7 @@ def determine_accounts(user_transaction):
         return account1, account2.replace(account2, nouns[0].title()+" a/c")
 
     # Purchases:
-    elif "purchased" in verbs:
+    elif "purchased" or "sold" in verbs:
         """
         proper nouns are the sellers
         nouns are products
