@@ -1,11 +1,7 @@
-verbs = ["purchased", "sold", "recieved"]
+from sys import argv
+from small_functions import check_commands
 
-match (*verbs):
-    case "purchased":
-        print("purchased")
-    case "sold":
-        print("sold")
-    case "recieved":
-        print("recieved")
-    case _:
-        print("None")
+if check_commands(argv):
+    print("Yes")
+else:
+    print("No")
