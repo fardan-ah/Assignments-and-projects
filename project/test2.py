@@ -11,7 +11,7 @@ for word in doc:
 
 account1 = "Cash a/c"
 account2 = "Cash a/c"
-verb = [verb for verb]
+
 if "purchased" or "sold" in verbs:
         if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
             verbs[0] = verbs[0].lemma_.replace("sell", "sale")
