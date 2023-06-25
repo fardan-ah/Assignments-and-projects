@@ -15,8 +15,8 @@ account2 = "Cash a/c"
 
 
 if "purchased" or "sold" in verbs:
-        custom_verbs = [v for v in doc if v.pos_ == "VERB"]
-        def_acc = custom_verbs[0].lemma_.replace("sell", "sale")
+        custom_verb = nlp(verbs[0])
+        def_account = custom_verb.lemma_.replace("sell", "sale")
 
         if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
             print(account1.replace(account1, def_acc.title()+" a/c"),account2)

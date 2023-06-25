@@ -82,6 +82,7 @@ def determine_accounts(user_transaction):
         nouns are products
         """
         # Custom verbs with type (<class 'spacy.tokens.token.Token'>)
+
         custom_verbs = [v for v in doc if v.pos_ == "VERB"]
 
         if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
