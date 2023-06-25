@@ -59,6 +59,8 @@ def main():
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
 
+    doc = nlp(user_transaction)
+
     # Default accounts
     account1 = "Cash a/c"
     account2 = "Cash a/c"
@@ -79,6 +81,8 @@ def determine_accounts(user_transaction):
         proper nouns are the sellers
         nouns are products
         """
+        # Custom verbs have the type (<class 'spacy.tokens.token.Token'>)
+        custom_verbs = [v for v in doc if v.pos_ == "VERB"]
         if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
             print(account1.replace(account1, verbs[0].lemma_.title().replace("sell", "sold")),account2)
 
