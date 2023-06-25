@@ -8,10 +8,9 @@ cmap = {
     "sold" : "sale",
     "purchased" : "purchase"
 }
-doc = nlp("sold goods")
+doc = nlp("purchase goods")
 
 verbs = [verb for verb in doc if verb.pos_ == "VERB"]
-for i in cmap:
-    print(str(verbs[0]).replace(i(verbs[0])))
+print(verbs[0].replace("sold", "sale"))
 
 
