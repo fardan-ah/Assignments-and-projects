@@ -13,5 +13,6 @@ doc = nlp("sold goods")
 verbs = [verb for verb in doc if verb.pos_ == "VERB"]
 
 print(verbs[0].lemma_.replace("sell", "sale"))
+print(type(verbs[0]))
 
 
