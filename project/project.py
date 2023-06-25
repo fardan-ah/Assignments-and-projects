@@ -105,7 +105,7 @@ def determine_accounts(user_transaction):
                 print(account1.replace(account1, proper_nouns[0]).title()+" a/c",
                 account2.replace(account1, nouns[0].title()+" a/c"))
     # Payments
-    elif "paid" in verbs:
+    #elif "paid" in verbs:
 
     # Deal with finish/last transaction
 

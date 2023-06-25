@@ -3,13 +3,18 @@ from project import get_grammer_words
 from small_functions import check_cheques
 
 nlp = spacy.load("en_core_web_sm")
+st = input("St: ")
+doc = nlp(st)
 
-doc = nlp("Paid rent to landlord by cheque")
-
-#verbs, nouns, proper_nouns = get_grammer_words(st)
+verbs, nouns, proper_nouns = get_grammer_words(st)
 for word in doc:
     print(f"{word.text} : {word.pos_}")
 
 account1 = "Cash a/c"
 account2 = "Cash a/c"
 
+if "Paid" in verbs:
+    if check_cheques():
+        print(account1.replace(account1, "Bank a/c"), noun[0].title()+" a/c")
+    else:
+        print(account1, noun[0].title()+" a/c")
