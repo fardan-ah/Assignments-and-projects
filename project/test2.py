@@ -15,13 +15,9 @@ def ok():
     account1 = "Cash a/c"
     account2 = "Cash a/c"
 
-    if "paid" or "issued" in verbs:
-        if "paid" in verbs:
-            account2 = nouns[0].title()+" a/c"
-        else:
-            account2 = proper_nouns[0].title()+" a/c"
-        if check_cheques(nouns):
-            return (account1.replace(account1, "Bank a/c"), account2)
-        else:
-            return (account1, account2)
+    if "withdrew" or "withdrawn" in verbs:
+        if "goods" in nouns:
+            return (account1.replace(account1, "Drawings a/c"), account2.replace(account2, "Purchases a/c"))
+        elif "cash" in nouns:
+            return (account1.replace(account1, "Drawings a/c"))
 main()
