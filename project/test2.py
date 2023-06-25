@@ -4,7 +4,6 @@ from small_functions import check_cheques
 
 nlp = spacy.load("en_core_web_sm")
 st = input("st: ")
-doc = nlp(st)
 
 verbs, nouns, proper_nouns = get_grammer_words(st)
 for word in doc:
@@ -30,7 +29,7 @@ if "purchased" or "sold" in verbs:
                       account2.replace(account1, def_account.title()+" a/c"))
             else:
                 print(account1.replace(account1, proper_nouns[0]).title()+" a/c",
-                      account2.replace(account1, def_acc.title()+" a/c"))
+                      account2.replace(account1, def_account.title()+" a/c"))
 
         elif len(nouns) > 0 and len(proper_nouns) > 0: # The product and the seller is mentioned.
             if check_cheques(nouns):
