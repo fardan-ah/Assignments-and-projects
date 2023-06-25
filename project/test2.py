@@ -14,6 +14,26 @@ account2 = "Cash a/c"
 
 custom_verb = [v for v in doc if v.pos_=="VERB"]
 if "purchased" or "sold" in verbs:
+        custom_verbs = [v for v in doc if v.pos_ == "VERB"]
+
         if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
-            custom_verb[0] = custom_verb[0].lemma_.replace("sell", "sale")
-            print(account1.replace(account1, custom_verb[0].title()),account2)
+            print(account1.replace(account1, custom_verbs[0].lemma_.title().replace("sell", "sold")),account2)
+
+        elif len(nouns) >= 1 and len(proper_nouns) == 0: # The product is mentioned, seller is not.
+            print(account1.replace(account1, nouns[0].title()+" a/c"), account2)
+
+        elif "goods" in nouns and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
+            if check_cheques(nouns):
+                print(account1.replace(account1, "Bank a/c"),
+                      account2.replace(account1, custom_verbs[0].lemma_.title().replace("sell", "sold")))
+            else:
+                print(account1.replace(account1, proper_nouns[0]).title()+" a/c",
+                      account2.replace(account1, custom_verbs[0].lemma_.title().replace("sell", "sold")))
+
+        elif len(nouns) > 0 and len(proper_nouns) > 0: # The product and the seller is mentioned.
+            if check_cheques(nouns):
+                print(account1.replace(account1, "Bank a/c"),
+                account2.replace(account1, nouns[0].title()+" a/c"))
+            else:
+                print(account1.replace(account1, proper_nouns[0]).title()+" a/c",
+                account2.replace(account1, nouns[0].title()+" a/c"))
