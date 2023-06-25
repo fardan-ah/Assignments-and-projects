@@ -84,7 +84,7 @@ def determine_accounts(user_transaction):
         def_account = custom_verb[0].lemma_.replace("sell", "sale")
 
         if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
-            print(account1.replace(account1, def_account.title()+" a/c"),account2)
+            return (account1.replace(account1, def_account.title()+" a/c"),account2)
 
         elif len(nouns) >= 1 and len(proper_nouns) == 0: # The product is mentioned, seller is not.
             print(account1.replace(account1, nouns[0].title()+" a/c"), account2)
@@ -106,9 +106,9 @@ def determine_accounts(user_transaction):
                 account2.replace(account1, nouns[0].title()+" a/c"))
     # Payings or issuing cheques
     elif "paid" or "issued" in verbs:
-        
+
         if "paid" in verbs: # Nouns for payments (salaries, expenses etc)
-        account2 = nouns[0].title()+" a/c"
+            account2 = nouns[0].title()+" a/c"
         else: # Proper nouns for issuing cheque
             account2 = proper_nouns[0].title()+" a/c"
         if check_cheques(nouns):
