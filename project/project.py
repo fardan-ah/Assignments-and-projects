@@ -81,10 +81,11 @@ def determine_accounts(user_transaction):
         proper nouns are the sellers
         nouns are products
         """
-        # Custom verbs have the type (<class 'spacy.tokens.token.Token'>)
+        # Custom verbs with type (<class 'spacy.tokens.token.Token'>)
         custom_verbs = [v for v in doc if v.pos_ == "VERB"]
+
         if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
-            print(account1.replace(account1, verbs[0].lemma_.title().replace("sell", "sold")),account2)
+            print(account1.replace(account1, custom_verbs[0].lemma_.title().replace("sell", "sold")),account2)
 
         elif len(nouns) >= 1 and len(proper_nouns) == 0: # The product is mentioned, seller is not.
             print(account1.replace(account1, nouns[0].title()+" a/c"), account2)
@@ -92,12 +93,12 @@ def determine_accounts(user_transaction):
         elif "goods" in nouns and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
             if check_cheques(nouns):
                 print(account1.replace(account1, "Bank a/c"),
-                      account2.replace(account1, verbs[0].title().replace("d", "s")))
+                      account2.replace(account1, custom_verbs[0].lemma_.title().replace("sell", "sold")))
             else:
                 print(account1.replace(account1, proper_nouns[0]).title()+" a/c",
-                      account2.replace(account1, verbs[0].title().replace("d", "s")))
+                      account2.replace(account1, custom_verbs[0].lemma_.title().replace("sell", "sold")))
 
-        elif len(nouns) > 0 and len(proper_nouns) > 0: # The product and seller mentioned.
+        elif len(nouns) > 0 and len(proper_nouns) > 0: # The product and the seller is mentioned.
             if check_cheques(nouns):
                 print(account1.replace(account1, "Bank a/c"),
                 account2.replace(account1, nouns[0].title()+" a/c"))
