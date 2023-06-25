@@ -19,5 +19,5 @@ def ok():
         if "goods" in nouns:
             return (account1.replace(account1, "Drawings a/c"), account2.replace(account2, "Purchases a/c"))
         elif "cash" or "amount" in nouns:
-            return (account1.replace(account1, "Drawings a/c"))
+            return (account1.replace(account1, "Drawings a/c"), account2)
 main()
