@@ -4,6 +4,7 @@ from small_functions import check_cheques
 
 nlp = spacy.load("en_core_web_sm")
 st = input("st: ")
+doc = nlp(st)
 
 verbs, nouns, proper_nouns = get_grammer_words(st)
 for word in doc:
