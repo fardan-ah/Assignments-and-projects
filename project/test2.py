@@ -3,9 +3,10 @@ from project import get_grammer_words
 from small_functions import check_cheques
 
 nlp = spacy.load("en_core_web_sm")
-doc = nlp("purchased goods from  company Payment made by cheque")
+st = input("st: ")
+doc = nlp(st)
 
-verbs, nouns, proper_nouns = get_grammer_words("purchased goods from  company  made by cheque")
+verbs, nouns, proper_nouns = get_grammer_words(st)
 for word in doc:
     print(f"{word.text} : {word.pos_}")
 
