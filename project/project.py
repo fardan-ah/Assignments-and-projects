@@ -59,8 +59,6 @@ def main():
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
 
-    doc = nlp(user_transaction)
-
     # Default accounts
     account1 = "Cash a/c"
     account2 = "Cash a/c"
@@ -106,8 +104,8 @@ def determine_accounts(user_transaction):
             else:
                 print(account1.replace(account1, proper_nouns[0]).title()+" a/c",
                 account2.replace(account1, nouns[0].title()+" a/c"))
-    # Sales
-    elif "sold" in verbs:
+    # Payments
+    elif "paid" in verbs:
 
     # Deal with finish/last transaction
 
@@ -119,6 +117,7 @@ def account_rule(one, two):
     # elif real and personal
 
 def get_grammer_words(s):
+
     # Initialize a variable with class nlp
     doc = nlp(s)
 
@@ -126,6 +125,7 @@ def get_grammer_words(s):
     vb = [vb.text.lower() for vb in doc if vb.pos_ == "VERB"]
     nn = [nn.text.lower() for nn in doc if nn.pos_ == "NOUN"]
     propn = [propn.text.lower() for propn in doc if propn.pos_ == "PROPN"]
+
     return vb, nn, propn
 
 if __name__ == "__main__":
