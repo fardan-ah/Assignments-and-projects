@@ -25,11 +25,9 @@ def main():
 
             # Date, transaction, amount variables spliited (",")
             for row in csv_file:
-                # row is a list which will unpacks/assignes to the three following variables
-                date, transaction, amount = row
 
                 # Gets two accounts from the transaction using NLP
-                account_one, account_two = determine_accounts(transaction)
+                account_one, account_two = determine_accounts(row[1])
 
                 # Assigns debit and credit using accounting rules
                 debit, credit = account_rule(account_one, account_two)
@@ -39,7 +37,7 @@ def main():
                 Journal entry should be in this format:
                 DD-MM-YY | Debit a/c          Dr To Credit a/c | Debit_amt | Credit_amt
                 """
-                journal_entry = date, f"{debit}          Dr To {credit}", amount, amount
+                journal_entry = row[0], f"{debit}          Dr To {credit}", row[2], row[2]
                 journal_entries.append(journal_entry)
 
             # Tabulate the list of transactions
