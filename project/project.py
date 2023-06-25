@@ -104,8 +104,17 @@ def determine_accounts(user_transaction):
             else:
                 print(account1.replace(account1, proper_nouns[0]).title()+" a/c",
                 account2.replace(account1, nouns[0].title()+" a/c"))
-    # Payments
-    #elif "paid" in verbs:
+    # Payings or issuing cheques
+    elif "paid" or "issued" in verbs:
+        
+        if "paid" in verbs: # Nouns for payments (salaries, expenses etc)
+        account2 = nouns[0].title()+" a/c"
+        else: # Proper nouns for issuing cheque
+            account2 = proper_nouns[0].title()+" a/c"
+        if check_cheques(nouns):
+            print(account1.replace(account1, "Bank a/c"), account2)
+        else:
+            print(account1, account2)
 
     # Deal with finish/last transaction
 
