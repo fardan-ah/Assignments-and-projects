@@ -18,6 +18,6 @@ def ok():
     if "withdrew" or "withdrawn" in verbs:
         if "goods" in nouns:
             return (account1.replace(account1, "Drawings a/c"), account2.replace(account2, "Purchases a/c"))
-        elif "cash" in nouns:
+        elif "cash" or "amount" in nouns:
             return (account1.replace(account1, "Drawings a/c"))
 main()
