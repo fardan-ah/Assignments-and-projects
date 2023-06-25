@@ -14,8 +14,11 @@ account1 = "Cash a/c"
 account2 = "Cash a/c"
 
 if "paid" or "issued" in verbs:
-    if "paid"
-    if check_cheques(nouns):
-        print(account1.replace(account1, "Bank a/c"), nouns[0].title()+" a/c")
+    if "paid" in verbs:
+        account2 = nouns[0].title()+" a/c"
     else:
-        print(account1, nouns[0].title()+" a/c")
+        account2 = proper_nouns[0].title()+" a/c"
+    if check_cheques(nouns):
+        print(account1.replace(account1, "Bank a/c"), account2)
+    else:
+        print(account1, account2)
