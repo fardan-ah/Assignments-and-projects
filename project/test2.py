@@ -24,3 +24,4 @@ def ok():
             return (account1.replace(account1, "Bank a/c"), account2)
         else:
             return (account1, account2)
+main()
