@@ -119,8 +119,8 @@ def determine_accounts(user_transaction):
     elif "withdrew" in proper_nouns or "withdrawn" in verbs:
         if "goods" in nouns:
             return (account1.replace(account1, "Drawings a/c"), account2.replace(account2, "Purchases a/c"))
-        elif "cash" in nouns:
-            return (account1.replace(account1, "Drawings a/c"))
+        elif "cash" in nouns or "amount" in nouns:
+            return (account1.replace(account1, "Drawings a/c"), account2)
 
     # Deal with finish/last transaction
     verbs.clear()
