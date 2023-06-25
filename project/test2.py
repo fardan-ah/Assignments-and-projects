@@ -13,7 +13,7 @@ for word in doc:
 account1 = "Cash a/c"
 account2 = "Cash a/c"
 
-if "paid" in verbs:
+if "paid" or "issued" in verbs:
     if check_cheques(nouns):
         print(account1.replace(account1, "Bank a/c"), nouns[0].title()+" a/c")
     else:
