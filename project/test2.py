@@ -15,3 +15,4 @@ account2 = "Cash a/c"
 if "purchased" or "sold" in verbs:
         if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
             print(account1.replace(account1, verbs[0].lemma_.title().replace("sell", "sold")),account2)
+            print(verbs[0].lemma_.replace("sell", "sale"))
