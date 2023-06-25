@@ -122,7 +122,9 @@ def determine_accounts(user_transaction):
             return (account1.replace(account1, "Drawings a/c"))
 
     # Deal with finish/last transaction
-
+    verbs.clear()
+    nouns.clear()
+    proper_nouns.clear()
 
 # Determines which account rule to apply according to the transaction
 def account_rule(one, two):
