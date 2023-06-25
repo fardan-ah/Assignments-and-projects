@@ -87,22 +87,22 @@ def determine_accounts(user_transaction):
             return (account1.replace(account1, def_account.title()+" a/c"),account2)
 
         elif len(nouns) >= 1 and len(proper_nouns) == 0: # The product is mentioned, seller is not.
-            print(account1.replace(account1, nouns[0].title()+" a/c"), account2)
+            return (account1.replace(account1, nouns[0].title()+" a/c"), account2)
 
         elif "goods" in nouns and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
             if check_cheques(nouns):
-                print(account1.replace(account1, "Bank a/c"),
+                return (account1.replace(account1, "Bank a/c"),
                       account2.replace(account1, def_account.title()+" a/c"))
             else:
-                print(account1.replace(account1, proper_nouns[0]).title()+" a/c",
+                return (account1.replace(account1, proper_nouns[0]).title()+" a/c",
                       account2.replace(account1, def_account.title()+" a/c"))
 
         elif len(nouns) > 0 and len(proper_nouns) > 0: # The product and the seller is mentioned.
             if check_cheques(nouns):
-                print(account1.replace(account1, "Bank a/c"),
+                return (account1.replace(account1, "Bank a/c"),
                 account2.replace(account1, nouns[0].title()+" a/c"))
             else:
-                print(account1.replace(account1, proper_nouns[0]).title()+" a/c",
+                return (account1.replace(account1, proper_nouns[0]).title()+" a/c",
                 account2.replace(account1, nouns[0].title()+" a/c"))
     # Payings or issuing cheques
     elif "paid" or "issued" in verbs:
@@ -112,9 +112,9 @@ def determine_accounts(user_transaction):
         else: # Proper nouns for issuing cheque
             account2 = proper_nouns[0].title()+" a/c"
         if check_cheques(nouns):
-            print(account1.replace(account1, "Bank a/c"), account2)
+            return (account1.replace(account1, "Bank a/c"), account2)
         else:
-            print(account1, account2)
+            return (account1, account2)
 
     # Deal with finish/last transaction
 
