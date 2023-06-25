@@ -128,7 +128,7 @@ def determine_accounts(user_transaction):
 
 # Determines which account rule to apply according to the transaction
 def account_rule(one, two):
-    return "Cash a/c", "bank a/c"
+    return one, two
     # First check if it follows Nominal account rule
     # elif real and personal
 
