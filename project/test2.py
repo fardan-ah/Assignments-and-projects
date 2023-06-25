@@ -17,4 +17,4 @@ if "Paid" in verbs:
     if check_cheques():
         print(account1.replace(account1, "Bank a/c"), noun[0].title()+" a/c")
     else:
-        print(account1, noun[0].title()+" a/c")
+        print(account1, nouns[0].title()+" a/c")
