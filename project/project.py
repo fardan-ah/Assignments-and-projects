@@ -64,15 +64,15 @@ def determine_accounts(user_transaction):
     verbs, nouns, proper_nouns = get_grammer_words(user_transaction)
 
     # Deal with opening
-    #if "commenced" or "started" in verbs and "business" in nouns:
-        #return account1, account2.replace("Cash a/c", "Capital a/c")
+    if "commenced" in verbs or "started" in verbs and "business" in nouns:
+        return account1, account2.replace("Cash a/c", "Capital a/c")
 
     # Money being deposited
     if "deposit" in proper_nouns:
         return account1, account2.replace(account2, nouns[0].title()+" a/c")
 
     # Purchases and sales:
-    elif "purchased" or "sold" in verbs:
+    elif "purchased" in verbs or "sold" in verbs:
         """
         proper nouns are the sellers
         nouns are products
@@ -104,7 +104,7 @@ def determine_accounts(user_transaction):
                 account2.replace(account1, nouns[0].title()+" a/c"))
 
     # Payings or issuing cheques
-    elif "paid" or "issued" in verbs:
+    elif "paid" in verbs or "issued" in verbs:
 
         if "paid" in verbs: # Nouns for payments (salaries, expenses etc)
             account2 = nouns[0].title()+" a/c"
@@ -116,7 +116,7 @@ def determine_accounts(user_transaction):
             return (account1, account2)
 
     # Drawings
-    elif "withdrew" or "withdrawn" in verbs:
+    elif "withdrew" in verbs or "withdrawn" in verbs:
         if "goods" in nouns:
             return (account1.replace(account1, "Drawings a/c"), account2.replace(account2, "Purchases a/c"))
         elif "cash" in nouns:
