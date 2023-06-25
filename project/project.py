@@ -117,9 +117,9 @@ def get_grammer_words(s):
     doc = nlp(s)
 
     # Get the lists of words associated with their grammer
-    vb = [vb for vb in doc if vb.pos_ == "VERB"]
-    nn = [nn for nn in doc if nn.pos_ == "NOUN"]
-    propn = [propn for propn in doc if propn.pos_ == "PROPN"]
+    vb = [vb.text.lower() for vb in doc if vb.pos_ == "VERB"]
+    nn = [nn.text.lower() for nn in doc if nn.pos_ == "NOUN"]
+    propn = [propn.text.lower() for propn in doc if propn.pos_ == "PROPN"]
     return vb, nn, propn
 
 if __name__ == "__main__":
