@@ -53,6 +53,9 @@ def main():
         print("File does not exist")
         exit(1)
 
+    except IndexError:
+        print("a transactions was left due to an error")
+        pass
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
