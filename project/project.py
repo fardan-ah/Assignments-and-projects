@@ -91,8 +91,10 @@ def determine_accounts(user_transaction):
             return (account1.replace(account1, nouns[0].title()+" a/c"), account2)
 
         elif "goods" in nouns and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
+            # Purchase on cash
             if "cash" in nouns:
                 return (account1, account2.replace(account1, def_account.title()+" a/c"))
+            # Purchase on credit
             elif check_cheques(nouns):
                 return (account1.replace(account1, "Bank a/c"),
                       account2.replace(account1, def_account.title()+" a/c"))
@@ -101,7 +103,9 @@ def determine_accounts(user_transaction):
                       account2.replace(account1, def_account.title()+" a/c"))
 
         elif len(nouns) > 0 and len(proper_nouns) > 0: # The product and the seller is mentioned.
-            if check_cheques(nouns):
+            if "cash" in nouns:
+                return (account1, account2.replace(account1, nouns[0].title()+" a/c"))
+            elif check_cheques(nouns):
                 return (account1.replace(account1, "Bank a/c"),
                 account2.replace(account1, nouns[0].title()+" a/c"))
             else:
