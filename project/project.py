@@ -85,10 +85,16 @@ def determine_accounts(user_transaction):
         def_account = custom_verb[0].lemma_.replace("sell", "sale")
 
         if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
-            return (account1.replace(account1, def_account.title()+" a/c"),account2)
+            if check_cheques(nouns):
+                return (account1.replace(account1, def_account.title()+" a/c"),"Bank a/c")
+            else:
+                return (account1.replace(account1, def_account.title()+" a/c"),account2)
 
         elif len(nouns) >= 1 and len(proper_nouns) == 0: # The product is mentioned, seller is not.
-            return (account1.replace(account1, nouns[0].title()+" a/c"), account2)
+            if check_cheques(nouns):
+                return (account1.replace(account1, nouns[0].title()+" a/c"), "Bank a/c")
+            else:
+                return (account1.replace(account1, nouns[0].title()+" a/c"), account2)
 
         elif "goods" in nouns and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
             # Purchase on cash
