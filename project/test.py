@@ -8,7 +8,7 @@ cmap = {
     "sold" : "sale",
     "purchased" : "purchase"
 }
-doc = nlp("Issued cheque to Krishna")
+doc = nlp("Received a cheque from Neeraj")
 
 for words in doc:
     print(f"{words.text} :{words.pos_}")

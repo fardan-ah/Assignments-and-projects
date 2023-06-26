@@ -144,7 +144,7 @@ def determine_accounts(user_transaction):
             return (account1, account2.replace(account2, "Interest a/c"))
         elif "amount" in nouns or "cheque" in nouns: #Cash withdrawn from Bank for Office use
             if check_cheques(nouns):
-                return (account1, account2.replace(account2, "Bank a/c"))
+                return (proper_nouns[0].title()+ " a/c", account2.replace(account2, "Bank a/c"))
             else:
                 return (account1, account2.replace(account2, nouns[0]))
 
