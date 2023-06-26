@@ -136,7 +136,7 @@ def determine_accounts(user_transaction):
                 return (account1, account2.replace(account2, nouns[0]))
 
     elif "loan" in nouns:
-        return (account1, account2.replace(account1, nouns[0].title()+" loan a/c"))
+        return (account1, account2.replace(account1, proper_nouns[0].title()+" loan a/c"))
 
     # Clear the lists before next iteration to next transaction
     verbs.clear()
