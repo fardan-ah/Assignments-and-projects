@@ -122,10 +122,12 @@ def determine_accounts(user_transaction):
     elif "paid" in verbs or "issued" in verbs:
 
         if "paid" in verbs: # Nouns for payments (salaries, expenses etc)
+            """
             if len(proper_nouns) == 0:
                 account2 = nouns[0].title()+" a/c"
             else:
-                account2 = proper_nouns[0].title()+" a/c"
+            """
+            account2 = proper_nouns[0].title()+" a/c"
         else: # Proper nouns for issuing cheque
             account2 = proper_nouns[0].title()+" a/c"
         if check_cheques(nouns):
