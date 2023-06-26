@@ -45,7 +45,7 @@ def main():
                 make_chart(
                     journal_entries,
                     headers=["Date", "Particulars", "Debit", "Credit"],
-                    tablefmt="heavy_outline",
+                    tablefmt="rounded_outline",
                 )
             )
 
