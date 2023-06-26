@@ -136,10 +136,9 @@ def determine_accounts(user_transaction):
                 return (account1, account2.replace(account2, nouns[0]))
 
     elif "loan" in verbs:
-        if check_cheques(nouns):
-            return (account1, account2.replace(account1, nouns[0].title()+" loan a/c"))
-        else
-    # Deal with finish/last transaction
+        return (account1, account2.replace(account1, nouns[0].title()+" loan a/c"))
+
+    # Clear the lists before next iteration to next transaction
     verbs.clear()
     nouns.clear()
     proper_nouns.clear()
