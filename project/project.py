@@ -129,7 +129,12 @@ def determine_accounts(user_transaction):
     elif "Received" in verbs:
         if "interest" in nouns:
             return (account1, account2.replace(account2, "Interest a/c"))
-
+        elif "amount" in nouns or "cheque" in nouns:
+            if check_cheques(nouns):
+                return (account1, account2.replace(account2, "Bank a/c"))
+            else:
+                return (account1, account2.replace(account2, nouns[0]))
+            
     # Deal with finish/last transaction
     verbs.clear()
     nouns.clear()
