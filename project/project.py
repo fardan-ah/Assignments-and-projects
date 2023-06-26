@@ -129,12 +129,12 @@ def determine_accounts(user_transaction):
         if "goods" in nouns:
             return (account1.replace(account1, "Drawings a/c"), account2.replace(account2, "Purchases a/c"))
         elif "cash" in nouns:
-            if "bank" in proper_nouns:
+            if "bank" in nouns:
                 return (account1.replace(account1, "Bank a/c"), account2)
             else:
                 return (account1.replace(account1, "Drawings a/c"), account2)
         elif "amount" in nouns:
-            if "bank" in proper_nouns:
+            if "bank" in nouns:
                 return (account1.replace(account1, "Bank a/c"), "Drawings a/c")
             else:
                 return (account1.replace(account1, "Drawings a/c"), account2)
