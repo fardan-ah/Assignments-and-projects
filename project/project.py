@@ -53,8 +53,8 @@ def main():
         print("File does not exist")
         exit(1)
 
-    except IndexError:
-        print("a transactions was left due to an error")
+    except (IndexError, TypeError):
+        print(f"{row} The following entry was not journalised")
         pass
 
 # Determine accounts present in the transaction
