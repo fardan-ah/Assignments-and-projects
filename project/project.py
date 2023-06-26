@@ -71,7 +71,7 @@ def determine_accounts(user_transaction):
         return account1, account2.replace("Cash a/c", "Capital a/c")
 
     # Money being deposited
-    if "deposit" in proper_nouns:
+    if "deposit" in proper_nouns or "deposited" in verbs:
         return account1, account2.replace(account2, nouns[0].title()+" a/c")
 
     # Purchases and sales:
