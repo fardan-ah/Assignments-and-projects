@@ -118,7 +118,7 @@ def determine_accounts(user_transaction):
     elif "paid" in verbs or "issued" in verbs:
         if "paid" in verbs: # Nouns for payments (salaries, expenses etc)
             # Paid for 'something'
-            if len(proper_nouns >= 1):
+            if len(proper_nouns) >= 1:
                 if "for" in adpositions:
                     account2 = nouns[0].title()+" a/c"
                 # Paid to 'someone'
