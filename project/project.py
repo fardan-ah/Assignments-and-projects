@@ -68,7 +68,7 @@ def determine_accounts(user_transaction):
 
     # Deal with opening
     if "commenced" in verbs or "started" in verbs and "business" in nouns:
-        return account1, account2.replace("Cash a/c", "Capital a/c")
+        return account1, "Capital a/c"
 
     # Money being deposited
     elif "deposit" in proper_nouns or "deposited" in verbs:
@@ -86,37 +86,33 @@ def determine_accounts(user_transaction):
 
         if "goods" in nouns and len(proper_nouns) == 0: # The product and the seller is not mentioned.
             if check_cheques(nouns):
-                return (account1.replace(account1, def_account.title()+" a/c"),"Bank a/c")
+                return (def_account.title()+" a/c", "Bank a/c")
             else:
-                return (account1.replace(account1, def_account.title()+" a/c"),account2)
+                return (def_account.title()+" a/c", account2)
 
         elif len(nouns) >= 1 and len(proper_nouns) == 0: # The product is mentioned, seller is not.
             if check_cheques(nouns):
-                return (account1.replace(account1, nouns[0].title()+" a/c"), "Bank a/c")
+                return (nouns[0].title()+" a/c", "Bank a/c")
             else:
-                return (account1.replace(account1, nouns[0].title()+" a/c"), account2)
+                return (nouns[0].title()+" a/c", account2)
 
         elif "goods" in nouns and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
             # Purchase on cash
             if "cash" in nouns:
-                return (account1, account2.replace(account1, def_account.title()+" a/c"))
+                return (account1, def_account.title()+" a/c")
             # Purchase on credit
             elif check_cheques(nouns):
-                return (account1.replace(account1, "Bank a/c"),
-                      account2.replace(account1, def_account.title()+" a/c"))
+                return ("Bank a/c", def_account.title()+" a/c")
             else:
-                return (account1.replace(account1, proper_nouns[0]).title()+" a/c",
-                      account2.replace(account1, def_account.title()+" a/c"))
+                return (proper_nouns[0].title()+" a/c", def_account.title()+" a/c")
 
         elif len(nouns) > 0 and len(proper_nouns) > 0: # The product and the seller is mentioned.
             if "cash" in nouns:
-                return (account1, account2.replace(account1, nouns[0].title()+" a/c"))
+                return (account1, nouns[0].title()+" a/c")
             elif check_cheques(nouns):
-                return (account1.replace(account1, "Bank a/c"),
-                account2.replace(account1, nouns[0].title()+" a/c"))
+                return ("Bank a/c",nouns[0].title()+" a/c")
             else:
-                return (account1.replace(account1, proper_nouns[0]).title()+" a/c",
-                account2.replace(account1, nouns[0].title()+" a/c"))
+                return (proper_nouns[0].title()+" a/c", nouns[0].title()+" a/c")
 
     # Payings or issuing cheques
     elif "paid" in verbs or "issued" in verbs:
@@ -130,36 +126,36 @@ def determine_accounts(user_transaction):
         else: # Proper nouns for issuing cheque
             account2 = nouns[0].title()+" a/c"
         if check_cheques(nouns):
-            return (account1.replace(account1, "Bank a/c"), account2)
+            return ("Bank a/c", account2)
         else:
             return (account1, account2)
 
     # Drawings
     elif "withdrew" in proper_nouns or "withdrawn" in verbs:
         if "goods" in nouns:
-            return (account1.replace(account1, "Drawings a/c"), account2.replace(account2, "Purchases a/c"))
+            return ("Drawings a/c", "Purchases a/c")
         elif "cash" in nouns:
             if "bank" in nouns:
-                return (account1.replace(account1, "Bank a/c"), account2)
+                return ("Bank a/c", account2)
             else:
-                return (account1.replace(account1, "Drawings a/c"), account2)
+                return ("Drawings a/c", account2)
         elif "amount" in nouns:
             if "bank" in nouns:
-                return (account1.replace(account1, "Bank a/c"), "Drawings a/c")
+                return ("Bank a/c", "Drawings a/c")
             else:
-                return (account1.replace(account1, "Drawings a/c"), account2)
+                return ("Drawings a/c", account2)
     # Receivings
     elif "received" in verbs:
         if "interest" in nouns:
-            return (account1, account2.replace(account2, "Interest a/c"))
+            return (account1, "Interest a/c")
         elif "amount" in nouns or "cheque" in nouns: #Cash withdrawn from Bank for Office use
             if check_cheques(nouns):
-                return (proper_nouns[0].title()+ " a/c", account2.replace(account2, "Bank a/c"))
+                return (proper_nouns[0].title()+ " a/c", "Bank a/c")
             else:
-                return (account1, account2.replace(account2, proper_nouns[0]))
+                return (account1, proper_nouns[0])
 
     elif "loan" in nouns:
-        return (account1, account2.replace(account1, proper_nouns[0].title()+" loan a/c"))
+        return (account1, proper_nouns[0].title()+" loan a/c")
 
     # Clear the lists before next iteration to next transaction
     verbs.clear()
