@@ -40,14 +40,13 @@ def main():
 
                 journal_entries.append([row[0], f"{debit}          Dr    ", row[2], ""])
                 journal_entries.append(["", f"    To {credit}        ", "", row[2]])
-                journal_entries.append(["", "┼──────────────────────────────┼", "", ""])
 
             # Tabulate the list of transactions
             print(
                 make_chart(
                     journal_entries,
                     headers=["Date", "Particulars", "Debit", "Credit"],
-                    tablefmt="rounded_outline",
+                    tablefmt="rounded_grid",
                 )
             )
 
