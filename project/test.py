@@ -8,7 +8,7 @@ cmap = {
     "sold" : "sale",
     "purchased" : "purchase"
 }
-doc = nlp(" Cash paid to Amanpreet in full settlements")
+doc = nlp(" Paid for advertising to Apple Advertising Ltd.")
 
 for words in doc:
     print(f"{words.text} :{words.pos_}")
