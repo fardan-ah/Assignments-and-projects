@@ -1,7 +1,7 @@
 from tabulate import tabulate
 
 def create_table(data):
-    headers = ["Date", "Transaction", "Debit", "Credit"]
+    headers = ["Date", "Particulars", "Debit", "Credit"]
     table = tabulate(data, headers=headers, tablefmt="fancy_grid")
     print(table)
 
@@ -13,17 +13,13 @@ def main():
         if date.lower() == "done":
             break
 
-        transaction = input("Enter the transaction (press enter for each item, type 'done' when finished): ")
-        transaction_list = []
+        debit = input("Enter the debit account: ")
+        credit = input("Enter the credit account: ")
+        amount = float(input("Enter the amount: "))
 
-        while transaction.lower() != "done":
-            transaction_list.append(transaction)
-            transaction = input("Enter the next item: ")
-
-        debit = float(input("Enter the debit amount: "))
-        credit = float(input("Enter the credit amount: "))
-
-        data.append([date, "\n".join(transaction_list), debit, credit])
+        data.append([date, f"{debit}    Dr", amount, ""])
+        data.append(["", f"    To {credit}", "", amount])
+        data.append(["", "─────────────────────────────────────", "", ""])
 
     create_table(data)
 
