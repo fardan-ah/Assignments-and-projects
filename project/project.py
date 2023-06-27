@@ -39,7 +39,7 @@ def main():
                 """
 
                 journal_entries.append(row[0], f"{debit}          Dr    ", row[2], "")
-                journal_entries.append("", f"    To {credit}", row[2], "")
+                journal_entries.append("", f"    To {credit}        ", "", row[2])
 
             # Tabulate the list of transactions
             print(
