@@ -47,6 +47,7 @@ def main():
                     journal_entries,
                     headers=["Date", "Particulars", "Debit", "Credit"],
                     tablefmt="rounded_grid",
+                    numalign="right"
                 )
             )
 
