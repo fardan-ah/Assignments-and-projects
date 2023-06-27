@@ -64,7 +64,7 @@ def determine_accounts(user_transaction):
     account1 = "Cash a/c"
     account2 = "Cash a/c"
 
-    verbs, nouns, proper_nouns = get_grammer_words(user_transaction)
+    verbs, nouns, proper_nouns, adpositions = get_grammer_words(user_transaction)
 
     # Deal with opening
     if "commenced" in verbs or "started" in verbs and "business" in nouns:
@@ -117,12 +117,12 @@ def determine_accounts(user_transaction):
     # Payings or issuing cheques
     elif "paid" in verbs or "issued" in verbs:
         if "paid" in verbs: # Nouns for payments (salaries, expenses etc)
-            # Paid for something
-            if len(nouns) == 0 and "cash" not in nouns:
-                account2 = proper_nouns[0].title()+" a/c"
-            # Paid to someone
-            else:
+            # Paid for 'something'
+            if "for" in adpositions:
                 account2 = nouns[0].title()+" a/c"
+            # Paid to 'someone'
+            else:
+                account2 = proper_nouns[0].title()+" a/c"
         else: # Proper nouns for issuing cheque
             account2 = nouns[0].title()+" a/c"
         if check_cheques(nouns):
@@ -177,8 +177,9 @@ def get_grammer_words(s):
     vb = [vb.text.lower() for vb in doc if vb.pos_ == "VERB"]
     nn = [nn.text.lower() for nn in doc if nn.pos_ == "NOUN"]
     propn = [propn.text.lower() for propn in doc if propn.pos_ == "PROPN"]
+    adp = [adp.text.lower() for adp in doc if adp.pos_ == "ADP"]
 
-    return vb, nn, propn
+    return vb, nn, propn, adp
 
 if __name__ == "__main__":
     main()
