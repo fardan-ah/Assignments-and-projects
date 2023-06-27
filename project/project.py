@@ -117,13 +117,14 @@ def determine_accounts(user_transaction):
     # Payings or issuing cheques
     elif "paid" in verbs or "issued" in verbs:
         if "paid" in verbs: # Nouns for payments (salaries, expenses etc)
-            # Paid for 'something'
             if len(proper_nouns) >= 1:
+                # Paid for 'something' to someone
                 if "for" in adpositions:
                     account2 = nouns[0].title()+" a/c"
                 # Paid to 'someone'
                 else:
                     account2 = proper_nouns[0].title()+" a/c"
+            # Paid for 'something'
             else:
                 account2 = nouns[0].title()+" a/c"
         else: # Proper nouns for issuing cheque
