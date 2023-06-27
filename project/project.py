@@ -37,7 +37,7 @@ def main():
                 Journal entry should be in this format:
                 DD-MM-YY | Debit a/c          Dr To Credit a/c | Debit_amt | Credit_amt
                 """
-                journal_entry = row[0], f"{debit}          Dr To {credit}", row[2], row[2]
+                journal_entry = row[0], "\n".join(f"{debit}          Dr To {credit}"), row[2], row[2]
                 journal_entries.append(journal_entry)
 
             # Tabulate the list of transactions
