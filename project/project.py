@@ -41,7 +41,7 @@ def main():
                 journal_entries.append([row[0], f"{debit}          Dr", row[2], ""])
                 journal_entries.append(["", f"To {credit}        ", "", row[2]])
                 previous_date = None
-                
+
                 if row[0] != previous_date:
                     journal_entries.append(["", "", "", ""])
                 else:
@@ -52,8 +52,7 @@ def main():
                 make_chart(
                     journal_entries,
                     headers=["Date", "Particulars", "Debit", "Credit"],
-                    tablefmt="rounded_grid",
-                    numalign="right"
+                    tablefmt="rounded_outline",
                 )
             )
 
