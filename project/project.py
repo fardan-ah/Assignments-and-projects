@@ -4,6 +4,7 @@ from small_functions import check_cheques, check_commands
 import csv
 import spacy
 
+
 # 'Natural language processing' library to deal with nouns, verbs etc
 nlp = spacy.load("en_core_web_sm")
 
