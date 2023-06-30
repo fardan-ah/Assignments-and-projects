@@ -31,7 +31,7 @@ def main():
                 account_one, account_two = determine_accounts(row[1])
 
                 # Assigns debit and credit using accounting rules
-                debit, credit = account_rule(account_one, account_two, row[1])
+                debit, credit = account_rule(account_one, account_two, row[1].lower())
                 debit =  f"{debit}          Dr"
 
                 """
@@ -125,6 +125,8 @@ def determine_accounts(user_transaction):
 
     # Payings or issuing cheques
     elif "paid" in verbs or "issued" in verbs:
+        
+        # Payments
         if "paid" in verbs: # Nouns for payments (salaries, expenses etc)
             if len(proper_nouns) >= 1:
                 # Paid for 'something' to someone
@@ -136,6 +138,8 @@ def determine_accounts(user_transaction):
             # Paid for 'something'
             else:
                 account2 = nouns[0].title()+" a/c"
+
+        # Issuing cheque
         else: # Proper nouns for issuing cheque
             account2 = proper_nouns[0].title()+" a/c"
         if check_cheques(nouns):
@@ -177,14 +181,18 @@ def determine_accounts(user_transaction):
 
 # Determines which account rule to apply according to the transaction
 def account_rule(acc_one, acc_two, statement):
-    # Real account rule says 'Debit' what comes in and 'Credit' what goes out
-    # Personal account rule says 'Debit' The reciever and 'Credit' The giver
-    if "Purchased" in statement:
+    """
+    Real account rule: 'Debit' what comes in and 'Credit' what goes out
+    Personal account rule: 'Debit' The reciever and 'Credit' The giver
+    Nominal account rule: 'Debit' All expenses and loses and 'Credit' All incomes and gains
+    """
+    if "Purchased" in statement: # Real account or Personal account
         return acc_one, acc_two
     elif "Sold" in statement:
         return acc_two, acc_one
-    # Nominal account rule says 'Debit' All expenses and loses and 'Credit' All incomes and gains
-    elif "Paid" in statement:
+    elif "Paid" in statement: # Nominal account
+        return acc_one, acc_two
+    elif "issued" in statement:
         return acc_one, acc_two
     # First check if it follows Nominal account rule
     # elif real and personal
