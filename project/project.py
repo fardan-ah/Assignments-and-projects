@@ -108,12 +108,12 @@ def determine_accounts(user_transaction):
         elif "goods" in nouns and len(proper_nouns) > 0: # The product is not mentioned but the seller is.
             # Purchase on cash
             if "cash" in nouns:
-                return (account1, def_account.title()+" a/c")
+                return (def_account.title()+" a/c", account1)
             # Purchase on credit
             elif check_cheques(nouns):
-                return ("Bank a/c", def_account.title()+" a/c")
+                return (def_account.title()+" a/c", "Bank a/c")
             else:
-                return (proper_nouns[0].title()+" a/c", def_account.title()+" a/c")
+                return (def_account.title()+" a/c", proper_nouns[0].title()+" a/c")
 
         elif len(nouns) > 0 and len(proper_nouns) > 0: # The product and the seller is mentioned.
             if "cash" in nouns:
@@ -178,7 +178,7 @@ def determine_accounts(user_transaction):
 # Determines which account rule to apply according to the transaction
 def account_rule(one, two, statement):
     if "Purchased" in statement:
-        return 
+        return
     return one, two
     # First check if it follows Nominal account rule
     # elif real and personal
