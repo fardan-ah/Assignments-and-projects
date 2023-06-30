@@ -32,7 +32,7 @@ def main():
                 # Assigns debit and credit using accounting rules
                 debit, credit = account_rule(account_one, account_two)
                 if debit:
-                    debit = f"{debit} {'Dr':>7}"
+                    debit =  f"{debit:>7}  Dr"
 
                 """
                 Finalize list of all transactions
