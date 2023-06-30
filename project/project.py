@@ -31,7 +31,7 @@ def main():
 
                 # Assigns debit and credit using accounting rules
                 debit, credit = account_rule(account_one, account_two)
-                debit =  f"{debit}{'          '}Dr"
+                debit =  f"{debit}          Dr"
 
                 """
                 Finalize list of all transactions
