@@ -139,9 +139,9 @@ def determine_accounts(user_transaction):
         else: # Proper nouns for issuing cheque
             account2 = proper_nouns[0].title()+" a/c"
         if check_cheques(nouns):
-            return ("Bank a/c", account2)
+            return (account2, "Bank a/c")
         else:
-            return (account1, account2)
+            return (account2, account1)
 
     # Drawings
     elif "withdrew" in proper_nouns or "withdrawn" in verbs:
