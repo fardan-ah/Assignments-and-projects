@@ -177,11 +177,15 @@ def determine_accounts(user_transaction):
 
 # Determines which account rule to apply according to the transaction
 def account_rule(acc_one, acc_two, statement):
+    # Real account rule says 'Debit' what comes in and 'Credit' what goes out
+    # Personal account rule says 'Debit' The reciever and 'Credit' The giver
     if "Purchased" in statement:
         return acc_one, acc_two
     elif "Sold" in statement:
         return acc_two, acc_one
-    return one, two
+    # Nominal account rule says 'Debit' All expenses and loses and 'Credit' All incomes and gains
+    elif "Paid" in statement:
+        return acc_one, acc_two
     # First check if it follows Nominal account rule
     # elif real and personal
 
