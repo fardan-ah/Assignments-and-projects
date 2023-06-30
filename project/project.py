@@ -125,7 +125,7 @@ def determine_accounts(user_transaction):
 
     # Payings or issuing cheques
     elif "paid" in verbs or "issued" in verbs:
-        
+
         # Payments
         if "paid" in verbs: # Nouns for payments (salaries, expenses etc)
             if len(proper_nouns) >= 1:
@@ -188,11 +188,11 @@ def account_rule(acc_one, acc_two, statement):
     """
     if "Purchased" in statement: # Real account or Personal account
         return acc_one, acc_two
-    elif "Sold" in statement:
+    elif "Sold" in statement: # Real account or Personal account
         return acc_two, acc_one
     elif "Paid" in statement: # Nominal account
         return acc_one, acc_two
-    elif "issued" in statement:
+    elif "issued" in statement: # Personal account
         return acc_one, acc_two
     # First check if it follows Nominal account rule
     # elif real and personal
