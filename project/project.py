@@ -44,7 +44,7 @@ def main():
                 previous_date = None
 
                 if row[0] != previous_date:
-                    journal_entries.append(["", "", "", ""])
+                    journal_entries.append(["", "..............", "", ""])
                 else:
                     previous_date = row[0]
 
