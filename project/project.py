@@ -176,11 +176,11 @@ def determine_accounts(user_transaction):
     proper_nouns.clear()
 
 # Determines which account rule to apply according to the transaction
-def account_rule(one, two, statement):
+def account_rule(acc_one, acc_two, statement):
     if "Purchased" in statement:
-        return one, two
+        return acc_one, acc_two
     elif "Sold" in statement:
-        return two, one
+        return acc_two, acc_one
     return one, two
     # First check if it follows Nominal account rule
     # elif real and personal
