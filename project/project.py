@@ -31,6 +31,8 @@ def main():
 
                 # Assigns debit and credit using accounting rules
                 debit, credit = account_rule(account_one, account_two)
+                if debit:
+                    debit = f"{debit}  Dr"
 
                 """
                 Finalize list of all transactions
@@ -38,7 +40,7 @@ def main():
                 DD-MM-YY | Debit a/c          Dr To Credit a/c | Debit_amt | Credit_amt
                 """
 
-                journal_entries.append([row[0], f"{debit}          Dr", row[2], ""])
+                journal_entries.append([row[0], debit, row[2], ""])
                 journal_entries.append(["", f"To {credit}        ", "", row[2]])
                 previous_date = None
 
