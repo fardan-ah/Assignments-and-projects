@@ -31,7 +31,7 @@ def main():
                 account_one, account_two = determine_accounts(row[1])
 
                 # Assigns debit and credit using accounting rules
-                debit, credit = account_rule(account_one, account_two)
+                debit, credit = account_rule(account_one, account_two, row[1])
                 debit =  f"{debit}          Dr"
 
                 """
@@ -176,7 +176,9 @@ def determine_accounts(user_transaction):
     proper_nouns.clear()
 
 # Determines which account rule to apply according to the transaction
-def account_rule(one, two):
+def account_rule(one, two, statement):
+    if "Purchased" in statement:
+        return 
     return one, two
     # First check if it follows Nominal account rule
     # elif real and personal
