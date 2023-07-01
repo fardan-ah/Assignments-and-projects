@@ -85,8 +85,8 @@ def determine_accounts(user_transaction):
         return account1, "Bank a/c"
 
     # Purchases and sales:
-    elif "purchased" in verbs or "sold" in verbs:
-        
+    elif "purchased" in verbs or "sold" in verbs or "purchase" in verbs:
+
         # Custom verbs to convert Past tense words (purchased -> Purchase a/c | sold -> Sale a/c)
         custom_verb = nlp(verbs[0])
         def_account = custom_verb[0].lemma_.replace("sell", "sale")
