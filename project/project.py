@@ -162,11 +162,12 @@ def determine_accounts(user_transaction):
                 return ("Bank a/c", account2)
             else:
                 return (account2, "Drawings a/c")
-        else:
+        elif "amount" in nouns:
             if "bank" in nouns:
                 return ("Bank a/c", "Drawings a/c")
             else:
                 return (account2, "Drawings a/c")
+            
     # Receivings
     elif "received" in verbs:
         if "interest" in nouns:
