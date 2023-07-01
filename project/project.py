@@ -190,9 +190,9 @@ def account_rule(acc_one, acc_two, statement):
     Personal account rule: 'Debit' The reciever and 'Credit' The giver
     Nominal account rule: 'Debit' All expenses and loses and 'Credit' All incomes and gains
     """
-    r_words = ["Purchased", "issued", "commenced", "started", "loan"]
-    p_words = ["Sold", "deposit", "deposited", "withdrew", "withdrawn"]
-    n_words = ["Paid", "received"]
+    r_words = ["purchased", "issued", "commenced", "started", "loan"]
+    p_words = ["sold", "deposit", "deposited", "withdrew", "withdrawn"]
+    n_words = ["paid", "received"]
 
     # Real and personal account rule:
     if any(word in statement for word in r_words): # returns 'acc_one' as debit, 'acc_two' as credit
