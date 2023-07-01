@@ -150,7 +150,7 @@ def determine_accounts(user_transaction):
             return (account2, account1)
 
     # Drawings
-    elif "withdrew" in proper_nouns or "withdrawn" in verbs:
+    elif "withdrew" in proper_nouns or "withdrew" in verbs or "withdrawn" in verbs:
 
         # Withdrawing goods from business (for personal use)
         if "goods" in nouns:
