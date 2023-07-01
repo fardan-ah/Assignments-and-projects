@@ -157,14 +157,14 @@ def determine_accounts(user_transaction):
         # Withdrawing cash from business (for personal use)
         elif "cash" in nouns:
             if "bank" in nouns:
-                return ("Bank a/c", account2)   
+                return ("Bank a/c", account2)
             else:
-                return ("Drawings a/c", account2)
+                return (account2, "Drawings a/c")
         elif "amount" in nouns:
             if "bank" in nouns:
                 return ("Bank a/c", "Drawings a/c")
             else:
-                return ("Drawings a/c", account2)
+                return (account2, "Drawings a/c")
     # Receivings
     elif "received" in verbs:
         if "interest" in nouns:
@@ -202,6 +202,9 @@ def account_rule(acc_one, acc_two, statement):
         return acc_one, acc_two
     elif "deposit" in statement or "deposited" in statement: # Personal and real account
         return acc_two, acc_one
+    elif "withdrew" in statement or "withdrawn" in statement: # Personal account
+        return acc_two, acc_one
+
 
 def get_grammer_words(s):
 
