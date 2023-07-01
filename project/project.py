@@ -149,6 +149,7 @@ def determine_accounts(user_transaction):
 
     # Drawings
     elif "withdrew" in proper_nouns or "withdrawn" in verbs:
+        # Withdrawing goods from business
         if "goods" in nouns:
             return ("Drawings a/c", "Purchases a/c")
         elif "cash" in nouns:
@@ -196,7 +197,8 @@ def account_rule(acc_one, acc_two, statement):
         return acc_one, acc_two
     elif "commenced" in statement or "started" in statement: # Real and Personal account
         return acc_one, acc_two
-    elif
+    elif "deposit" in statement or "deposited" in statement: # Personal and real account
+        return acc_two, acc_one
 
 def get_grammer_words(s):
 
