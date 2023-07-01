@@ -63,8 +63,9 @@ def main():
         exit(1)
 
     except (IndexError, TypeError):
-        print(f"{row} The following entry was not journalised")
-        raise ValueError("Please use the following keywords")
+        print(f"Error: {row} The following entry was not journalised")
+        print("This error might have occured due to the following reasons:")
+        print("1. The csv file should only include three sections i.e Date, Transactions, amount (check if there are)")
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
