@@ -194,8 +194,7 @@ def account_rule(acc_one, acc_two, statement):
         return acc_one, acc_two
     elif "issued" in statement: # Personal account
         return acc_one, acc_two
-    # First check if it follows Nominal account rule
-    # elif real and personal
+    
 
 def get_grammer_words(s):
 
