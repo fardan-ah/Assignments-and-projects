@@ -64,6 +64,7 @@ def main():
 
     except (IndexError, TypeError):
         print(f"{row} The following entry was not journalised")
+        print("Please use the following keywords")
         pass
 
 # Determine accounts present in the transaction
