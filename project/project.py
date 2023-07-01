@@ -67,8 +67,8 @@ def main():
         print("""
         This error might have occured due to the following reasons:\n
         1. The csv file should only include three sections
-        i.e Date, Transactions, amount (Remove if are any commas ',' in the amount value)\n
-        2. If something is being purchased that something shouldn't start with a captial letter\n
+        i.e Date, Transactions, amount (Remove if are any extra commas ',')\n
+        2. If something is being purchased that something shouldn't start with a captial letter.\n
               """)
 
 # Determine accounts present in the transaction
@@ -89,7 +89,7 @@ def determine_accounts(user_transaction):
         return account1, "Bank a/c"
 
     # Purchases and sales:
-    elif "purchased" in verbs or "sold" in verbs or "purchase" in proper_nouns: # nlp Bug
+    elif "purchased" in verbs or "sold" in verbs or "sales" in proper_nouns: # nlp Bug
 
         # Custom verbs to convert Past tense words (purchased -> Purchase a/c | sold -> Sale a/c)
         custom_verb = nlp(verbs[0])
