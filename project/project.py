@@ -204,7 +204,8 @@ def account_rule(acc_one, acc_two, statement):
         return acc_two, acc_one
     elif "withdrew" in statement or "withdrawn" in statement: # Personal account
         return acc_two, acc_one
-    elif "recieved"
+    elif "received" in statement:
+        return acc_one, acc_two
 
 def get_grammer_words(s):
 
