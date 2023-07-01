@@ -153,11 +153,11 @@ def determine_accounts(user_transaction):
         # Withdrawing goods from business (for personal use)
         if "goods" in nouns:
             return ("Drawings a/c", "Purchases a/c")
-        
+
         # Withdrawing cash from business (for personal use)
         elif "cash" in nouns:
             if "bank" in nouns:
-                return ("Bank a/c", account2)
+                return ("Bank a/c", account2)   
             else:
                 return ("Drawings a/c", account2)
         elif "amount" in nouns:
