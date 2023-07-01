@@ -203,6 +203,8 @@ def account_rule(acc_one, acc_two, statement):
     # Nominal account rule
     elif any(word in statement for word in n_words):
         return acc_one, acc_two
+    else:
+        ValueError(f"There's an error in {statement}")
 
 def get_grammer_words(s):
 
