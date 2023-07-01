@@ -194,9 +194,9 @@ def account_rule(acc_one, acc_two, statement):
         return acc_one, acc_two
     elif "issued" in statement: # Personal account
         return acc_one, acc_two
-    elif "commenced" in statement or "started" in statement:
+    elif "commenced" in statement or "started" in statement: # Personal account
         return acc_one, acc_two
-
+    elif
 
 def get_grammer_words(s):
 
