@@ -67,7 +67,8 @@ def main():
         This error might have occured due to the following reasons:\n
         1. The csv file should only include three sections
         i.e Date, Transactions, amount (Remove if are any commas ',' in the amount value)\n
-        2. """)
+        2. If something is being purchased that something shouldn't start with a captial letter\n
+              """)
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
