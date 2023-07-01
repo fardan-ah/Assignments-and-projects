@@ -40,8 +40,8 @@ def main():
                 DD-MM-YY | Debit a/c          Dr To Credit a/c | Debit_amt | Credit_amt
                 """
 
-                journal_entries.append([row[0], debit, row[2], ""])
-                journal_entries.append(["", f"To {credit}        ", "", row[2]])
+                journal_entries.append([row[0], debit,"", row[2], ""])
+                journal_entries.append(["", f"To {credit}        ","", "", row[2]])
                 previous_date = None
 
                 if row[0] != previous_date:
@@ -53,7 +53,7 @@ def main():
             print(
                 make_chart(
                     journal_entries,
-                    headers=["Date", "Particulars", "Debit", "Credit"],
+                    headers=["Date", "Particulars","L/F", "Debit", "Credit"],
                     tablefmt="rounded_outline",
                 )
             )
