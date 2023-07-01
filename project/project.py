@@ -63,7 +63,8 @@ def main():
         exit(1)
 
     except (IndexError, TypeError):
-        print(f"""Error: {row} Following entry was not journalised!\n
+        print(f"Error: {row} \033[41m + Following entry was not journalised!\n")
+        print("""
         This error might have occured due to the following reasons:\n
         1. The csv file should only include three sections
         i.e Date, Transactions, amount (Remove if are any commas ',' in the amount value)\n
