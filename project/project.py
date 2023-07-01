@@ -190,28 +190,18 @@ def account_rule(acc_one, acc_two, statement):
     Personal account rule: 'Debit' The reciever and 'Credit' The giver
     Nominal account rule: 'Debit' All expenses and loses and 'Credit' All incomes and gains
     """
-    words = ["Purchased", "issued", "commenced", "started", "loan"] # words related to Real and personal accounts
-    words
-    if any(word in statement for word in words):
+    r_words = ["Purchased", "issued", "commenced", "started", "loan"]
+    p_words = ["Sold", "deposit", "deposited", "withdrew", "withdrawn"]
+    n_words = ["Paid", "received"]
+
+    # Real and personal account rule:
+    if any(word in statement for word in r_words): # returns 'acc_one' as debit, 'acc_two' as credit
         return acc_one, acc_two
-    elif
-    if "Purchased" in statement: # Real account and Personal account
-        return acc_one, acc_two
-    elif "Sold" in statement: # Real account and Personal account
+    elif any(word in statement for word in p_words): # returns 'acc_two' as debit, 'acc_one' as credit
         return acc_two, acc_one
-    elif "Paid" in statement: # Nominal account
-        return acc_one, acc_two
-    elif "issued" in statement: # Personal account
-        return acc_one, acc_two
-    elif "commenced" in statement or "started" in statement: # Real and Personal account
-        return acc_one, acc_two
-    elif "deposit" in statement or "deposited" in statement: # Personal and real account
-        return acc_two, acc_one
-    elif "withdrew" in statement or "withdrawn" in statement: # Personal account
-        return acc_two, acc_one
-    elif "received" in statement: # Nominal account
-        return acc_one, acc_two
-    elif "loan" in statement: # Personal account
+
+    # Nominal account rule
+    elif any(word in statement for word in n_words):
         return acc_one, acc_two
 
 def get_grammer_words(s):
