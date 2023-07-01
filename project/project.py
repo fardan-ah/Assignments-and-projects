@@ -143,7 +143,7 @@ def determine_accounts(user_transaction):
         else: # Proper nouns for issuing cheque
             account2 = proper_nouns[0].title()+" a/c"
         if check_cheques(nouns):
-            return (account2, "Bank a/c")
+            return ("Bank a/c", account2)
         else:
             return (account2, account1)
 
