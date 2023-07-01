@@ -190,7 +190,11 @@ def account_rule(acc_one, acc_two, statement):
     Personal account rule: 'Debit' The reciever and 'Credit' The giver
     Nominal account rule: 'Debit' All expenses and loses and 'Credit' All incomes and gains
     """
-    words = ["Purchased", ]
+    words = ["Purchased", "issued", "commenced", "started", "loan"] # words related to Real and personal accounts
+    words
+    if any(word in statement for word in words):
+        return acc_one, acc_two
+    elif
     if "Purchased" in statement: # Real account and Personal account
         return acc_one, acc_two
     elif "Sold" in statement: # Real account and Personal account
