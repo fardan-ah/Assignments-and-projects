@@ -84,7 +84,7 @@ def main():
 def user_interface():
     start = "Journalizer"
     table = [start]
-    return make_chart(table, tablefmt="fancy_grid")
+    return f"\033[1m{make_chart(table, tablefmt="fancy_grid")}\033[0m\n\n"
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
