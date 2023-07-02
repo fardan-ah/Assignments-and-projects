@@ -1,3 +1,13 @@
+import sys
+import time
+
+# Print like typewriter
+def typewriter_print(text, delay=0.1):
+    for char in text:
+        sys.stdout.write(char)
+        sys.stdout.flush()
+        time.sleep(delay)
+
 # Checks for cheque payments
 def check_cheques(n):
     if "cheque" in n:
