@@ -41,13 +41,15 @@ def user_interface():
     print(f"\n\n\033[1m{tabulate(table, tablefmt='double_grid')}\033[0m\n\n")
 
     # Ask user to begin
-    if input("Type 'e' to start : ").lower() == 'e':
+    if input("To begin 'e' to start : ").lower() == 'e':
         print("\n\033[32m\033[1mHow it works?\033[0m\n")
         print(f"\033[32m{line}\033[0m")
 
         # Before journalizing
         typewriter_print(f"\033[3m{tabulate(table2, headers, tablefmt='plain')}\033[0m\n")
         typewriter_print("\n\033[32m   ↓↓↓   \033[0m\n")
+
+        # After journalizing
         typewriter_print(f"{tabulate(table3, journal_headers, tablefmt='rounded_outline')}\n")
         print(f"\033[32m{line}\033[0m")
 
