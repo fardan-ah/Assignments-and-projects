@@ -47,7 +47,7 @@ def user_interface():
     print(f"\n\n\033[1m{tabulate(table, tablefmt='double_grid')}\033[0m\n\n")
 
     # Ask user to begin
-    if input("Press 'e'+ enter to start : ").lower() == 'e':
+    if input("Press 'E + Enter' to start : ").lower() == 'e':
         print("\n\033[32m\033[1mHow it works?\033[0m\n")
         print(f"\033[32m{line}\033[0m")
 
@@ -59,7 +59,7 @@ def user_interface():
         typewriter_print(f"{tabulate(table3, journal_headers, tablefmt='rounded_outline')}\n")
         print(f"\033[32m{line}\033[0m")
 
-    if input("Press 'G'+ enter to read the guidelines or 's' + enter to start journalizing: ").lower() == 'g':
-        print("""1. The csv file should only include three sections
-        i.e Date, Transactions, amount (Remove if, there are any extra commas ',')
-        2. nouns shouldn't start with a capital letter.""")
+    if input("Press 'G + Enter' to read the guidelines or 'S + Enter' to start journalizing: ").lower() == 'g':
+        print("\n\033[32m\033[1mPlease follow these guidelines while making your transaction list.?\033[0m\n")
+        print(f"\033[32m{line}\033[0m")
+        print("""\n1. The csv file should only include three sections i.e Date, Transactions, amount (Remove if, there are any extra commas ',')\n 2. nouns shouldn't start with a capital letter.""")
