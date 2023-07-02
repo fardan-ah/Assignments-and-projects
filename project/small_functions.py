@@ -8,10 +8,10 @@ def check_cheques(n):
 # Checks the commands
 def check_commands(argument):
     # Only one argument is required from the user
-    #if len(argument) != 1:
-        #print("\033[1mError: Please provide one file at a time \033[0m")
-        #return False
+    if len(argument) != 1:
+        print("\033[1mInputError: Please provide one file at a time \033[0m")
+        return False
     # Only csv file is accepted
     if not (argument[0].endswith(".csv")):
-        print("Please provide a 'csv' file")
+        print("\033[1mInputError:Please provide a 'csv' file\033[0m")
         return False
