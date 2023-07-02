@@ -1,5 +1,5 @@
 from tabulate import tabulate as make_chart
-from sys import exit, argv
+from sys import exit
 from small_functions import check_cheques, check_commands
 import csv
 import spacy
@@ -11,65 +11,73 @@ nlp = spacy.load("en_core_web_sm")
 
 # Main
 def main():
-    if check_commands(argv) == False:
-        exit(1)
+    print(user_interface())
+    while True:
+        user_file = input("Enter a Valid csv file (type 'exit' to quit): ")
+        if check_commands(user_file) == False:
+            exit(1)
 
-    journal_entries = []
+        journal_entries = []
 
-    # Look for any exceptions while dealing with the file
-    try:
-        with open(argv[1], "r") as file:
-            csv_file = csv.reader(file)
+        # Look for any exceptions while dealing with the file
+        try:
+            with open(user_file, "r") as file:
+                csv_file = csv.reader(file)
 
-            # Iterate from second row to avoid headers
-            next(csv_file)
+                # Iterate from second row to avoid headers
+                next(csv_file)
 
-            # Date, transaction, amount variables spliited (",")
-            for row in csv_file:
+                # Date, transaction, amount variables spliited (",")
+                for row in csv_file:
 
-                # Gets two accounts from the transaction using NLP
-                account_one, account_two = determine_accounts(row[1])
+                    # Gets two accounts from the transaction using NLP
+                    account_one, account_two = determine_accounts(row[1])
 
-                # Assigns debit and credit using accounting rules
-                debit, credit = account_rule(account_one, account_two, row[1].lower())
-                debit =  f"{debit}          Dr"
+                    # Assigns debit and credit using accounting rules
+                    debit, credit = account_rule(account_one, account_two, row[1].lower())
+                    debit =  f"{debit}          Dr"
 
-                """
-                Finalize list of all transactions
-                Journal entry should be in this format:
-                DD-MM-YY | Debit a/c          Dr To Credit a/c | Debit_amt | Credit_amt
-                """
+                    """
+                    Finalize list of all transactions
+                    Journal entry should be in this format:
+                    |DD-MM-YY | Debit a/c          Dr | Debit_amt | Credit_amt|
+                    |         | To Credit a/c         |           |           |
+                    """
 
-                journal_entries.append([row[0], debit,"", row[2], ""])
-                journal_entries.append(["", f"To {credit}        ","", "", row[2]])
-                previous_date = None
+                    journal_entries.append([row[0], debit,"", row[2], ""])
+                    journal_entries.append(["", f"To {credit}        ","", "", row[2]])
+                    previous_date = None
 
-                if row[0] != previous_date:
-                    journal_entries.append(["", "", "", ""])
-                else:
-                    previous_date = row[0]
+                    if row[0] != previous_date:
+                        journal_entries.append(["", "", "", ""])
+                    else:
+                        previous_date = row[0]
 
-            # Tabulate the list of transactions
-            print(
-                make_chart(
-                    journal_entries,
-                    headers=["Date", "Particulars","L/F", "Debit", "Credit"],
-                    tablefmt="rounded_outline",
+                # Tabulate the list of transactions
+                print(
+                    make_chart(
+                        journal_entries,
+                        headers=["Date", "Particulars","L/F", "Debit", "Credit"],
+                        tablefmt="rounded_outline",
+                    )
                 )
-            )
 
-    except FileNotFoundError:
-        print("File does not exist")
-        exit(1)
+        except FileNotFoundError:
+            print("File does not exist")
+            exit(1)
 
-    except (IndexError, TypeError):
-        print(f"\033[1m Error \033[0m: {row} \033[4mFollowing entry was not journalised!\033[0m")
-        print("""
-        This error might have occured due to the following reasons:\n
-        1. The csv file should only include three sections
-        i.e Date, Transactions, amount (Remove if are any extra commas ',')\n
-        2. Nouns shouldn't start with a captial letter.\n
-              """)
+        except (IndexError, TypeError):
+            print(f"\033[1m Error \033[0m: {row} \033[4mFollowing entry was not journalised!\033[0m")
+            print("""
+            This error might have occured due to the following reasons:\n
+            1. The csv file should only include three sections
+            i.e Date, Transactions, amount (Remove if are any extra commas ',')\n
+            2. Nouns shouldn't start with a captial letter.\n
+                """)
+
+
+def user_interface():
+    return f"
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
