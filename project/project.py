@@ -14,6 +14,7 @@ def main():
     print(user_interface())
     while True:
         user_file = input("Enter a Valid csv file (type 'exit' to quit): ")
+        if u
         if check_commands(user_file) == False:
             exit(1)
 
@@ -48,7 +49,7 @@ def main():
                     journal_entries.append(["", f"To {credit}        ","", "", row[2]])
                     previous_date = None
 
-                    if row[0] != previous_date:
+                    if row[0] != previous_date: # Add a space line between previous, next date
                         journal_entries.append(["", "", "", ""])
                     else:
                         previous_date = row[0]
