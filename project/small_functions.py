@@ -9,7 +9,7 @@ def check_cheques(n):
 def check_commands(argument):
     # Only one argument is required from the user
     if len(argument) != 1:
-        print("Please provide one file at a time")
+        print("Please provides one file at a time")
         return False
     # Only csv file is accepted
     if not (argument[1].endswith(".csv")):
