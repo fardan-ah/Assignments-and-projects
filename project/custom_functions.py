@@ -1,4 +1,5 @@
 from tabulate import tabulate
+from tqdm import tqdm
 import sys
 import time
 
@@ -44,6 +45,8 @@ def user_interface():
     ]
 
     # Journalizer logo
+    for i in tqdm(range(15)):
+        time.sleep(1)
     print(f"\n\n\033[1m{tabulate(table, tablefmt='double_grid')}\033[0m\n\n")
 
     # Ask user to begin
