@@ -87,7 +87,7 @@ def user_interface():
     headers = ["Date", "Transactions", "Amount"]
     journal_headers = ["Date", "Transactions", "Debit", "Credit"]
     table2 = [["1-june-2023", "Purchased stationary", "$120"], ["2-june-2023", "Paid salaries to staff", "$5000"]]
-    table3 = [["1-june-2023", "Purchase a/c stationary", "$120"], ["2-june-2023", "Paid salaries to staff", "$5000"]]
+    table3 = [["1-june-2023", "Purchase a/c    Dr", "$120", ""], ["", "    To Cash a/c", "", "$120"], ["2-june-2023", "Rent a/c    Dr", "$600", ""], ["", "    To Cash a/c", "", "$120"]]
     instructions = [
         "This error might have occured due to the following reasons:",
         "1. The csv file should only include three sections",
@@ -95,8 +95,7 @@ def user_interface():
         "2. Nouns shouldn't start with a captial letter."
     ]
     print(f"""
-          \n\n\033[1m{make_chart(table, tablefmt='double_grid')}\033[0m\n\n \033[32m\033[1m
-          How it works?\033[0m\n{make_chart(table2, headers, tablefmt='rounded_outline')}
+          \n\n\033[1m{make_chart(table, tablefmt='double_grid')}\033[0m\n\n \033[32m\033[1mHow it works?\033[0m\n{make_chart(table2, headers, tablefmt='rounded_outline')}{make_chart(table3, journal_headers, tablefmt='rounded_outline')}
           """)
 
 # Determine accounts present in the transaction
