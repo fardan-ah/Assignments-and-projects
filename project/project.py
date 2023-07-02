@@ -94,10 +94,9 @@ def user_interface():
         "i.e Date, Transactions, amount (Remove if are any extra commas ',')",
         "2. Nouns shouldn't start with a captial letter."
     ]
-    print(f"""
-          \n\n\033[1m{make_chart(table, tablefmt='double_grid')}\033[0m\n\n \033[32m\033[1mHow it works?\033[0m\n{make_chart(table2, headers, tablefmt='rounded_outline')}\n
-{make_chart(table3, journal_headers, tablefmt='rounded_outline')}
-          """)
+    print(f"\n\n\033[1m{make_chart(table, tablefmt='double_grid')}\033[0m\n\n \033[32m\033[1mHow it works?\033[0m\n")
+    print(f"{make_chart(table2, headers, tablefmt='plain')}\n")
+    print(make_chart(table3, journal_headers, tablefmt='rounded_outline'))
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
