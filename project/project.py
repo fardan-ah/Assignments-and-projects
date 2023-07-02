@@ -100,7 +100,8 @@ def user_interface():
      |
      |
      |
-    \|/
+    \|
+     ┴/
     """)
     typewriter_print(make_chart(table3, journal_headers, tablefmt='rounded_outline'))
 
