@@ -14,11 +14,12 @@ def main():
     print(user_interface())
     while True:
         user_file = input("Enter a Valid csv file (type 'exit' to quit): ")
+        tmp = user_file.split()
 
         # exit
         if user_file.lower() == "exit":
             break
-        if check_commands(user_file) == False:
+        if check_commands(tmp) == False:
             exit(1)
 
         journal_entries = []
