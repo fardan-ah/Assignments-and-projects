@@ -14,7 +14,10 @@ def main():
     print(user_interface())
     while True:
         user_file = input("Enter a Valid csv file (type 'exit' to quit): ")
-        if u
+
+        # exit
+        if user_file.lower() == "exit":
+            break
         if check_commands(user_file) == False:
             exit(1)
 
