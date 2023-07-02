@@ -69,7 +69,7 @@ def main():
 
         except FileNotFoundError:
             print("File does not exist")
-            exit(1)
+            continue
 
         except (IndexError, TypeError):
             print(f"\033[1m Error \033[0m: {row} \033[4mFollowing entry was not journalised!\033[0m")
