@@ -99,7 +99,7 @@ def user_interface():
     print("─"*100)
     typewriter_print(f"\033[3m{make_chart(table2, headers, tablefmt='plain')}\033[0m\n")
     typewriter_print("\n\033[32m↓↓↓\033[0m\n")
-    typewriter_print(make_chart(table3, journal_headers, tablefmt='rounded_outline'))
+    typewriter_print(f"{make_chart(table3, journal_headers, tablefmt='rounded_outline')}\n")
     print("─"*100)
 
 # Determine accounts present in the transaction
