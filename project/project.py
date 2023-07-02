@@ -18,7 +18,7 @@ def main():
 
         # exit
         if user_file.lower() == "exit":
-            break
+            continue
         if check_commands(tmp) == False:
             exit(1)
 
