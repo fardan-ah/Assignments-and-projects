@@ -2,7 +2,7 @@ import sys
 import time
 
 # Print like typewriter
-def typewriter_print(text, delay=0.09):
+def typewriter_print(text, delay=0.07):
     for char in text:
         sys.stdout.write(char)
         sys.stdout.flush()
