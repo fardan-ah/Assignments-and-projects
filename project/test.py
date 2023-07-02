@@ -1,6 +1,6 @@
 
 from sys import argv
-from small_functions import check_commands
+from project.custom_functions import check_commands
 import spacy
 
 nlp = spacy.load("en_core_web_sm")

@@ -1,6 +1,6 @@
 import spacy
 from project import get_grammer_words
-from small_functions import check_cheques
+from project.custom_functions import check_cheques
 def main():
     print(ok())
 def ok():
