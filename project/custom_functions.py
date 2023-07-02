@@ -1,5 +1,5 @@
 from tabulate import tabulate
-from tqdm import tqdm
+from tqdm.notebook import tqdm
 import sys
 import time
 
