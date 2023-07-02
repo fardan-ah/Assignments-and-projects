@@ -68,7 +68,7 @@ def main():
                 )
 
         except FileNotFoundError:
-            raise FileNotFoundError("\033[1mFile does not exist\033[0m")
+            print("\033[1mFileNotFoundError: File does not exist\033[0m\n")
             continue
 
         except (IndexError, TypeError):
