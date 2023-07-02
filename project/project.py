@@ -77,7 +77,7 @@ def main():
 
 
 def user_interface():
-    return f"
+    return "f"
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
