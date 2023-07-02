@@ -97,7 +97,7 @@ def user_interface():
         "2. Nouns shouldn't start with a captial letter."
     ]
     print(f"\n\n\033[1m{make_chart(table, tablefmt='double_grid')}\033[0m\n\n \033[32m\033[1mHow it works?\033[0m\n")
-    print(f"\033[3m{line}\033[0m")
+    print(f"\033[32m{line}\033[0m")
     typewriter_print(f"\033[3m{make_chart(table2, headers, tablefmt='plain')}\033[0m\n")
     typewriter_print("\n\033[32m↓↓↓\033[0m\n")
     typewriter_print(f"{make_chart(table3, journal_headers, tablefmt='rounded_outline')}\n")
