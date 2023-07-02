@@ -84,7 +84,14 @@ def main():
 def user_interface():
     start = "Journalizer"
     table = [start]
-    return (f"""\033[1m{make_chart(table, tablefmt='double_grid')}\033[0m\n\n \033[32m\033[1mHow it works?\033[0m\n""")
+    instructions = [
+        "This error might have occured due to the following reasons:",
+        "1. The csv file should only include three sections",
+        "i.e Date, Transactions, amount (Remove if are any extra commas ',')",
+        "2. Nouns shouldn't start with a captial letter."
+    ]
+    return (f"""\033[1m{make_chart(table, tablefmt='double_grid')}\033[0m\n\n \033[32m\033[1mHow it works?\033[0m\n
+            {make_chart(instructions, tablefmt='rounded_outline')}""")
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
