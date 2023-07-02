@@ -13,7 +13,6 @@ nlp = spacy.load("en_core_web_sm")
 def main():
     user_interface()
     while True:
-        break
         user_file = input("Enter a Valid csv file (type 'exit' to quit): ")
         tmp = user_file.split()
 
