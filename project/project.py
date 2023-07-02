@@ -18,9 +18,9 @@ def main():
 
         # exit
         if user_file.lower() == "exit":
-            continue
+            break
         if check_commands(tmp) == False:
-            exit(1)
+            continue
 
         journal_entries = []
 
