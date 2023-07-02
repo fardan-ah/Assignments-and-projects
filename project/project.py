@@ -84,6 +84,9 @@ def main():
 def user_interface():
     start = "Journalizer"
     table = [start]
+    headers = ["Date", "Transactions", "Amount"]
+    journal_headers = ["Date", "Transactions", "Debit", "Credit"]
+    table2 = [["1-june-2023", "Purchased stationary from Chris"], ["2-june-2023", "Sold laptops to Hp company"]]
     instructions = [
         "This error might have occured due to the following reasons:",
         "1. The csv file should only include three sections",
@@ -91,7 +94,7 @@ def user_interface():
         "2. Nouns shouldn't start with a captial letter."
     ]
     return (f"""\n\n\033[1m{make_chart(table, tablefmt='double_grid')}\033[0m\n\n \033[32m\033[1mHow it works?\033[0m\n
-            {instructions}""")
+            {make_chart(table2, headers, tablefmt='double_grid')}""")
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
