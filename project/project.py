@@ -63,6 +63,10 @@ def main():
                 for i in tqdm(range(15)):
                     time.sleep(1)
 
+                # Print a line
+                line = "-"*100
+                print(f"\033[32m{line}\033[0m")
+
                 # Tabulate the list of transactions
                 print(
                     make_chart(
