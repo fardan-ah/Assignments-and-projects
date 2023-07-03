@@ -23,4 +23,8 @@ def test_account_rule():
     assert result4 == "Computers a/c"
 
 def test_get_POS_words():
-    
+    verbs, nouns, prpnouns, adp = get_POS_words("Sold goods for cash to Andrew")
+    assert verbs == ["sold"]
+    assert nouns == ["goods", "cash"]
+    assert prpnouns == ["andrew"]
+    assert adp == ["for", "to"]
