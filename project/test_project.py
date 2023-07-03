@@ -1,9 +1,17 @@
 from project import determine_accounts, account_rule, get_POS_words
 
 def test_determine_accounts():
-	assert determine_accounts("Purchased stationary") == "Stationary a/c", "Cash a/c"
-	assert determine_accounts("Paid salaries") == "Salaries a/c", "Cash a/c"
-	assert determine_accounts("Sold computers to HP company") == "Computers a/c", "HP a/c"
+	result1, result2 = determine_accounts("Purchased stationary")
+	assert result1  == "Stationary a/c"
+	assert result2 ==  "Cash a/c"
+
+    result3, result4 == determine_accounts("Paid salaries")
+	assert result3  == "Salaries a/c"
+    assert result4 ==  "Cash a/c"
+
+    result5, result6 == determine_accounts("Sold computers to HP company")
+	assert result5 == "Computers a/c"
+    assert result6 ==  "HP a/c"
 
 def test_account_rule():
 	assert account_rule("Stationary a/c", "Cash a/c", "purchase") == "Stationary a/c", "Cash a/c"
