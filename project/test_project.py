@@ -5,14 +5,19 @@ def test_determine_accounts():
 	assert result1  == "Stationary a/c"
 	assert result2 ==  "Cash a/c"
 
-    result3, result4 == determine_accounts("Paid salaries")
-	assert result3  == "Salaries a/c"
+    result3, result4 = determine_accounts("Paid salaries")
+    assert result3  == "Salaries a/c"
     assert result4 ==  "Cash a/c"
 
-    result5, result6 == determine_accounts("Sold computers to HP company")
-	assert result5 == "Computers a/c"
+    result5, result6 = determine_accounts("Sold computers to HP company")
+    assert result5 == "Computers a/c"
     assert result6 ==  "HP a/c"
 
 def test_account_rule():
-	assert account_rule("Stationary a/c", "Cash a/c", "purchase") == "Stationary a/c", "Cash a/c"
-	assert account_rule("Computers a/c", "HP a/c", "sold") == "HP a/c", "Computers a/c"
+    result1, result2 = account_rule("Stationary a/c", "Cash a/c", "purchase")
+    assert result1  == "Stationary a/c"
+    assert result2 ==  "Cash a/c"
+
+    result3, result4 = account_rule("Computers a/c", "HP a/c", "sold")
+    assert result3  == "HP a/c",
+    assert result4 == "Computers a/c"
