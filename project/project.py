@@ -1,9 +1,9 @@
 from tabulate import tabulate as make_chart
 from tqdm import tqdm
-from sys import exit
 from custom_functions import check_cheques, check_commands, user_interface
 import csv
 import spacy
+import time
 
 
 # 'Natural language processing' library to deal with nouns, verbs etc
