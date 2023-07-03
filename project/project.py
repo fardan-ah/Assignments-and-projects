@@ -87,7 +87,7 @@ def determine_accounts(user_transaction):
     account1 = "Cash a/c"
     account2 = "Cash a/c"
 
-    verbs, nouns, proper_nouns, adpositions = get_grammer_words(user_transaction)
+    verbs, nouns, proper_nouns, adpositions = get_POS_words(user_transaction)
 
     # Deal with opening
     if "commenced" in verbs or "started" in verbs and "business" in nouns:
@@ -219,7 +219,7 @@ def account_rule(acc_one, acc_two, statement):
     else:
         ValueError(f"There's an error in {statement}")
 
-def get_grammer_words(s):
+def get_POS_words(s):
 
     # Initialize a variable with class nlp
     doc = nlp(s)

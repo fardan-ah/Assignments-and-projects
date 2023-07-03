@@ -1,1 +1,1 @@
-from project import determine_accounts, account_rule, get_grammer_words
+from project import determine_accounts, account_rule, get_POS_words
