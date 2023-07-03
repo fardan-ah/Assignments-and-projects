@@ -83,13 +83,8 @@ def main():
             continue
 
         except (IndexError, TypeError):
-            print(f"\033[1m Error \033[0m: {row} \033[4mFollowing entry was not journalised!\033[0m")
-            print("""
-            This error might have occured due to the following reasons:\n
-            1. The csv file should only include three sections
-            i.e Date, Transactions, amount (Remove if are any extra commas ',')\n
-            2. Nouns shouldn't start with a captial letter.\n
-                """)
+            print(f"\n\033[1mError \033[0m: {row} \033[4mFollowing entry was not journalised!\033[0m")
+            print("Try using these keywords: [Purchased, Sold, Paid, Issued, Recieved, Loan]")
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
