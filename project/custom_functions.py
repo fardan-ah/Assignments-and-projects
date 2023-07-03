@@ -30,7 +30,7 @@ def check_commands(argument):
 
 
 def user_interface():
-    start = "Journalizer"
+    start = "JOURNALIZER"
     table = [start]
 
     headers = ["Date", "Transactions", "Amount"]
