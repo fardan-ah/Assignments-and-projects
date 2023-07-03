@@ -57,7 +57,7 @@ def user_interface():
         typewriter_print("\n\033[32m   ↓↓↓   \033[0m\n")
 
         # After journalizing
-        typewriter_print(f"{tabulate(table3, journal_headers, tablefmt='rounded_outline')}\n")
+        print(f"{tabulate(table3, journal_headers, tablefmt='rounded_outline')}\n")
         print(f"\033[32m{line}\033[0m")
 
     if input("Press 'G + Enter' to read the guidelines or 'S + Enter' to start journalizing: ").lower() == 'g':
