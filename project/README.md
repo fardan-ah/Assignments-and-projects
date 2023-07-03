@@ -5,4 +5,5 @@
     "Journlaizer" a programme that is designed to make the life of accountants easy by doing their work in just a couple of seconds.
     In simple words this programme converts a transaction list into journal entries.
    ## Journal entry
+   A Journal is a book in which all the transactions of a business are recorded for the first time. The process of recording transactions in the journal is called journalising.
    
