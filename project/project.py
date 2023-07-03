@@ -83,8 +83,8 @@ def main():
             continue
 
         except (IndexError, TypeError):
-            print(f"\n\033[1m\033[31mError \033[0m: {row} \033[4mFollowing entry was not journalised!\033[0m")
-            print("Try using these keywords: [Purchased, Sold, Paid, Issued, Recieved, Loan]")
+            print(f"\n\033[1m\033[31mError \033[0m: {row} \033[4mFollowing entry was not journalised!\033[0m\n")
+            print("Try using these keywords: [Purchased, Sold, Paid, Issued, Recieved, Loan]\n")
 
 # Determine accounts present in the transaction
 def determine_accounts(user_transaction):
