@@ -1,5 +1,4 @@
 from tabulate import tabulate
-from tqdm import tqdm
 import sys
 import time
 
@@ -67,5 +66,3 @@ def user_interface():
         print("\n1. The csv file should only include three sections i.e Date, Transactions, amount (Remove if, there are any extra commas ',')\n2. nouns shouldn't start with a capital letter.\n\n")
         print(f"\033[32m{line}\033[0m")
 
-    for i in tqdm(range(15)):
-        time.sleep(1)

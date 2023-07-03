@@ -1,4 +1,5 @@
 from tabulate import tabulate as make_chart
+from tqdm import tqdm
 from sys import exit
 from custom_functions import check_cheques, check_commands, user_interface
 import csv
@@ -57,6 +58,10 @@ def main():
                         journal_entries.append(["", "", "", ""])
                     else:
                         previous_date = row[0]
+
+                # Loading screen
+                for i in tqdm(range(15)):
+                    time.sleep(1)
 
                 # Tabulate the list of transactions
                 print(
