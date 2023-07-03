@@ -32,17 +32,18 @@ def check_commands(argument):
 def user_interface():
     start = "Journalizer"
     table = [start]
+
     headers = ["Date", "Transactions", "Amount"]
+    table2 = [["1-june-2023", "Purchased stationary", "$120"],
+               ["2-june-2023", "Paid salaries to staff", "$5000"]]
+
     journal_headers = ["Date", "Transactions", "Debit", "Credit"]
-    table2 = [["1-june-2023", "Purchased stationary", "$120"], ["2-june-2023", "Paid salaries to staff", "$5000"]]
-    table3 = [["1-june-2023", "Purchase a/c    Dr", "$120", ""], ["", "    To Cash a/c", "", "$120"], ["2-june-2023", "Rent a/c    Dr", "$600", ""], ["", "    To Cash a/c", "", "$600"]]
+    table3 = [["1-june-2023", "Stationary a/c    Dr", "$120", ""],
+              ["", "    To Cash a/c", "", "$120"],
+              ["2-june-2023", "Rent a/c    Dr", "$600", ""],
+              ["", "    To Cash a/c", "", "$600"]]
+
     line = "-"*100
-    instructions = [
-        "This error might have occured due to the following reasons:",
-        "1. The csv file should only include three sections",
-        "i.e Date, Transactions, amount (Remove if are any extra commas ',')",
-        "2. Nouns shouldn't start with a captial letter."
-    ]
 
     # Journalizer logo
     print(f"\n\n\033[1m{tabulate(table, tablefmt='double_grid')}\033[0m\n\n")
