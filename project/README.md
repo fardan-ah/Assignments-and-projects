@@ -3,7 +3,7 @@
     #### Description:
 
    ## About
-    "Journlaizer" a programme that is designed to make the life of accountants easy by doing the work in seconds.
+    "Journlaizer" is a program designed to make the lives of accountants easier by completing their work in seconds.
     In simple words this programme converts a transaction list into journal entries.
 
    ## Journal entry
