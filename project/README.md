@@ -7,9 +7,9 @@
     In simple words this programme converts a transaction list into journal entries.
 
    ## Journal entry
-   A Journal is a book in which all the transactions of a business are recorded for the first time. The process of recording transactions in the journal is called journalising.
+   A journal entry is a record or notation made in a journal, which is a chronological log or diary of financial transactions or events. In accounting, a journal entry is used to document the details of a financial transaction, such as the date, accounts involved, amounts, and a brief description of the transaction.
 
-   Every transaction affects two accounts, one is debited and the other one is credited. ‘Debit’ (Dr.) and ‘Credit’ (Cr,) are the two terms or signs used to denote the financial effect of any transaction. Journal Book is maintained to have prime records for small firms. After preparing the journal book, the transactions are then posted to Ledger.
+   Every transaction affects two accounts, one is debited and the other one is credited. ‘Debit’ (Dr.) and ‘Credit’ (Cr,) are the two terms or signs used to denote the financial effect of any transaction. After preparing the journal book, the transactions are then posted to Ledger.
 
    ### How an accountant records business transactions into journals?
       step 1: Checks for the accounts that are related to that specific transaction
