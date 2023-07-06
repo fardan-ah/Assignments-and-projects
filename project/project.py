@@ -79,7 +79,7 @@ def main():
                 print(f"\033[32m{line}\033[0m")
 
         except FileNotFoundError:
-            print("\033[1mFileNotFoundError: File does not exist\033[0m\n")
+            print("\033[1m\033[31mFileNotFoundError: File does not exist\033[0m\n")
             continue
 
         except (IndexError, TypeError):
