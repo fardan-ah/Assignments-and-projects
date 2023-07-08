@@ -34,7 +34,7 @@
       step 4: Main function first shows an interface which includes the logo, than how it works, than some guidelines on making a valid csv file then it will start a loop in which user is asked for a csv file until user types 'exit'
 
 ## Other
-   ### custom function:
+   ### custom functions:
       function 1: 'typewriter_print' which when called prints as a typewriter using 'time' library
       function 2: 'check_cheques' as it is named checks if the payments is being made by cheque
       function 3: 'check_commands' rejects if files more than one is provided or if a non csv file is provided
