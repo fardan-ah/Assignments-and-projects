@@ -29,4 +29,13 @@
 
       step 2: Function determine_accounts returns two accounts present per transaction using nlp (Natural language processing) libraries such as spacy. Proper nouns, Nouns and verbs from spacy are used to determine Names, Type of transaction taking place and product/Goods that is being sold or purchased.
 
-      step 3: Function account_rule returns two accounts one is in the debit place and other is in credit. It follows the accounting rules to place the accounts in debit and credit place
+      step 3: Function account_rule takes two account as input and returns the accounts one in the debit place and other in credit. It follows the accounting rules to place the accounts in debit and credit place
+
+      step 4: Main function first shows an interface which includes the logo, than how it works, than some guidelines on making a valid csv file then it will start a loop in which user is asked for a csv file until user types 'exit'
+
+## Other
+   ### custom function:
+      typewriter_print function which when called prints as a typewriter using 'time' library
+      check_cheques function as it is named checks if the payments is being made by cheque
+      check_commands function rejects if files more than one is provided or if a non csv file is provided
+      user_interface 
