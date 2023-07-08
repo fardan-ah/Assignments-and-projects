@@ -1,5 +1,5 @@
  # JOURNALIZER
-    #### Video Demo:  <URL HERE>
+    #### Video Demo:  https://youtu.be/Hgo9CMV51EY
     #### Description:
 
    ## About
@@ -17,6 +17,6 @@
       step 3: Notes down the observation in a table with four columns Date, Particulars, Debit, Credit
 
    ## Working of Programme
-      step 1: Prompt user for a transaction list written in csv file
+      step 1: Prompts user for a transaction list written in csv file
       step 2: Using the function determine_accounts() determines two accounts present per transaction using nlp (Natural language processing) libraries such as spacy
       step 3:
