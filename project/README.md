@@ -9,14 +9,20 @@
    ## Journal entry
    A journal entry is a record or notation made in a journal, which is a chronological log or diary of financial transactions or events. In accounting, a journal entry is used to document the details of a financial transaction, such as the date, accounts involved, amounts, and a brief description of the transaction.
 
-   Every transaction affects two accounts, one is debited and the other one is credited. ‘Debit’ (Dr.) and ‘Credit’ (Cr,) are the two terms or signs used to denote the financial effect of any transaction. After preparing the journal book, the transactions are then posted to Ledger.
+   Every transaction affects two accounts, one is debited and the other one is credited. ‘Debit’ (Dr.) and ‘Credit’ (Cr,) are the two terms or signs used to denote the financial effect of any transaction.
 
    ### How an accountant records business transactions into journals?
-      step 1: Checks for the accounts that are related to that specific transaction
-      step 2: Matches the accounting rule (Real, Personal, Nominal) and determine what is being debited (Dr) and credited (Cr)
+      step 1: Checks for the accounts present in a transaction/statement
+      step 2: Matches the accounting rule (Real, Personal, Nominal) and determines what is being debited (Dr) and credited (Cr)
       step 3: Notes down the observation in a table with four columns Date, Particulars, Debit, Credit
+      
 
    ## Working of Programme
-      step 1: Prompts user for a transaction list written in csv file
-      step 2: Using the function determine_accounts() determines two accounts present per transaction using nlp (Natural language processing) libraries such as spacy
-      step 3:
+      step 1: Prompts user for a transaction list written in csv file if the user fails to provide a valid csv file one of these errors will be prompted:
+      'FileNotFoundError' : if the file does not exist
+      'InputError' : if the file is not in csv format
+      'InputError' : if the user provides more than one file
+
+      step 2: Function determine_accounts returns two accounts present per transaction using nlp (Natural language processing) libraries such as spacy. Proper nouns, Nouns and verbs from spacy are used to determine Names, Type of transaction taking place and product/Goods that is being sold or purchased.
+
+      step 3: Function account_rule returns two accounts one is in the debit place and other is in credit. It follows the accounting rules to place the accounts in debit and credit place
