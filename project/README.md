@@ -35,7 +35,14 @@
 
 ## Other
    ### custom function:
-      typewriter_print function which when called prints as a typewriter using 'time' library
-      check_cheques function as it is named checks if the payments is being made by cheque
-      check_commands function rejects if files more than one is provided or if a non csv file is provided
-      user_interface 
+      function 1: 'typewriter_print' which when called prints as a typewriter using 'time' library
+      function 2: 'check_cheques' as it is named checks if the payments is being made by cheque
+      function 3: 'check_commands' rejects if files more than one is provided or if a non csv file is provided
+      function 4: 'user_interface' print an interface starting wiht logo, How it works section, guideline section and prompting for a csv file
+   ### Requirements:
+      download links:
+         spacy lib and en_core_web_sm
+         tabulate lib
+         tqdm lib
+   ### Test_project:
+      test functions 'determine_account', 'account_rule' and 'get_POS_words'
