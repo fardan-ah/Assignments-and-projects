@@ -21,7 +21,7 @@
       Personal: 'Debit' The reciever, 'Credit' The giver.
       Nominal: 'Debit' All expenses and losses, 'Credit' All income and gains.
 
-## Working of Programme
+## Working of Program
       step 1: Prompts user for a transaction list written in csv file if the user fails to provide a valid csv file one of these errors will be prompted:
       'FileNotFoundError' : if the file does not exist
       'InputError' : if the file is not in csv format
