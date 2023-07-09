@@ -29,16 +29,11 @@ def main():
     TATC = longest_match(dna_sequence, "TATC")
 
     # TODO: Check database for matching profiles
-    if AGATC == databases[1]:
-        print(f"{databases[name]}")
-    elif data_bases["AATG"] == database[2]:
-        print(f"{databases[name]}")
-    elif data_bases["TATC"] == database[3]:
-        print(f"{databases[name]}")
-    else:
-        print("NO match")
-
-    return
+    for person in databases:
+        if AGATC == person["AGATC"] and AATG == person["AATG"] and TATC == person["TATC"]:
+            print(f"{person}")
+        else:
+            print("NO match")
 
 
 def longest_match(sequence, subsequence):
