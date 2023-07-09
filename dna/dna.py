@@ -57,7 +57,7 @@ def longest_match(sequence, subsequence):
         while True:
 
 
-           start = 
+           start = i + 
 
         # Update most consecutive matches found
         longest_run = max(longest_run, count)
