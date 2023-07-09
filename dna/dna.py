@@ -24,13 +24,12 @@ def main():
         dna_sequence = textfile.read()
 
     # TODO: Find longest match of each STR in DNA sequence
-    data_bases = []
-    name["AGATC"] = longest_match(sys.argv[2], "AGATC")
-    name["AATG"] = longest_match(sys.argv[2], "AATG")
-    name["TATC"] = longest_match(sys.argv[2], "TATC")
+    AGATC = longest_match(dna_sequence, "AGATC")
+    AATG = longest_match(dna_sequence, "AATG")
+    TATC = longest_match(dna_sequence, "TATC")
 
     # TODO: Check database for matching profiles
-    if data_bases["AGATC"] == database[1]:
+    if AGATC == databases[1]:
         print(f"{databases[name]}")
     elif data_bases["AATG"] == database[2]:
         print(f"{databases[name]}")
