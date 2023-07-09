@@ -31,9 +31,10 @@ def main():
     # TODO: Check database for matching profiles
     for person in databases:
         if AGATC == person["AGATC"] and AATG == person["AATG"] and TATC == person["TATC"]:
-            print(f"{person}")
-        else:
-            print("NO match")
+            sys.exit(f"{person['name']}")
+            
+    # Else no match
+    print("No match")
 
 
 def longest_match(sequence, subsequence):
