@@ -10,8 +10,8 @@ def main():
 
     # TODO: Read database file into a variable
     databases = []
-    with open(sys.argv[1]) as f:
-        reader = csv.DictReader(f)
+    with open(sys.argv[1]) as csvfile:
+        reader = csv.DictReader(csvfile)
         # Make STRs from string to integer form
         for name in reader:
             name["AGATC"] = int(name["AGATC"])
@@ -20,8 +20,8 @@ def main():
             databases.append(name)
 
     # TODO: Read DNA sequence file into a variable
-    with open(sys.argv[2]) as ff:
-        file_text = ff.read()
+    with open(sys.argv[2]) as textfile:
+        dna_sequence = textfile.read()
 
     # TODO: Find longest match of each STR in DNA sequence
     data_bases = []
