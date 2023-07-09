@@ -32,7 +32,7 @@ def main():
     for person in databases:
         if AGATC == person["AGATC"] and AATG == person["AATG"] and TATC == person["TATC"]:
             sys.exit(f"{person['name']}")
-            
+
     # Else no match
     print("No match")
 
@@ -56,17 +56,8 @@ def longest_match(sequence, subsequence):
         # Continue moving substring and checking for matches until out of consecutive matches
         while True:
 
-            # Adjust substring start and end
-            start = i + count * subsequence_length
-            end = start + subsequence_length
 
-            # If there is a match in the substring
-            if sequence[start:end] == subsequence:
-                count += 1
-
-            # If there is no match in the substring
-            else:
-                break
+           start = 
 
         # Update most consecutive matches found
         longest_run = max(longest_run, count)
