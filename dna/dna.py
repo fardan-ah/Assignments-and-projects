@@ -37,13 +37,13 @@ def main():
     print("No match")
 
 
-def longest_match(sequence, subsequence):
+def longest_match(dna, str):
     """Returns length of longest run of subsequence in sequence."""
 
     # Initialize variables
     longest_run = 0
-    str_length = len(subsequence)
-    dna_length = len(sequence)
+    str_length = len(str)
+    dna_length = len(dna)
 
     # Check each character in sequence for most consecutive runs of subsequence
     for i in range(dna_length):
@@ -61,7 +61,7 @@ def longest_match(sequence, subsequence):
             end = start + str_length
 
             # If there is a match in the substring
-            if sequence[start:end] == subsequence:
+            if dna[start:end] == str:
                 count += 1
 
             # If there is no match in the substring
