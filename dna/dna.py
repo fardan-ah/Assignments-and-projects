@@ -55,7 +55,18 @@ def longest_match(sequence, subsequence):
         # If a match, move substring to next potential match in sequence
         # Continue moving substring and checking for matches until out of consecutive matches
         while True:
-           start = i + str_length
+
+            # Adjust substring start and end
+            start = i + count * str_length
+            end = start + dna_length
+
+            # If there is a match in the substring
+            if sequence[start:end] == subsequence:
+                count += 1
+
+            # If there is no match in the substring
+            else:
+                break
 
         # Update most consecutive matches found
         longest_run = max(longest_run, count)
