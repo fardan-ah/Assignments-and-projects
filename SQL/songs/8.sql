@@ -1,2 +1,2 @@
 SELECT name FROM songs
-WHERE name is '%feat%'
+WHERE name LIKE '%feat%';
