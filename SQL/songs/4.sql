@@ -1,7 +1,7 @@
 SELECT name FROM songs
 WHERE name IN (
     SELECT name FROM songs
-    WHERE danceability > 0.75 OR
-    valence > 0.75 OR
+    WHERE danceability > 0.75 AND
+    valence > 0.75 AND
     energy > 0.75
 );
