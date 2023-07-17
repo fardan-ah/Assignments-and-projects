@@ -1,2 +1,2 @@
-1: First looking at the type of songs a user is interested in, Keeping note of danceability, Energy, Valence and loudness and the artist itself whom the user is most interested in.
+1: First looking at the type of songs a user is interested in, Keeping note of danceability, Energy, Valence and loudness and the artist himself whom the user is most interested in.
 2:
