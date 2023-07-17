@@ -1,2 +1,5 @@
 SELECT name FROM songs
-WHERE artists.name IS "Post Malone"
+WHERE artist_id IN(
+    SELECT id FROM artists
+    WHERE name IS 'Post Malone'
+);
