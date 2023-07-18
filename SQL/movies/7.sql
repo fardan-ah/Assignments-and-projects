@@ -1,5 +1,4 @@
 --write a SQL query to list all movies released in 2010 and their ratings, in descending order by rating. For movies with the same rating, order them alphabetically by title.
-SELECT title FROM movies
-UNION
-SELECT rating FROM ratings LIMIT 10
+
+SELECT * FROM ratings LIMIT 10
 
