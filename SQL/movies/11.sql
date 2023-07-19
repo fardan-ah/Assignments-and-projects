@@ -9,7 +9,7 @@ WHERE id IN(
             SELECT person_id FROM stars
             WHERE movie_id IN(
                 SELECT movie_id FROM ratings
-                ORDER BY rating DESC
+                ORDER BY rating ASC
             )
         )
     )
