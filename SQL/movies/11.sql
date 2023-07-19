@@ -15,5 +15,4 @@ WHERE id IN(
     )
 
 )
-ORDER BY year ASC
 LIMIT 5
