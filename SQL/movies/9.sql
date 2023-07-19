@@ -7,3 +7,4 @@ WHERE id IN(
         WHERE year IS 2004
     )
 )
+ORDER BY birth ASC
