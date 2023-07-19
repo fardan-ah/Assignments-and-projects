@@ -3,4 +3,4 @@ SELECT title, rating FROM movies, ratings
 ORDER BY rating DESC
 WHERE movies.id = ratings.movie_id
 AND year = 2010
-AND 
+HAVING rating 
