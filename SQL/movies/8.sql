@@ -1,30 +1,9 @@
-CREATE TABLE movies (
-                    id INTEGER,
-                    title TEXT NOT NULL,
-                    year NUMERIC,
-                    PRIMARY KEY(id)
-                );
-CREATE TABLE stars (
-                movie_id INTEGER NOT NULL,
-                person_id INTEGER NOT NULL,
-                FOREIGN KEY(movie_id) REFERENCES movies(id),
-                FOREIGN KEY(person_id) REFERENCES people(id)
-            );
-CREATE TABLE directors (
-                movie_id INTEGER NOT NULL,
-                person_id INTEGER NOT NULL,
-                FOREIGN KEY(movie_id) REFERENCES movies(id),
-                FOREIGN KEY(person_id) REFERENCES people(id)
-            );
-CREATE TABLE ratings (
-                movie_id INTEGER NOT NULL,
-                rating REAL NOT NULL,
-                votes INTEGER NOT NULL,
-                FOREIGN KEY(movie_id) REFERENCES movies(id)
-            );
-CREATE TABLE people (
-                id INTEGER,
-                name TEXT NOT NULL,
-                birth NUMERIC,
-                PRIMARY KEY(id)
-            );
+--write a SQL query to list the names of all people who starred in Toy Story
+SELECT name FROM people
+WHERE id IN(
+    SELECT person_id FROM stars
+    WHERE movie_id IN(
+        SELECT id FROM movies
+        WHERE title IS 'Toy Story'
+    )
+)
