@@ -3,4 +3,5 @@ SELECT title, rating FROM movies, ratings
 WHERE movies.id = ratings.movie_id
 AND year = 2010
 GROUP BY rating
-ORDER BY title ASC
+OR ORDER BY title ASC
+ORDER BY rating DESC
