@@ -5,6 +5,9 @@ WHERE id IN(
     WHERE person_id IN(
         SELECT id FROM people
         WHERE name IS 'Bradley Cooper'
-        AND name IS 'Jennifer Lawrence'
+    )
+    AND person_id IN(
+        SELECT id FROM people
+        WHERE name IS 'Jennifer Lawrence'
     )
 )
