@@ -29,12 +29,18 @@ WHERE year = 2021 AND month = 7 AND day = 28 AND atm_location = 'Leggett Street'
 --Eight transactions are present at this time
 
 --Flight id for flights on board to fiftyville
-SELECT id FROM flights
-WHERE origin_airport_id IN(
-    SELECT id FROM airports
-    WHERE city = 'Fiftyville'
+SELECT name FROM people
+WHERE passport_number IN(
+    SELECT passport_number FROM passengers
+    WHERE flight_id IN(
+        SELECT id FROM flights
+        WHERE origin_airport_id IN(
+            SELECT id FROM airports
+            WHERE city = 'Fiftyville'
+        )
+        AND year = 2021 AND month = 7 AND day = 29
+    )
 )
-AND year = 2021 AND month = 7 AND day = 29
 --Theft of the CS50 duck took place at 10:15am at the Humphrey Street bakery.
  --Interviews were conducted today with three witnesses who were present at the time –
  --each of their interview transcripts mentions the bakery.
