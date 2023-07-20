@@ -82,6 +82,13 @@ WHERE id IN(
 
 
 -- Finding the receiver of the call that Bruce made to book flight to new york
-SELECT receiver FROM phone_calls
-WHERE caller = 'Bruce'
-AND year = 2021 AND month = 7 AND day = 28
+SELECT receiver, duration FROM phone_calls
+WHERE year = 2021 AND month = 7 AND day = 28
+AND caller IN(
+    SELECT phone_number FROM people
+    WHERE name IS 'Bruce'
+)
+
+--Receiver with the least duration was Robin
+SELECT name FROM people
+WHERE phone_number = '(375) 555-8161'
