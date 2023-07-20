@@ -79,3 +79,9 @@ WHERE id IN(
         )
     )
 )
+
+
+-- Finding the receiver of the call that Bruce made to book flight to new york
+SELECT receiver FROM phone_calls
+WHERE caller IS 'Bruce'
+AND year = 2021 AND month = 7 AND day = 28
