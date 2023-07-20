@@ -94,8 +94,9 @@ SELECT name FROM people
 WHERE phone_number = '(375) 555-8161'
 
 --
-SELECT * FROM flights
-WHERE id IN(
+SELEC
+SELECT * FROM passengers
+WHERE flight_id IN(
     SELECT destination_airport_id FROM flights
     WHERE id IN(
         SELECT flight_id FROM passengers
