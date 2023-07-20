@@ -1,7 +1,7 @@
 -- Keep a log of any SQL queries you execute as you solve the mystery.
 
 --Description of the crime
-SELECT description FROM crime_scene_reports
+SELECT * FROM crime_scene_reports
 WHERE year = 2021 AND street = 'Humphrey Street' AND day = 28 AND month = 7
 --Description gives us the time of the crime i.e 10:15am with three witnesses mentioning about 'bakery'
 --Theft of the CS50 duck took place at 10:15am at the Humphrey Street bakery.
