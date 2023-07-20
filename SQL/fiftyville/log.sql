@@ -61,7 +61,8 @@ WHERE name IS 'Bruce'
 
 SELECT destination_airport_id FROM flights
 WHERE flight_id IN(
-    SELECT name FROM passengers
+    SELECT flight_id FROM passengers
+    WHERE flight_id IN(
         SELECT flight_id FROM passengers
         WHERE flight_id IN(
             SELECT id FROM flights
@@ -71,4 +72,6 @@ WHERE flight_id IN(
             )
             AND year = 2021 AND month = 7 AND day = 29
         )
+    )
+    AND 
 )
