@@ -5,6 +5,13 @@ SELECT * FROM crime_scene_reports
 WHERE year = 2021 AND street = 'Humphrey Street' AND day = 28 AND month = 7
 --Description gives us the time of the crime i.e 10:15am with three witnesses mentioning about 'bakery'
 
+--Interviews from thre witnesses
+SELECT transcript FROM interviews
+WHERE id IN (161, 162, 163)
+--Witness one gave some information on the theif getting into the car from bakery parking lot
+--Witness two gave some information about the theif that earlier in the morning the theif withdrew some cash from an ATM located at Leggett Street
+--
+
 --Vehicles that Exited the bakery after 10:15am
 SELECT license_plate, activity FROM bakery_security_logs
 WHERE year = 2021 AND month = 7 AND day = 28 AND hour = 10 AND minute IN (16, 18)
