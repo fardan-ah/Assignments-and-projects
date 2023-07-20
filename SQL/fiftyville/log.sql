@@ -2,5 +2,4 @@
 
 --Description of the crime
 SELECT description FROM crime_scene_reports
-WHERE month = 7 AND day = 28
-AND street = 'Humphery Street'
+WHERE street = 'Humphery Street'
