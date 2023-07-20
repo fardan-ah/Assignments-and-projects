@@ -59,10 +59,11 @@ WHERE name IS 'Bruce'
 | 686048 | Bruce | (367) 555-5533 | 5773159633      | 94KL13X       |
 +--------+-------+----------------+-----------------+---------------+
 
-SELECT destination_airport_id FROM flights
-WHERE flight_id IN(
-    SELECT flight_id FROM passengers
-    WHERE flight_id IN(
+--The city the thief ESCAPED TO was New York
+SELECT city FROM airports
+WHERE id IN(
+    SELECT destination_airport_id FROM flights
+    WHERE id IN(
         SELECT flight_id FROM passengers
         WHERE flight_id IN(
             SELECT id FROM flights
@@ -71,7 +72,10 @@ WHERE flight_id IN(
                 WHERE city = 'Fiftyville'
             )
             AND year = 2021 AND month = 7 AND day = 29
+            )
+        AND passport_number IN(
+            SELECT passport_number FROM people
+            WHERE name IS 'Bruce'
         )
     )
-    AND 
 )
