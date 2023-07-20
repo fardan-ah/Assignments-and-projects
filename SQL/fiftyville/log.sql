@@ -50,5 +50,11 @@ WHERE passport_number IN(
 
 -- Thief is Bruce
 --His info:
-SELECT name, passport_number, flight_id, phone_number FROM people, passengers, flights, people
-WHERE name = 'Bruce'
+SELECT * FROM people
+WHERE name IS 'Bruce'
+
++--------+-------+----------------+-----------------+---------------+
+|   id   | name  |  phone_number  | passport_number | license_plate |
++--------+-------+----------------+-----------------+---------------+
+| 686048 | Bruce | (367) 555-5533 | 5773159633      | 94KL13X       |
++--------+-------+----------------+-----------------+---------------+
