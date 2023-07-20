@@ -46,6 +46,9 @@ WHERE passport_number IN(
         AND year = 2021 AND month = 7 AND day = 29
     )
 )
---Theft of the CS50 duck took place at 10:15am at the Humphrey Street bakery.
- --Interviews were conducted today with three witnesses who were present at the time –
- --each of their interview transcripts mentions the bakery.
+
+
+-- Thief is Bruce
+--His info:
+SELECT name, passport_number, flight_id, phone_number FROM people, passengers, flights, people
+WHERE name = 'Bruce'
