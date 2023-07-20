@@ -28,7 +28,7 @@ SELECT COUNT(account_number), amount FROM atm_transactions
 WHERE year = 2021 AND month = 7 AND day = 28 AND atm_location = 'Leggett Street' AND transaction_type = 'withdraw'
 --Eight transactions are present at this time
 
---Flight ids for flight on board to fiftyville
+--Flight id for flights on board to fiftyville
 SELECT id FROM flights
 WHERE origin_airport_id IN(
     SELECT id FROM airports
