@@ -10,13 +10,16 @@ SELECT transcript FROM interviews
 WHERE id IN (161, 162, 163)
 --Witness one: the theif got into the car from bakery parking lot
 --Witness two: Earlier in the morning the theif withdrew some cash from an ATM located at Leggett Street
---The theif and his collegues were planning to take a fight out of Fiftyville tomorrow i.e 29-7-2021 (flight ticket was purchased by the caller)
+--Witness three: Theif and his collegues were planning to take a fight out of Fiftyville tomorrow i.e 29-7-2021 (flight ticket was purchased by the caller)
 
 --Vehicles that Exited the bakery after 10:15am
 SELECT license_plate, activity FROM bakery_security_logs
 WHERE year = 2021 AND month = 7 AND day = 28 AND hour = 10 AND minute IN (16, 18)
 AND activity = 'exit'
 --Suspects as of now (5P2BI95, 94KL13X, 6P58WS2)
+
+--People withdrew cash from the ATM at Leggestt Street
+
 --Theft of the CS50 duck took place at 10:15am at the Humphrey Street bakery.
  --Interviews were conducted today with three witnesses who were present at the time –
  --each of their interview transcripts mentions the bakery.
