@@ -24,7 +24,7 @@ WHERE license_plate = ('5P2BI95', '94KL13X', '6P58WS2')
 --Vanessa, Barry and Bruce are the current suspects
 
 --People withdrew cash from the ATM at Leggeett Street
-SELECT COUNT(account_number), amount FROM atm_transactions
+SELECT account_number, amount FROM atm_transactions
 WHERE year = 2021 AND month = 7 AND day = 28 AND atm_location = 'Leggett Street' AND transaction_type = 'withdraw'
 --Eight transactions are present at this time
 
