@@ -16,7 +16,12 @@ WHERE id IN (161, 162, 163)
 SELECT license_plate, activity FROM bakery_security_logs
 WHERE year = 2021 AND month = 7 AND day = 28 AND hour = 10 AND minute IN (16, 18)
 AND activity = 'exit'
---Suspects as of now (5P2BI95, 94KL13X, 6P58WS2)
+--Suspects as of now ('5P2BI95', '94KL13X', '6P58WS2')
+
+--Suspects with these number plates
+SELECT name FROM people
+WHERE license_plate = ('5P2BI95', '94KL13X', '6P58WS2')
+--Vanessa, Barry and Bruce are the current suspects
 
 --People withdrew cash from the ATM at Leggeett Street
 SELECT COUNT(account_number), amount FROM atm_transactions
