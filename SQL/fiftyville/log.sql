@@ -61,17 +61,14 @@ WHERE name IS 'Bruce'
 
 SELECT destination_airport_id FROM flights
 WHERE flight_id IN(
-    SELECT flight_id FROM passengers
-    WHERE flight_id IN(
-        SELECT id FROM flights
-        WHERE origin_airport_id IN(
-            SELECT id FROM airports
-            WHERE city = 'Fiftyville'
+    SELECT name FROM passengers
+        SELECT flight_id FROM passengers
+        WHERE flight_id IN(
+            SELECT id FROM flights
+            WHERE origin_airport_id IN(
+                SELECT id FROM airports
+                WHERE city = 'Fiftyville'
+            )
+            AND year = 2021 AND month = 7 AND day = 29
         )
-        AND year = 2021 AND month = 7 AND day = 29
-    )
-    WHERE passport_number IN(
-        SELECT passport_number FROM people
-        WHERE name IS 'Bruce'
-    )
 )
