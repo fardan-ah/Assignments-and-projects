@@ -94,23 +94,25 @@ SELECT name FROM people
 WHERE phone_number = '(375) 555-8161'
 
 --
-SELEC
-SELECT * FROM passengers
-WHERE flight_id IN(
-    SELECT destination_airport_id FROM flights
-    WHERE id IN(
-        SELECT flight_id FROM passengers
-        WHERE flight_id IN(
-            SELECT id FROM flights
-            WHERE origin_airport_id IN(
-                SELECT id FROM airports
-                WHERE city = 'Fiftyville'
+SELECT name FROM people
+WHERE passport_number IN(
+    SELECT passport_number FROM passengers
+    WHERE flight_id IN(
+        SELECT destination_airport_id FROM flights
+        WHERE id IN(
+            SELECT flight_id FROM passengers
+            WHERE flight_id IN(
+                SELECT id FROM flights
+                WHERE origin_airport_id IN(
+                    SELECT id FROM airports
+                    WHERE city = 'Fiftyville'
+                )
+                AND year = 2021 AND month = 7 AND day = 29
+                )
+            AND passport_number IN(
+                SELECT passport_number FROM people
+                WHERE name IS 'Bruce'
             )
-            AND year = 2021 AND month = 7 AND day = 29
-            )
-        AND passport_number IN(
-            SELECT passport_number FROM people
-            WHERE name IS 'Bruce'
         )
     )
 )
