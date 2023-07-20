@@ -8,9 +8,9 @@ WHERE year = 2021 AND street = 'Humphrey Street' AND day = 28 AND month = 7
 --Interviews from thre witnesses
 SELECT transcript FROM interviews
 WHERE id IN (161, 162, 163)
---Witness one gave some information on the theif getting into the car from bakery parking lot
---Witness two gave some information about the theif that earlier in the morning the theif withdrew some cash from an ATM located at Leggett Street
---
+--Witness one: the theif got into the car from bakery parking lot
+--Witness two: the theif that earlier in the morning the theif withdrew some cash from an ATM located at Leggett Street
+--The theif and his collegues were planning to take a fight out of Fiftyville tomorrow i.e 29-7-2021 (flight ticket was purchased by the caller)
 
 --Vehicles that Exited the bakery after 10:15am
 SELECT license_plate, activity FROM bakery_security_logs
