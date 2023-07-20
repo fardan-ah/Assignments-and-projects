@@ -4,10 +4,6 @@ WHERE id IN(
     SELECT movie_id FROM stars
     WHERE person_id IN(
         SELECT id FROM people
-        WHERE name IS 'Bradley Cooper'
-    )
-    AND person_id IN(
-        SELECT id FROM people
-        WHERE name IS 'Jennifer Lawrence'
+        WHERE name = 'Bradley Cooper' AND name = 'Jennifer Lawrence'
     )
 )
