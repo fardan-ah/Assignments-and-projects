@@ -61,9 +61,11 @@ WHERE name IS 'Bruce'
 
 SELECT destination_airport_id FROM flights
 WHERE flight_id IN(
-    SELECT flight_id FROM passengers
-    WHERE passport_number IN(
-        SELECT passport_number FROM people
-        WHERE name IS 'Bruce'
-    )
+    SELECT id FROM flights
+    WHERE 
+        SELECT flight_id FROM passengers
+        WHERE passport_number IN(
+            SELECT passport_number FROM people
+            WHERE name IS 'Bruce'
+        )
 )
