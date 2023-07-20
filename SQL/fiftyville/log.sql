@@ -23,7 +23,8 @@ WHERE license_plate IN(
 --Vanessa, Barry and Bruce
 
 --People withdrew cash from the ATM at Leggeett Street
-AND WHERE id IN(
+SELECT name FROM people
+WHERE id IN(
     SELECT person_id FROM bank_accounts
     WHERE account_number IN(
         SELECT account_number FROM atm_transactions
@@ -33,7 +34,8 @@ AND WHERE id IN(
 --Eight transactions are present at this time
 
 --People who board flight to fiftyville
-AND WHERE passport_number IN(
+SELECT name FROM people
+WHERE passport_number IN(
     SELECT passport_number FROM passengers
     WHERE flight_id IN(
         SELECT id FROM flights
