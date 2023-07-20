@@ -13,19 +13,24 @@ WHERE id IN (161, 162, 163)
 --Witness three: Theif and his collegues were planning to take a fight out of Fiftyville tomorrow i.e 29-7-2021 (flight ticket was purchased by the caller)
 
 --Vehicles that Exited the bakery after 10:15am
-SELECT license_plate, activity FROM bakery_security_logs
-WHERE year = 2021 AND month = 7 AND day = 28 AND hour = 10 AND minute IN (16, 18)
-AND activity = 'exit'
---Suspects as of now ('5P2BI95', '94KL13X', '6P58WS2')
-
---Suspects with these number plates
 SELECT name FROM people
-WHERE license_plate = ('5P2BI95', '94KL13X', '6P58WS2')
---Vanessa, Barry and Bruce are the current suspects
+WHERE license_plate IN(
+    SELECT license_plate FROM bakery_security_logs
+    WHERE year = 2021 AND month = 7 AND day = 28 AND hour = 10 AND minute IN (16, 18)
+    AND activity = 'exit'
+)
+--Suspects as of now ('5P2BI95', '94KL13X', '6P58WS2')
+--Vanessa, Barry and Bruce
 
 --People withdrew cash from the ATM at Leggeett Street
-SELECT account_number, amount FROM atm_transactions
-WHERE year = 2021 AND month = 7 AND day = 28 AND atm_location = 'Leggett Street' AND transaction_type = 'withdraw'
+SELECT name FROM people
+WHERE id IN(
+    SELECT person_id FROM bank_accounts
+    WHERE account_number IN(
+        SELECT account_number FROM atm_transactions
+        WHERE year = 2021 AND month = 7 AND day = 28 AND atm_location = 'Leggett Street' AND transaction_type = 'withdraw'
+    )
+)
 --Eight transactions are present at this time
 
 --People who board flight to fiftyville
