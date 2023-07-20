@@ -19,8 +19,8 @@ AND activity = 'exit'
 --Suspects as of now (5P2BI95, 94KL13X, 6P58WS2)
 
 --People withdrew cash from the ATM at Leggeett Street
-SELECT account_number FROM atm_transactions
-WHERE year = 2021 AND month = 7 AND day = 7 AND atm_location = 'Leggett Street' AND transaction_type = 'withdraw'
+SELECT account_number, amount FROM atm_transactions
+WHERE year = 2021 AND month = 7 AND day = 28 AND atm_location = 'Leggett Street' AND transaction_type = 'withdraw'
 
 --Theft of the CS50 duck took place at 10:15am at the Humphrey Street bakery.
  --Interviews were conducted today with three witnesses who were present at the time –
