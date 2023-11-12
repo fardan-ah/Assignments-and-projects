@@ -1,6 +1,7 @@
 .center-all-items{
     display: grid;
-    place-items= center;
+    place-items: center;
+    margin: 0 auto;
 }
 
 .centre-align{
