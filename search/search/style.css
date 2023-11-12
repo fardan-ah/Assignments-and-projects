@@ -1,7 +1,6 @@
-.centre-all-items{
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.center-all-items{
+    display: grid;
+    place-items= center;
 }
 
 .centre-align{
