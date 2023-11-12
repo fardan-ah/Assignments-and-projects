@@ -1,13 +1,14 @@
-.search-align{
+.search-bar-align{
     margin-top: 12px;
+    size: 50;
 }
 
-.logo-align{
+.inside-align{
     margin-bottom: 180px;
     margin-left: 60px;
 }
 
-.center-all-items{
+.container{
     height: 100vh;
     width: 100vw;
     display: grid;
