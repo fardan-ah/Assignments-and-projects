@@ -1,3 +1,9 @@
+.centre-all-items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .centre-align{
     align-items: center;
     justify-content: center;
