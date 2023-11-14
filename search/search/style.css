@@ -1,5 +1,8 @@
-.search-bar-align{
+.search-bar-mov{
     margin-top: 12px;
+    margin-right: 100px;
+}
+.search-bar-align{
     size: 50;
     border-radius: 18px;
     width: 420px;
