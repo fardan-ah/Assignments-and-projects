@@ -1,6 +1,12 @@
 .search-bar-align{
     margin-top: 12px;
     size: 50;
+    border-radius: 18px;
+    width: 350px;
+    height: 30px;
+    border: 1px;
+    border-style: solid;
+    border-color: silver;
 }
 
 .inside-align{
