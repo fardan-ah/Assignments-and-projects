@@ -3,6 +3,7 @@
     margin-right: 100px;
 }
 .search-bar-align{
+    position: relative;
     border-radius: 18px;
     width: 420px;
     height: 30px;
